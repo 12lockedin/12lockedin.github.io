@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Ciencias y Tecnologías Analíticas y Bioanalíticas",
  "year": "2026",
- "generatedAt": "2026-11-16T13:14:32Z",
+ "generatedAt": "2026-11-23T15:10:18Z",
  "subjects": [
   {
    "code": "19720",
@@ -80,6 +80,10 @@
         {
          "dates": "23.feb-09.mar",
          "room": "Aula 4.0.E02"
+        },
+        {
+         "dates": "30.mar",
+         "room": "Aula 4.2.E05"
         }
        ]
       },

@@ -4,7 +4,7 @@
  "type": "grado",
  "name": "Grado en Ingeniería Telemática",
  "year": "2026",
- "generatedAt": "2026-11-16T12:44:25Z",
+ "generatedAt": "2026-11-23T14:37:01Z",
  "subjects": [
   {
    "code": "13426",
@@ -261,19 +261,6 @@
       {
        "day": 3,
        "start": "10:45",
-       "end": "12:00",
-       "room": "Aula 4.1.D03",
-       "type": null,
-       "slots": [
-        {
-         "dates": "22.oct",
-         "room": "Aula 4.1.D03"
-        }
-       ]
-      },
-      {
-       "day": 3,
-       "start": "10:45",
        "end": "12:15",
        "room": "Aula 4.0.E01",
        "type": null,
@@ -313,6 +300,19 @@
         {
          "dates": "10.dic",
          "room": "Aula 4.0.E01"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "10:45",
+       "end": "12:00",
+       "room": "Aula 4.1.D03",
+       "type": null,
+       "slots": [
+        {
+         "dates": "22.oct",
+         "room": "Aula 4.1.D03"
         }
        ]
       },
@@ -371,14 +371,14 @@
      "sessions": [
       {
        "day": 0,
-       "start": "12:30",
-       "end": "14:00",
-       "room": "LAB 1.0.E01 (Electrónica)",
+       "start": "09:00",
+       "end": "10:30",
+       "room": "Aula 4.0.E01",
        "type": null,
        "slots": [
         {
-         "dates": "28.sep",
-         "room": "LAB 1.0.E01 (Electrónica)"
+         "dates": "30.nov",
+         "room": "Aula 4.0.E01"
         }
        ]
       },
@@ -424,6 +424,19 @@
         {
          "dates": "30.nov",
          "room": "LAB 1.1.F28"
+        }
+       ]
+      },
+      {
+       "day": 0,
+       "start": "12:30",
+       "end": "14:00",
+       "room": "LAB 1.0.E01 (Electrónica)",
+       "type": null,
+       "slots": [
+        {
+         "dates": "28.sep",
+         "room": "LAB 1.0.E01 (Electrónica)"
         }
        ]
       },

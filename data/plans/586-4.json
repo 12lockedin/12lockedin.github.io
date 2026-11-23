@@ -1,0 +1,748 @@
+{
+ "plan": 586,
+ "centro": 4,
+ "type": "master",
+ "name": "Máster Universitario en Economía de la Competencia, Regulación y Mercados",
+ "year": "2026",
+ "generatedAt": "2026-11-23T15:29:29Z",
+ "subjects": [
+  {
+   "code": "20839",
+   "name": "Análisis Económico de la Competencia",
+   "course": 1,
+   "term": 1,
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 0,
+       "start": "16:15",
+       "end": "17:45",
+       "room": "Aula 20.0.C02",
+       "type": null,
+       "slots": [
+        {
+         "dates": "07.sep-05.oct",
+         "room": "Aula 20.0.C02"
+        },
+        {
+         "dates": "19.oct-26.oct",
+         "room": "Aula 20.0.C02"
+        },
+        {
+         "dates": "09.nov-30.nov",
+         "room": "Aula 20.0.C02"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "16:15",
+       "end": "17:45",
+       "room": "Aula 20.0.C02",
+       "type": null,
+       "slots": [
+        {
+         "dates": "09.dic",
+         "room": "Aula 20.0.C02"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "18:00",
+       "end": "19:30",
+       "room": "Aula 20.0.C02",
+       "type": null,
+       "slots": [
+        {
+         "dates": "09.sep-21.oct",
+         "room": "Aula 20.0.C02"
+        },
+        {
+         "dates": "04.nov-02.dic",
+         "room": "Aula 20.0.C02"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "20840",
+   "name": "Análisis Económico de los Mercados Regulados",
+   "course": 1,
+   "term": 1,
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 1,
+       "start": "16:15",
+       "end": "17:45",
+       "room": "Aula 18.0.A11",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "03.nov-01.dic",
+         "room": "Aula 18.0.A11"
+        },
+        {
+         "dates": "15.dic",
+         "room": "Aula 18.0.A11"
+        },
+        {
+         "dates": "12.ene",
+         "room": "Aula 18.0.A11"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "16:15",
+       "end": "17:45",
+       "room": "Aula 18.0.A11",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "05.nov-10.dic",
+         "room": "Aula 18.0.A11"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "20838",
+   "name": "Análisis Microeconómico",
+   "course": 1,
+   "term": 1,
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 0,
+       "start": "18:00",
+       "end": "19:30",
+       "room": "Aula 20.0.C02",
+       "type": null,
+       "slots": [
+        {
+         "dates": "09.nov-30.nov",
+         "room": "Aula 20.0.C02"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "18:00",
+       "end": "19:30",
+       "room": "Aula 20.0.C02",
+       "type": null,
+       "slots": [
+        {
+         "dates": "08.sep-27.oct",
+         "room": "Aula 20.0.C02"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "18:00",
+       "end": "19:30",
+       "room": "Aula 20.0.C02",
+       "type": null,
+       "slots": [
+        {
+         "dates": "10.sep-22.oct",
+         "room": "Aula 20.0.C02"
+        },
+        {
+         "dates": "05.nov-10.dic",
+         "room": "Aula 20.0.C02"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "20843",
+   "name": "Econometría Aplicada Avanzada",
+   "course": 1,
+   "term": 1,
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 0,
+       "start": "16:15",
+       "end": "17:45",
+       "room": "Aula 20.0.C02",
+       "type": null,
+       "slots": [
+        {
+         "dates": "14.dic",
+         "room": "Aula 20.0.C02"
+        }
+       ]
+      },
+      {
+       "day": 0,
+       "start": "18:00",
+       "end": "19:30",
+       "room": "Aula 20.0.C02",
+       "type": null,
+       "slots": [
+        {
+         "dates": "14.dic",
+         "room": "Aula 20.0.C02"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "18:00",
+       "end": "19:30",
+       "room": "Aula 20.0.C02",
+       "type": null,
+       "slots": [
+        {
+         "dates": "10.nov-01.dic",
+         "room": "Aula 20.0.C02"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "18:00",
+       "end": "20:00",
+       "room": "Aula 20.0.C02",
+       "type": null,
+       "slots": [
+        {
+         "dates": "03.nov",
+         "room": "Aula 20.0.C02"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "16:15",
+       "end": "17:45",
+       "room": "Aula 20.0.C02",
+       "type": null,
+       "slots": [
+        {
+         "dates": "16.dic",
+         "room": "Aula 20.0.C02"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "18:00",
+       "end": "19:30",
+       "room": "Aula 20.0.C02",
+       "type": null,
+       "slots": [
+        {
+         "dates": "16.dic",
+         "room": "Aula 20.0.C02"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "14:00",
+       "end": "16:00",
+       "room": "Aula 20.0.C02",
+       "type": null,
+       "slots": [
+        {
+         "dates": "12.nov",
+         "room": "Aula 20.0.C02"
+        },
+        {
+         "dates": "26.nov",
+         "room": "Aula 20.0.C02"
+        },
+        {
+         "dates": "10.dic",
+         "room": "Aula 20.0.C02"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "15:45",
+       "end": "17:45",
+       "room": "Aula 20.0.C02",
+       "type": null,
+       "slots": [
+        {
+         "dates": "06.nov-11.dic",
+         "room": "Aula 20.0.C02"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "20842",
+   "name": "Econometría y Análisis de Datos",
+   "course": 1,
+   "term": 1,
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 0,
+       "start": "13:00",
+       "end": "15:00",
+       "room": "Aula 20.1.D01",
+       "type": null,
+       "slots": [
+        {
+         "dates": "19.oct",
+         "room": "Aula 20.1.D01"
+        }
+       ]
+      },
+      {
+       "day": 0,
+       "start": "18:00",
+       "end": "20:00",
+       "room": "Aula 20.0.C02",
+       "type": null,
+       "slots": [
+        {
+         "dates": "07.sep-05.oct",
+         "room": "Aula 20.0.C02"
+        },
+        {
+         "dates": "19.oct",
+         "room": "Aula 20.0.C02"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "13:00",
+       "end": "15:00",
+       "room": "Aula 20.0.C02",
+       "type": null,
+       "slots": [
+        {
+         "dates": "20.oct",
+         "room": "Aula 20.0.C02"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "14:00",
+       "end": "16:00",
+       "room": "Aula 20.0.C02",
+       "type": null,
+       "slots": [
+        {
+         "dates": "13.oct",
+         "room": "Aula 20.0.C02"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "13:00",
+       "end": "15:00",
+       "room": "Aula 20.1.D01",
+       "type": null,
+       "slots": [
+        {
+         "dates": "21.oct",
+         "room": "Aula 20.1.D01"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "14:00",
+       "end": "16:00",
+       "room": "Aula 20.0.C02",
+       "type": null,
+       "slots": [
+        {
+         "dates": "22.oct",
+         "room": "Aula 20.0.C02"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "15:45",
+       "end": "17:45",
+       "room": "Aula 20.0.C02",
+       "type": null,
+       "slots": [
+        {
+         "dates": "11.sep-23.oct",
+         "room": "Aula 20.0.C02"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "20841",
+   "name": "Teoría de Juegos",
+   "course": 1,
+   "term": 1,
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 1,
+       "start": "16:15",
+       "end": "17:45",
+       "room": "Aula 20.0.C02",
+       "type": null,
+       "slots": [
+        {
+         "dates": "08.sep-20.oct",
+         "room": "Aula 20.0.C02"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "16:15",
+       "end": "17:45",
+       "room": "Aula 20.0.C02",
+       "type": null,
+       "slots": [
+        {
+         "dates": "10.sep-22.oct",
+         "room": "Aula 20.0.C02"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "20851",
+   "name": "Aprendizaje Automático en Economía",
+   "course": 1,
+   "term": 2,
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 4,
+       "start": "16:15",
+       "end": "17:45",
+       "room": "Aula 20.0.C02",
+       "type": null,
+       "slots": [
+        {
+         "dates": "29.ene-12.mar",
+         "room": "Aula 20.0.C02"
+        },
+        {
+         "dates": "02.abr-30.abr",
+         "room": "Aula 20.0.C02"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "18:00",
+       "end": "19:30",
+       "room": "Aula 20.0.C02",
+       "type": null,
+       "slots": [
+        {
+         "dates": "29.ene-12.mar",
+         "room": "Aula 20.0.C02"
+        },
+        {
+         "dates": "02.abr-30.abr",
+         "room": "Aula 20.0.C02"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "20845",
+   "name": "Casos de Competencia y Regulación",
+   "course": 1,
+   "term": 2,
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 1,
+       "start": "14:30",
+       "end": "17:45",
+       "room": "Aula 20.0.D02",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "26.ene-02.feb",
+         "room": "Aula 20.0.D02"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "18:00",
+       "end": "19:30",
+       "room": "Aula 20.0.C02",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "28.ene-11.mar",
+         "room": "Aula 20.0.C02"
+        },
+        {
+         "dates": "01.abr-15.abr",
+         "room": "Aula 20.0.C02"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "19:45",
+       "end": "21:15",
+       "room": "Aula 20.0.C02",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "28.ene-11.mar",
+         "room": "Aula 20.0.C02"
+        },
+        {
+         "dates": "01.abr-15.abr",
+         "room": "Aula 20.0.C02"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "20850",
+   "name": "Econometría de Series Temporales",
+   "course": 1,
+   "term": 2,
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 1,
+       "start": "18:30",
+       "end": "19:30",
+       "room": "Aula 20.0.C02",
+       "type": null,
+       "slots": [
+        {
+         "dates": "26.ene-16.mar",
+         "room": "Aula 20.0.C02"
+        },
+        {
+         "dates": "30.mar-11.may",
+         "room": "Aula 20.0.C02"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "18:30",
+       "end": "19:30",
+       "room": "Aula 20.0.C02",
+       "type": null,
+       "slots": [
+        {
+         "dates": "28.ene-18.mar",
+         "room": "Aula 20.0.C02"
+        },
+        {
+         "dates": "01.abr-29.abr",
+         "room": "Aula 20.0.C02"
+        },
+        {
+         "dates": "13.may",
+         "room": "Aula 20.0.C02"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "20849",
+   "name": "Evaluación de Impacto Económico",
+   "course": 1,
+   "term": 2,
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 2,
+       "start": "16:15",
+       "end": "17:45",
+       "room": "Aula 20.0.D02",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "21.abr-05.may",
+         "room": "Aula 20.0.D02"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "18:00",
+       "end": "19:30",
+       "room": "Aula 20.0.D02",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "21.abr-05.may",
+         "room": "Aula 20.0.D02"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "16:15",
+       "end": "17:45",
+       "room": "Aula 20.0.D02",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "22.abr-29.abr",
+         "room": "Aula 20.0.D02"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "18:00",
+       "end": "19:30",
+       "room": "Aula 20.0.D02",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "22.abr-29.abr",
+         "room": "Aula 20.0.D02"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "20844",
+   "name": "Métodos Empíricos en Política de la Competencia",
+   "course": 1,
+   "term": 2,
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 0,
+       "start": "18:00",
+       "end": "19:30",
+       "room": "Aula 20.0.C02",
+       "type": null,
+       "slots": [
+        {
+         "dates": "25.ene-08.mar",
+         "room": "Aula 20.0.C02"
+        },
+        {
+         "dates": "05.abr-26.abr",
+         "room": "Aula 20.0.C02"
+        },
+        {
+         "dates": "10.may",
+         "room": "Aula 20.0.C02"
+        }
+       ]
+      },
+      {
+       "day": 0,
+       "start": "19:45",
+       "end": "21:15",
+       "room": "Aula 20.0.C02",
+       "type": null,
+       "slots": [
+        {
+         "dates": "25.ene-08.mar",
+         "room": "Aula 20.0.C02"
+        },
+        {
+         "dates": "05.abr-26.abr",
+         "room": "Aula 20.0.C02"
+        },
+        {
+         "dates": "10.may",
+         "room": "Aula 20.0.C02"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "20846",
+   "name": "Sectores Regulados I",
+   "course": 1,
+   "term": 2,
+   "groups": []
+  },
+  {
+   "code": "20847",
+   "name": "Sectores Regulados II",
+   "course": 1,
+   "term": 2,
+   "groups": []
+  },
+  {
+   "code": "20848",
+   "name": "Seminarios sobre Sectores Regulados",
+   "course": 1,
+   "term": 2,
+   "groups": []
+  }
+ ]
+}

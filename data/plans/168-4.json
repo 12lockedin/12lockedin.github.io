@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Ciencias Actuariales y Financieras",
  "year": "2026",
- "generatedAt": "2026-11-16T12:43:16Z",
+ "generatedAt": "2026-11-23T14:35:44Z",
  "subjects": [
   {
    "code": "14248",
@@ -152,7 +152,15 @@
          "room": "Aula -1.A.04"
         },
         {
-         "dates": "04.nov-16.dic",
+         "dates": "04.nov-18.nov",
+         "room": "Aula -1.A.04"
+        },
+        {
+         "dates": "25.nov",
+         "room": "Aulas -1.A.01 y -1.A.04"
+        },
+        {
+         "dates": "02.dic-16.dic",
          "room": "Aula -1.A.04"
         }
        ]
@@ -169,7 +177,15 @@
          "room": "Aula -1.A.04"
         },
         {
-         "dates": "04.nov-16.dic",
+         "dates": "04.nov-18.nov",
+         "room": "Aula -1.A.04"
+        },
+        {
+         "dates": "25.nov",
+         "room": "Aulas -1.A.01 y -1.A.04"
+        },
+        {
+         "dates": "02.dic-16.dic",
          "room": "Aula -1.A.04"
         }
        ]

@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Finanzas / Master in Finance",
  "year": "2026",
- "generatedAt": "2026-11-16T13:09:18Z",
+ "generatedAt": "2026-11-23T15:04:51Z",
  "subjects": [
   {
    "code": "19328",
@@ -778,19 +778,6 @@
       {
        "day": 0,
        "start": "11:00",
-       "end": "14:30",
-       "room": "Aula 1.A.04",
-       "type": "Máster oficial",
-       "slots": [
-        {
-         "dates": "11.ene",
-         "room": "Aula 1.A.04"
-        }
-       ]
-      },
-      {
-       "day": 0,
-       "start": "11:00",
        "end": "12:45",
        "room": "Aula 1.A.04",
        "type": "Máster oficial",
@@ -801,6 +788,19 @@
         },
         {
          "dates": "14.dic",
+         "room": "Aula 1.A.04"
+        }
+       ]
+      },
+      {
+       "day": 0,
+       "start": "11:00",
+       "end": "14:30",
+       "room": "Aula 1.A.04",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "11.ene",
          "room": "Aula 1.A.04"
         }
        ]
@@ -955,6 +955,19 @@
       {
        "day": 3,
        "start": "09:00",
+       "end": "12:30",
+       "room": "Aulas 1.A.06 INF y 1.A.07 INF",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "10.dic",
+         "room": "Aulas 1.A.06 INF y 1.A.07 INF"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "09:00",
        "end": "10:45",
        "room": "Aula 1.A.04",
        "type": "Máster oficial",
@@ -1048,19 +1061,6 @@
         {
          "dates": "17.dic",
          "room": "Aula 1.A.04"
-        }
-       ]
-      },
-      {
-       "day": 3,
-       "start": "13:00",
-       "end": "18:00",
-       "room": "Aulas -1.A.08 INF y 1.A.06 INF",
-       "type": "Máster oficial",
-       "slots": [
-        {
-         "dates": "03.dic",
-         "room": "Aulas -1.A.08 INF y 1.A.06 INF"
         }
        ]
       },

@@ -4,7 +4,7 @@
  "type": "grado",
  "name": "Grado en Ingeniería Informática",
  "year": "2026",
- "generatedAt": "2026-11-16T13:10:10Z",
+ "generatedAt": "2026-11-23T15:05:46Z",
  "subjects": [
   {
    "code": "13866",
@@ -205,15 +205,7 @@
        "type": null,
        "slots": [
         {
-         "dates": "07.sep-05.oct",
-         "room": "Aula 1.0.A05"
-        },
-        {
-         "dates": "19.oct-26.oct",
-         "room": "Aula 1.0.A05"
-        },
-        {
-         "dates": "09.nov-30.nov",
+         "dates": "14.dic",
          "room": "Aula 1.0.A05"
         }
        ]
@@ -887,7 +879,19 @@
        "type": null,
        "slots": [
         {
-         "dates": "20.nov",
+         "dates": "09.oct",
+         "room": "Aula 1.0.A06"
+        },
+        {
+         "dates": "23.oct",
+         "room": "Aula 1.0.A06"
+        },
+        {
+         "dates": "27.nov",
+         "room": "Aula 1.0.A06"
+        },
+        {
+         "dates": "11.dic",
          "room": "Aula 1.0.A06"
         }
        ]

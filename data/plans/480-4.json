@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Aprendizaje Automático para la Salud",
  "year": "2026",
- "generatedAt": "2026-11-16T13:08:52Z",
+ "generatedAt": "2026-11-23T15:04:23Z",
  "subjects": [
   {
    "code": "19276",
@@ -19,19 +19,6 @@
        "day": 1,
        "start": "10:45",
        "end": "12:15",
-       "room": "Aula 4.1.E03",
-       "type": "Máster oficial",
-       "slots": [
-        {
-         "dates": "17.nov",
-         "room": "Aula 4.1.E03"
-        }
-       ]
-      },
-      {
-       "day": 1,
-       "start": "10:45",
-       "end": "12:15",
        "room": "Aula 2.0.C03",
        "type": "Máster oficial",
        "slots": [
@@ -42,6 +29,19 @@
         {
          "dates": "15.dic",
          "room": "Aula 2.0.C03"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "10:45",
+       "end": "12:15",
+       "room": "Aula 4.1.E03",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "17.nov",
+         "room": "Aula 4.1.E03"
         }
        ]
       },

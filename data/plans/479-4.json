@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Ingeniería Espacial",
  "year": "2026",
- "generatedAt": "2026-11-16T13:08:41Z",
+ "generatedAt": "2026-11-23T15:04:12Z",
  "subjects": [
   {
    "code": "19239",
@@ -621,12 +621,12 @@
        "day": 0,
        "start": "19:00",
        "end": "20:30",
-       "room": "LAB 7.0.H04 (Aero)",
+       "room": "LAB 7.0.H05 (Aero)",
        "type": "Máster oficial",
        "slots": [
         {
          "dates": "23.nov",
-         "room": "LAB 7.0.H04 (Aero)"
+         "room": "LAB 7.0.H05 (Aero)"
         }
        ]
       },
@@ -640,19 +640,6 @@
         {
          "dates": "24.nov",
          "room": "LAB 7.0.H04 (Aero)"
-        }
-       ]
-      },
-      {
-       "day": 2,
-       "start": "19:00",
-       "end": "20:30",
-       "room": "Aula 7.2.H03",
-       "type": "Máster oficial",
-       "slots": [
-        {
-         "dates": "18.nov-25.nov",
-         "room": "Aula 7.2.H03"
         }
        ]
       },
@@ -681,11 +668,20 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "20.nov",
+         "dates": "20.nov-18.dic",
          "room": "Aula 7.2.H01"
-        },
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "19:00",
+       "end": "20:30",
+       "room": "Aula 7.2.H01",
+       "type": "Máster oficial",
+       "slots": [
         {
-         "dates": "04.dic-18.dic",
+         "dates": "20.nov",
          "room": "Aula 7.2.H01"
         }
        ]
@@ -717,6 +713,10 @@
         {
          "dates": "03.nov-10.nov",
          "room": "Aula 7.1.J07"
+        },
+        {
+         "dates": "24.nov",
+         "room": "Aula 3.3.B01"
         },
         {
          "dates": "01.dic",
@@ -1376,6 +1376,19 @@
       {
        "day": 4,
        "start": "15:30",
+       "end": "18:45",
+       "room": "Aula 7.2.H01",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "02.abr-14.may",
+         "room": "Aula 7.2.H01"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "15:30",
        "end": "17:00",
        "room": "Aula 7.2.H01",
        "type": "Máster oficial",
@@ -1386,19 +1399,6 @@
         },
         {
          "dates": "12.mar",
-         "room": "Aula 7.2.H01"
-        }
-       ]
-      },
-      {
-       "day": 4,
-       "start": "15:30",
-       "end": "18:45",
-       "room": "Aula 7.2.H01",
-       "type": "Máster oficial",
-       "slots": [
-        {
-         "dates": "02.abr-14.may",
          "room": "Aula 7.2.H01"
         }
        ]

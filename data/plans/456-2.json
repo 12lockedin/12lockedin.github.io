@@ -4,7 +4,7 @@
  "type": "grado",
  "name": "Doble Grado Ciencia e Ingeniería de Datos - Ingeniería en Tecnologías de Telecomunicación",
  "year": "2026",
- "generatedAt": "2026-11-16T13:06:12Z",
+ "generatedAt": "2026-11-23T15:01:19Z",
  "subjects": [
   {
    "code": "15364",
@@ -484,19 +484,6 @@
        "day": 2,
        "start": "17:15",
        "end": "18:45",
-       "room": "Aula 2.3.B01",
-       "type": null,
-       "slots": [
-        {
-         "dates": "14.oct",
-         "room": "Aula 2.3.B01"
-        }
-       ]
-      },
-      {
-       "day": 2,
-       "start": "17:15",
-       "end": "18:45",
        "room": "Aula 4.0.E01",
        "type": null,
        "slots": [
@@ -515,6 +502,19 @@
         {
          "dates": "09.dic",
          "room": "Aula 4.0.E01"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "17:15",
+       "end": "18:45",
+       "room": "Aula 2.3.B01",
+       "type": null,
+       "slots": [
+        {
+         "dates": "14.oct",
+         "room": "Aula 2.3.B01"
         }
        ]
       },
@@ -571,6 +571,19 @@
         {
          "dates": "30.nov",
          "room": "Aula 4.1.E04"
+        }
+       ]
+      },
+      {
+       "day": 0,
+       "start": "15:30",
+       "end": "17:00",
+       "room": "Aula 7.1.J04",
+       "type": null,
+       "slots": [
+        {
+         "dates": "23.nov",
+         "room": "Aula 7.1.J04"
         }
        ]
       },
@@ -1168,7 +1181,15 @@
        "type": null,
        "slots": [
         {
-         "dates": "10.sep-10.dic",
+         "dates": "10.sep-19.nov",
+         "room": "Aula 4.0.E06"
+        },
+        {
+         "dates": "26.nov",
+         "room": "Aula 4.2.E05"
+        },
+        {
+         "dates": "03.dic-10.dic",
          "room": "Aula 4.0.E06"
         }
        ]
@@ -1419,27 +1440,6 @@
        "day": 2,
        "start": "10:45",
        "end": "12:15",
-       "room": "Aula 4.0.E06",
-       "type": null,
-       "slots": [
-        {
-         "dates": "09.sep-21.oct",
-         "room": "Aula 4.0.E06"
-        },
-        {
-         "dates": "28.oct",
-         "room": "Aula 4.0.E03"
-        },
-        {
-         "dates": "04.nov-09.dic",
-         "room": "Aula 4.0.E06"
-        }
-       ]
-      },
-      {
-       "day": 2,
-       "start": "10:45",
-       "end": "12:15",
        "room": "LAB 1.1.F34",
        "type": null,
        "slots": [
@@ -1454,6 +1454,27 @@
         {
          "dates": "11.nov-18.nov",
          "room": "LAB 1.1.F34"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "10:45",
+       "end": "12:15",
+       "room": "Aula 4.0.E06",
+       "type": null,
+       "slots": [
+        {
+         "dates": "09.sep-21.oct",
+         "room": "Aula 4.0.E06"
+        },
+        {
+         "dates": "28.oct",
+         "room": "Aula 4.0.E03"
+        },
+        {
+         "dates": "04.nov-09.dic",
+         "room": "Aula 4.0.E06"
         }
        ]
       },
@@ -1581,6 +1602,23 @@
        "day": 4,
        "start": "12:30",
        "end": "14:00",
+       "room": "LAB 1.1.F34",
+       "type": null,
+       "slots": [
+        {
+         "dates": "23.oct",
+         "room": "LAB 1.1.F34"
+        },
+        {
+         "dates": "13.nov-20.nov",
+         "room": "LAB 1.1.F34"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "12:30",
+       "end": "14:00",
        "room": "Aula 4.0.E03",
        "type": null,
        "slots": [
@@ -1599,23 +1637,6 @@
         {
          "dates": "06.nov-11.dic",
          "room": "Aula 4.0.E03"
-        }
-       ]
-      },
-      {
-       "day": 4,
-       "start": "12:30",
-       "end": "14:00",
-       "room": "LAB 1.1.F34",
-       "type": null,
-       "slots": [
-        {
-         "dates": "23.oct",
-         "room": "LAB 1.1.F34"
-        },
-        {
-         "dates": "13.nov-20.nov",
-         "room": "LAB 1.1.F34"
         }
        ]
       }
@@ -2604,6 +2625,19 @@
        "day": 3,
        "start": "17:15",
        "end": "18:45",
+       "room": "Aula 4.1.E04",
+       "type": null,
+       "slots": [
+        {
+         "dates": "22.oct",
+         "room": "Aula 4.1.E04"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "17:15",
+       "end": "18:45",
        "room": "Aula 4.1.D03",
        "type": null,
        "slots": [
@@ -2622,19 +2656,6 @@
         {
          "dates": "10.dic",
          "room": "Aula 4.1.D03"
-        }
-       ]
-      },
-      {
-       "day": 3,
-       "start": "17:15",
-       "end": "18:45",
-       "room": "Aula 4.1.E04",
-       "type": null,
-       "slots": [
-        {
-         "dates": "22.oct",
-         "room": "Aula 4.1.E04"
         }
        ]
       },
@@ -2843,27 +2864,6 @@
        "day": 4,
        "start": "15:30",
        "end": "17:00",
-       "room": "LAB 1.1.F28",
-       "type": null,
-       "slots": [
-        {
-         "dates": "25.sep",
-         "room": "LAB 1.1.F28"
-        },
-        {
-         "dates": "16.oct",
-         "room": "LAB 1.1.F28"
-        },
-        {
-         "dates": "30.oct-20.nov",
-         "room": "LAB 1.1.F28"
-        }
-       ]
-      },
-      {
-       "day": 4,
-       "start": "15:30",
-       "end": "17:00",
        "room": "Aula 4.1.E04",
        "type": null,
        "slots": [
@@ -2882,6 +2882,27 @@
         {
          "dates": "20.nov-11.dic",
          "room": "Aula 4.1.E04"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "15:30",
+       "end": "17:00",
+       "room": "LAB 1.1.F28",
+       "type": null,
+       "slots": [
+        {
+         "dates": "25.sep",
+         "room": "LAB 1.1.F28"
+        },
+        {
+         "dates": "16.oct",
+         "room": "LAB 1.1.F28"
+        },
+        {
+         "dates": "30.oct-20.nov",
+         "room": "LAB 1.1.F28"
         }
        ]
       }
@@ -3353,7 +3374,7 @@
          "room": "Aula 4.0.D03"
         },
         {
-         "dates": "09.nov-30.nov",
+         "dates": "09.nov-23.nov",
          "room": "Aula 4.0.D03"
         }
        ]
@@ -3372,6 +3393,32 @@
         {
          "dates": "30.nov",
          "room": "LAB 4.0.B01A (Tª Señal)"
+        }
+       ]
+      },
+      {
+       "day": 0,
+       "start": "10:45",
+       "end": "12:15",
+       "room": "Aula 4.0.D03",
+       "type": null,
+       "slots": [
+        {
+         "dates": "30.nov",
+         "room": "Aula 4.0.D03"
+        }
+       ]
+      },
+      {
+       "day": 0,
+       "start": "14:00",
+       "end": "15:30",
+       "room": "Aula 4.0.D03",
+       "type": null,
+       "slots": [
+        {
+         "dates": "30.nov",
+         "room": "Aula 4.0.D03"
         }
        ]
       },
@@ -3399,6 +3446,19 @@
          "dates": "27.oct-03.nov",
          "room": "LAB 4.0.B01A (Tª Señal)"
         },
+        {
+         "dates": "01.dic",
+         "room": "LAB 4.0.B01A (Tª Señal)"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "14:00",
+       "end": "15:30",
+       "room": "LAB 4.0.B01A (Tª Señal)",
+       "type": null,
+       "slots": [
         {
          "dates": "01.dic",
          "room": "LAB 4.0.B01A (Tª Señal)"
@@ -3973,11 +4033,7 @@
        "type": null,
        "slots": [
         {
-         "dates": "19.oct",
-         "room": "Aula 4.0.D01"
-        },
-        {
-         "dates": "23.nov-30.nov",
+         "dates": "16.nov",
          "room": "Aula 4.0.D01"
         }
        ]

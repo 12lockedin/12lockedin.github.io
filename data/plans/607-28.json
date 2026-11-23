@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Ingeniería Informática",
  "year": "2026",
- "generatedAt": "2026-11-16T13:30:47Z",
+ "generatedAt": "2026-11-23T15:28:03Z",
  "subjects": [
   {
    "code": "18647",
@@ -137,11 +137,7 @@
        "type": null,
        "slots": [
         {
-         "dates": "16.oct",
-         "room": "Aula 1.0.B01"
-        },
-        {
-         "dates": "11.dic",
+         "dates": "06.nov",
          "room": "Aula 1.0.B01"
         }
        ]
@@ -154,7 +150,11 @@
        "type": null,
        "slots": [
         {
-         "dates": "06.nov",
+         "dates": "16.oct",
+         "room": "Aula 1.0.B01"
+        },
+        {
+         "dates": "11.dic",
          "room": "Aula 1.0.B01"
         }
        ]

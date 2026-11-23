@@ -4,7 +4,7 @@
  "type": "grado",
  "name": "Doble Grado en Periodismo y Comunicación Audiovisual",
  "year": "2026",
- "generatedAt": "2026-11-16T13:25:50Z",
+ "generatedAt": "2026-11-23T15:22:44Z",
  "subjects": [
   {
    "code": "19408",
@@ -269,6 +269,23 @@
       {
        "day": 0,
        "start": "14:00",
+       "end": "18:15",
+       "room": "Aula LAB-17.1.12 Informática",
+       "type": "Básica",
+       "slots": [
+        {
+         "dates": "16.nov",
+         "room": "Aula LAB-17.1.12 Informática"
+        },
+        {
+         "dates": "30.nov",
+         "room": "Aula LAB-17.1.12 Informática"
+        }
+       ]
+      },
+      {
+       "day": 0,
+       "start": "14:00",
        "end": "15:00",
        "room": "Aulas 17.1.01 y TALLERES LABORATORIOS",
        "type": "Básica",
@@ -296,23 +313,6 @@
         {
          "dates": "30.nov",
          "room": "Aulas 17.1.01 y TALLERES LABORATORIOS"
-        }
-       ]
-      },
-      {
-       "day": 0,
-       "start": "14:00",
-       "end": "18:15",
-       "room": "Aula LAB-17.1.12 Informática",
-       "type": "Básica",
-       "slots": [
-        {
-         "dates": "16.nov",
-         "room": "Aula LAB-17.1.12 Informática"
-        },
-        {
-         "dates": "30.nov",
-         "room": "Aula LAB-17.1.12 Informática"
         }
        ]
       },
@@ -452,6 +452,31 @@
       {
        "day": 1,
        "start": "14:00",
+       "end": "18:15",
+       "room": "Aula LAB-17.1.12 Informática",
+       "type": "Básica",
+       "slots": [
+        {
+         "dates": "13.oct",
+         "room": "Aula LAB-17.1.12 Informática"
+        },
+        {
+         "dates": "27.oct",
+         "room": "Aula LAB-17.1.12 Informática"
+        },
+        {
+         "dates": "10.nov",
+         "room": "Aula LAB-17.1.12 Informática"
+        },
+        {
+         "dates": "24.nov-01.dic",
+         "room": "Aula LAB-17.1.12 Informática"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "14:00",
        "end": "15:00",
        "room": "Aulas 17.1.02 y TALLERES LABORATORIOS",
        "type": "Básica",
@@ -479,31 +504,6 @@
         {
          "dates": "24.nov",
          "room": "Aulas 17.1.02 y TALLERES LABORATORIOS"
-        }
-       ]
-      },
-      {
-       "day": 1,
-       "start": "14:00",
-       "end": "18:15",
-       "room": "Aula LAB-17.1.12 Informática",
-       "type": "Básica",
-       "slots": [
-        {
-         "dates": "13.oct",
-         "room": "Aula LAB-17.1.12 Informática"
-        },
-        {
-         "dates": "27.oct",
-         "room": "Aula LAB-17.1.12 Informática"
-        },
-        {
-         "dates": "10.nov",
-         "room": "Aula LAB-17.1.12 Informática"
-        },
-        {
-         "dates": "24.nov-01.dic",
-         "room": "Aula LAB-17.1.12 Informática"
         }
        ]
       },
@@ -542,19 +542,6 @@
       {
        "day": 2,
        "start": "14:00",
-       "end": "15:30",
-       "room": "Aula LAB-17.1.12 Informática",
-       "type": "Básica",
-       "slots": [
-        {
-         "dates": "07.oct",
-         "room": "Aula LAB-17.1.12 Informática"
-        }
-       ]
-      },
-      {
-       "day": 2,
-       "start": "14:00",
        "end": "15:00",
        "room": "Aulas 17.1.01 y TALLERES LABORATORIOS",
        "type": "Básica",
@@ -586,6 +573,19 @@
         {
          "dates": "02.dic",
          "room": "Aulas 17.1.01 y TALLERES LABORATORIOS"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "14:00",
+       "end": "15:30",
+       "room": "Aula LAB-17.1.12 Informática",
+       "type": "Básica",
+       "slots": [
+        {
+         "dates": "07.oct",
+         "room": "Aula LAB-17.1.12 Informática"
         }
        ]
       },

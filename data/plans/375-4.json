@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Responsabilidad Civil",
  "year": "2026",
- "generatedAt": "2026-11-16T12:49:08Z",
+ "generatedAt": "2026-11-23T14:42:35Z",
  "subjects": [
   {
    "code": "17379",
@@ -28,15 +28,11 @@
         },
         {
          "dates": "19.oct",
-         "room": "Aula 2.A.02"
-        },
-        {
-         "dates": "16.nov",
          "room": "Aula 1.A.05"
         },
         {
-         "dates": "23.nov-30.nov",
-         "room": "Aula 2.A.02"
+         "dates": "16.nov-30.nov",
+         "room": "Aula 1.A.05"
         }
        ]
       },
@@ -56,11 +52,20 @@
          "room": "Aula 2.A.02"
         },
         {
-         "dates": "16.nov",
+         "dates": "16.nov-30.nov",
          "room": "Aula 1.A.05"
-        },
+        }
+       ]
+      },
+      {
+       "day": 0,
+       "start": "19:00",
+       "end": "20:00",
+       "room": "Aula 2.A.02",
+       "type": "Máster oficial",
+       "slots": [
         {
-         "dates": "23.nov-30.nov",
+         "dates": "21.sep",
          "room": "Aula 2.A.02"
         }
        ]
@@ -78,7 +83,7 @@
         },
         {
          "dates": "19.oct",
-         "room": "Aula 2.A.02"
+         "room": "Aula 1.A.05"
         },
         {
          "dates": "16.nov",
@@ -86,20 +91,7 @@
         },
         {
          "dates": "30.nov",
-         "room": "Aula 2.A.02"
-        }
-       ]
-      },
-      {
-       "day": 0,
-       "start": "19:00",
-       "end": "20:00",
-       "room": "Aula 2.A.02",
-       "type": "Máster oficial",
-       "slots": [
-        {
-         "dates": "21.sep",
-         "room": "Aula 2.A.02"
+         "room": "Aula 1.A.05"
         }
        ]
       }
@@ -188,12 +180,8 @@
          "room": "Aula 2.A.02"
         },
         {
-         "dates": "17.nov",
+         "dates": "17.nov-01.dic",
          "room": "Aula 1.A.05"
-        },
-        {
-         "dates": "24.nov-01.dic",
-         "room": "Aula 2.A.02"
         }
        ]
       },
@@ -209,12 +197,8 @@
          "room": "Aula 2.A.02"
         },
         {
-         "dates": "17.nov",
+         "dates": "17.nov-01.dic",
          "room": "Aula 1.A.05"
-        },
-        {
-         "dates": "24.nov-01.dic",
-         "room": "Aula 2.A.02"
         }
        ]
       },
@@ -226,12 +210,8 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "17.nov",
+         "dates": "17.nov-01.dic",
          "room": "Aula 1.A.05"
-        },
-        {
-         "dates": "24.nov-01.dic",
-         "room": "Aula 2.A.02"
         }
        ]
       }
@@ -304,12 +284,12 @@
        "day": 2,
        "start": "16:00",
        "end": "17:30",
-       "room": "Aula 2.A.02",
+       "room": "Aula 1.A.05",
        "type": "Máster oficial",
        "slots": [
         {
          "dates": "02.dic",
-         "room": "Aula 2.A.02"
+         "room": "Aula 1.A.05"
         }
        ]
       },
@@ -317,12 +297,12 @@
        "day": 2,
        "start": "17:30",
        "end": "19:00",
-       "room": "Aula 2.A.02",
+       "room": "Aula 1.A.05",
        "type": "Máster oficial",
        "slots": [
         {
          "dates": "02.dic",
-         "room": "Aula 2.A.02"
+         "room": "Aula 1.A.05"
         }
        ]
       },
@@ -330,12 +310,12 @@
        "day": 2,
        "start": "19:00",
        "end": "20:30",
-       "room": "Aula 2.A.02",
+       "room": "Aula 1.A.05",
        "type": "Máster oficial",
        "slots": [
         {
          "dates": "02.dic",
-         "room": "Aula 2.A.02"
+         "room": "Aula 1.A.05"
         }
        ]
       },
@@ -343,12 +323,12 @@
        "day": 3,
        "start": "16:00",
        "end": "17:30",
-       "room": "Aula 2.A.02",
+       "room": "Aula 1.A.05",
        "type": "Máster oficial",
        "slots": [
         {
          "dates": "03.dic",
-         "room": "Aula 2.A.02"
+         "room": "Aula 1.A.05"
         }
        ]
       },
@@ -356,12 +336,12 @@
        "day": 3,
        "start": "17:30",
        "end": "19:00",
-       "room": "Aula 2.A.02",
+       "room": "Aula 1.A.05",
        "type": "Máster oficial",
        "slots": [
         {
          "dates": "03.dic",
-         "room": "Aula 2.A.02"
+         "room": "Aula 1.A.05"
         }
        ]
       },
@@ -369,24 +349,20 @@
        "day": 4,
        "start": "16:00",
        "end": "17:30",
-       "room": "Aula 2.A.02",
+       "room": "Aula 1.A.05",
        "type": "Máster oficial",
        "slots": [
         {
          "dates": "06.nov",
-         "room": "Aula 2.A.02"
+         "room": "Aula 1.A.05"
         },
         {
          "dates": "13.nov",
          "room": "Aula 0.A.10"
         },
         {
-         "dates": "20.nov",
+         "dates": "20.nov-27.nov",
          "room": "Aula 1.A.05"
-        },
-        {
-         "dates": "27.nov",
-         "room": "Aula 2.A.02"
         }
        ]
       },
@@ -394,24 +370,20 @@
        "day": 4,
        "start": "17:30",
        "end": "19:00",
-       "room": "Aula 2.A.02",
+       "room": "Aula 1.A.05",
        "type": "Máster oficial",
        "slots": [
         {
          "dates": "06.nov",
-         "room": "Aula 2.A.02"
+         "room": "Aula 1.A.05"
         },
         {
          "dates": "13.nov",
          "room": "Aula 0.A.10"
         },
         {
-         "dates": "20.nov",
+         "dates": "20.nov-27.nov",
          "room": "Aula 1.A.05"
-        },
-        {
-         "dates": "27.nov",
-         "room": "Aula 2.A.02"
         }
        ]
       }
@@ -492,12 +464,12 @@
        "day": 2,
        "start": "16:00",
        "end": "17:30",
-       "room": "Aula 2.A.02",
+       "room": "Aula 1.A.05",
        "type": "Máster oficial",
        "slots": [
         {
          "dates": "25.nov",
-         "room": "Aula 2.A.02"
+         "room": "Aula 1.A.05"
         }
        ]
       },
@@ -505,12 +477,12 @@
        "day": 2,
        "start": "17:30",
        "end": "19:00",
-       "room": "Aula 2.A.02",
+       "room": "Aula 1.A.05",
        "type": "Máster oficial",
        "slots": [
         {
          "dates": "25.nov",
-         "room": "Aula 2.A.02"
+         "room": "Aula 1.A.05"
         }
        ]
       },
@@ -530,12 +502,8 @@
          "room": "Aula 0.A.10"
         },
         {
-         "dates": "19.nov",
+         "dates": "19.nov-26.nov",
          "room": "Aula 1.A.05"
-        },
-        {
-         "dates": "26.nov",
-         "room": "Aula 2.A.02"
         }
        ]
       },
@@ -555,12 +523,8 @@
          "room": "Aula 0.A.10"
         },
         {
-         "dates": "19.nov",
+         "dates": "19.nov-26.nov",
          "room": "Aula 1.A.05"
-        },
-        {
-         "dates": "26.nov",
-         "room": "Aula 2.A.02"
         }
        ]
       },

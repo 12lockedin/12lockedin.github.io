@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Documental y Reportaje Transmedia",
  "year": "2026",
- "generatedAt": "2026-11-16T13:28:39Z",
+ "generatedAt": "2026-11-23T15:25:39Z",
  "subjects": [
   {
    "code": "20901",
@@ -27,12 +27,8 @@
          "room": "Aula 2.A.02"
         },
         {
-         "dates": "18.nov",
+         "dates": "18.nov-25.nov",
          "room": "Aula 2.A.06"
-        },
-        {
-         "dates": "25.nov",
-         "room": "Aula 2.A.02"
         }
        ]
       },
@@ -48,12 +44,8 @@
          "room": "Aula 2.A.02"
         },
         {
-         "dates": "18.nov",
+         "dates": "18.nov-25.nov",
          "room": "Aula 2.A.06"
-        },
-        {
-         "dates": "25.nov",
-         "room": "Aula 2.A.02"
         }
        ]
       },
@@ -69,12 +61,8 @@
          "room": "Aula 2.A.02"
         },
         {
-         "dates": "18.nov",
+         "dates": "18.nov-25.nov",
          "room": "Aula 2.A.06"
-        },
-        {
-         "dates": "25.nov",
-         "room": "Aula 2.A.02"
         }
        ]
       }
@@ -155,16 +143,12 @@
          "room": "Aula 2.A.02"
         },
         {
-         "dates": "17.nov",
+         "dates": "17.nov-01.dic",
          "room": "Aula 2.A.06"
         },
         {
-         "dates": "24.nov-01.dic",
-         "room": "Aula 2.A.02"
-        },
-        {
          "dates": "15.dic",
-         "room": "Aula 2.A.02"
+         "room": "Aula 2.A.06"
         }
        ]
       },
@@ -180,16 +164,12 @@
          "room": "Aula 2.A.02"
         },
         {
-         "dates": "17.nov",
+         "dates": "17.nov-01.dic",
          "room": "Aula 2.A.06"
         },
         {
-         "dates": "24.nov-01.dic",
-         "room": "Aula 2.A.02"
-        },
-        {
          "dates": "15.dic",
-         "room": "Aula 2.A.02"
+         "room": "Aula 2.A.06"
         }
        ]
       },
@@ -205,16 +185,12 @@
          "room": "Aula 2.A.02"
         },
         {
-         "dates": "17.nov",
+         "dates": "17.nov-01.dic",
          "room": "Aula 2.A.06"
         },
         {
-         "dates": "24.nov-01.dic",
-         "room": "Aula 2.A.02"
-        },
-        {
          "dates": "15.dic",
-         "room": "Aula 2.A.02"
+         "room": "Aula 2.A.06"
         }
        ]
       }
@@ -375,12 +351,8 @@
          "room": "Aula 0.A.10"
         },
         {
-         "dates": "20.nov",
+         "dates": "20.nov-18.dic",
          "room": "Aula 2.A.06"
-        },
-        {
-         "dates": "27.nov-18.dic",
-         "room": "Aula 2.A.02"
         }
        ]
       },
@@ -400,12 +372,8 @@
          "room": "Aula 0.A.10"
         },
         {
-         "dates": "20.nov",
+         "dates": "20.nov-18.dic",
          "room": "Aula 2.A.06"
-        },
-        {
-         "dates": "27.nov-18.dic",
-         "room": "Aula 2.A.02"
         }
        ]
       },
@@ -425,12 +393,8 @@
          "room": "Aula 0.A.10"
         },
         {
-         "dates": "20.nov",
+         "dates": "20.nov-18.dic",
          "room": "Aula 2.A.06"
-        },
-        {
-         "dates": "27.nov-18.dic",
-         "room": "Aula 2.A.02"
         }
        ]
       }
@@ -463,16 +427,12 @@
          "room": "Aula 2.A.02"
         },
         {
-         "dates": "16.nov",
+         "dates": "16.nov-30.nov",
          "room": "Aula 2.A.06"
         },
         {
-         "dates": "23.nov-30.nov",
-         "room": "Aula 2.A.02"
-        },
-        {
          "dates": "14.dic",
-         "room": "Aula 2.A.02"
+         "room": "Aula 2.A.06"
         }
        ]
       },
@@ -492,16 +452,12 @@
          "room": "Aula 2.A.02"
         },
         {
-         "dates": "16.nov",
+         "dates": "16.nov-30.nov",
          "room": "Aula 2.A.06"
         },
         {
-         "dates": "23.nov-30.nov",
-         "room": "Aula 2.A.02"
-        },
-        {
          "dates": "14.dic",
-         "room": "Aula 2.A.02"
+         "room": "Aula 2.A.06"
         }
        ]
       },
@@ -521,16 +477,12 @@
          "room": "Aula 2.A.02"
         },
         {
-         "dates": "16.nov",
+         "dates": "16.nov-30.nov",
          "room": "Aula 2.A.06"
         },
         {
-         "dates": "23.nov-30.nov",
-         "room": "Aula 2.A.02"
-        },
-        {
          "dates": "14.dic",
-         "room": "Aula 2.A.02"
+         "room": "Aula 2.A.06"
         }
        ]
       }

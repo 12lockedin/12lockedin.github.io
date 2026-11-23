@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Ingeniería de Diseño Microelectrónico",
  "year": "2026",
- "generatedAt": "2026-11-16T13:18:15Z",
+ "generatedAt": "2026-11-23T15:14:36Z",
  "subjects": [
   {
    "code": "20087",
@@ -331,6 +331,19 @@
        "slots": [
         {
          "dates": "10.nov-17.nov",
+         "room": "Aula 2.3.A03B"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "19:00",
+       "end": "20:30",
+       "room": "Aula 2.3.A03B",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "09.dic",
          "room": "Aula 2.3.A03B"
         }
        ]

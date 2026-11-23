@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Desarrollo Sostenible y Gobernanza Global/ Global Sustainable Development and Global Governance",
  "year": "2026",
- "generatedAt": "2026-11-16T13:07:47Z",
+ "generatedAt": "2026-11-23T15:03:12Z",
  "subjects": [
   {
    "code": "19157",
@@ -696,7 +696,7 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "10.nov",
+         "dates": "10.nov-17.nov",
          "room": "Aula 2.-1.A.01"
         }
        ]
@@ -735,8 +735,12 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "29.oct-19.nov",
+         "dates": "29.oct-12.nov",
          "room": "Aula 2.-1.A.01"
+        },
+        {
+         "dates": "19.nov",
+         "room": "Aula 0.A.07"
         },
         {
          "dates": "03.dic",
@@ -752,8 +756,12 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "29.oct-19.nov",
+         "dates": "29.oct-12.nov",
          "room": "Aula 2.-1.A.01"
+        },
+        {
+         "dates": "19.nov",
+         "room": "Aula 0.A.07"
         },
         {
          "dates": "03.dic",
@@ -1082,7 +1090,7 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "24.nov-01.dic",
+         "dates": "17.nov-01.dic",
          "room": "Aula 1.A.13"
         }
        ]
@@ -1095,7 +1103,7 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "24.nov-01.dic",
+         "dates": "17.nov-01.dic",
          "room": "Aula 1.A.13"
         }
        ]
@@ -1129,12 +1137,12 @@
       {
        "day": 3,
        "start": "16:00",
-       "end": "17:45",
+       "end": "17:30",
        "room": "Aula 1.A.13",
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "29.oct",
+         "dates": "12.nov",
          "room": "Aula 1.A.13"
         }
        ]
@@ -1142,12 +1150,12 @@
       {
        "day": 3,
        "start": "16:00",
-       "end": "17:30",
+       "end": "17:45",
        "room": "Aula 1.A.13",
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "12.nov",
+         "dates": "29.oct",
          "room": "Aula 1.A.13"
         }
        ]

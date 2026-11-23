@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Industria Conectada 4.0",
  "year": "2026",
- "generatedAt": "2026-11-16T12:58:25Z",
+ "generatedAt": "2026-11-23T14:52:33Z",
  "subjects": [
   {
    "code": "18043",
@@ -742,6 +742,32 @@
        "slots": [
         {
          "dates": "05.nov-17.dic",
+         "room": "Aula 0.A.05"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "12:00",
+       "end": "13:00",
+       "room": "Aula 0.A.05",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "14.ene",
+         "room": "Aula 0.A.05"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "13:00",
+       "end": "14:00",
+       "room": "Aula 0.A.05",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "14.ene",
          "room": "Aula 0.A.05"
         }
        ]

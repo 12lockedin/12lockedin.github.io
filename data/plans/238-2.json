@@ -4,7 +4,7 @@
  "type": "grado",
  "name": "Grado en Ingeniería en Tecnologías de Telecomunicación",
  "year": "2026",
- "generatedAt": "2026-11-16T12:43:58Z",
+ "generatedAt": "2026-11-23T14:36:28Z",
  "subjects": [
   {
    "code": "16101",
@@ -412,15 +412,15 @@
        ]
       },
       {
-       "day": 1,
-       "start": "12:30",
-       "end": "14:00",
-       "room": "Aula 4.2.E05",
+       "day": 0,
+       "start": "14:00",
+       "end": "15:30",
+       "room": "Aula 4.0.D03",
        "type": null,
        "slots": [
         {
-         "dates": "13.oct",
-         "room": "Aula 4.2.E05"
+         "dates": "30.nov",
+         "room": "Aula 4.0.D03"
         }
        ]
       },
@@ -438,6 +438,19 @@
         {
          "dates": "01.dic",
          "room": "LAB 4.0.B01A (Tª Señal)"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "12:30",
+       "end": "14:00",
+       "room": "Aula 4.2.E05",
+       "type": null,
+       "slots": [
+        {
+         "dates": "13.oct",
+         "room": "Aula 4.2.E05"
         }
        ]
       },
@@ -535,6 +548,36 @@
       {
        "day": 3,
        "start": "10:45",
+       "end": "12:00",
+       "room": "Aula 4.1.D03",
+       "type": null,
+       "slots": [
+        {
+         "dates": "22.oct",
+         "room": "Aula 4.1.D03"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "10:45",
+       "end": "12:15",
+       "room": "LAB 1.0.E01 (Electrónica)",
+       "type": null,
+       "slots": [
+        {
+         "dates": "01.oct",
+         "room": "LAB 1.0.E01 (Electrónica)"
+        },
+        {
+         "dates": "15.oct",
+         "room": "LAB 1.0.E01 (Electrónica)"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "10:45",
        "end": "12:15",
        "room": "Aula 4.0.E01",
        "type": null,
@@ -579,36 +622,6 @@
       },
       {
        "day": 3,
-       "start": "10:45",
-       "end": "12:15",
-       "room": "LAB 1.0.E01 (Electrónica)",
-       "type": null,
-       "slots": [
-        {
-         "dates": "01.oct",
-         "room": "LAB 1.0.E01 (Electrónica)"
-        },
-        {
-         "dates": "15.oct",
-         "room": "LAB 1.0.E01 (Electrónica)"
-        }
-       ]
-      },
-      {
-       "day": 3,
-       "start": "10:45",
-       "end": "12:00",
-       "room": "Aula 4.1.D03",
-       "type": null,
-       "slots": [
-        {
-         "dates": "22.oct",
-         "room": "Aula 4.1.D03"
-        }
-       ]
-      },
-      {
-       "day": 3,
        "start": "12:30",
        "end": "14:00",
        "room": "Aula 4.1.D03",
@@ -643,6 +656,32 @@
      "id": "1092",
      "kind": "reducido",
      "sessions": [
+      {
+       "day": 0,
+       "start": "09:00",
+       "end": "10:30",
+       "room": "Aula 4.0.E01",
+       "type": null,
+       "slots": [
+        {
+         "dates": "30.nov",
+         "room": "Aula 4.0.E01"
+        }
+       ]
+      },
+      {
+       "day": 0,
+       "start": "12:30",
+       "end": "14:00",
+       "room": "LAB 1.0.E01 (Electrónica)",
+       "type": null,
+       "slots": [
+        {
+         "dates": "28.sep",
+         "room": "LAB 1.0.E01 (Electrónica)"
+        }
+       ]
+      },
       {
        "day": 0,
        "start": "12:30",
@@ -685,19 +724,6 @@
         {
          "dates": "30.nov",
          "room": "LAB 1.1.F28"
-        }
-       ]
-      },
-      {
-       "day": 0,
-       "start": "12:30",
-       "end": "14:00",
-       "room": "LAB 1.0.E01 (Electrónica)",
-       "type": null,
-       "slots": [
-        {
-         "dates": "28.sep",
-         "room": "LAB 1.0.E01 (Electrónica)"
         }
        ]
       },
@@ -919,6 +945,19 @@
        "day": 2,
        "start": "10:45",
        "end": "12:15",
+       "room": "Aula 4.0.E03",
+       "type": null,
+       "slots": [
+        {
+         "dates": "04.nov",
+         "room": "Aula 4.0.E03"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "10:45",
+       "end": "12:15",
        "room": "Aula 4.2.E05",
        "type": null,
        "slots": [
@@ -929,19 +968,6 @@
         {
          "dates": "09.dic",
          "room": "Aula 4.2.E04"
-        }
-       ]
-      },
-      {
-       "day": 2,
-       "start": "10:45",
-       "end": "12:15",
-       "room": "Aula 4.0.E03",
-       "type": null,
-       "slots": [
-        {
-         "dates": "04.nov",
-         "room": "Aula 4.0.E03"
         }
        ]
       },
@@ -1545,6 +1571,19 @@
        "day": 4,
        "start": "15:30",
        "end": "17:00",
+       "room": "Aula 4.1.D03",
+       "type": null,
+       "slots": [
+        {
+         "dates": "20.nov",
+         "room": "Aula 4.1.D03"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "15:30",
+       "end": "17:00",
        "room": "Aula 4.2.E05",
        "type": null,
        "slots": [
@@ -1559,19 +1598,6 @@
         {
          "dates": "11.dic",
          "room": "Aula 4.2.E08"
-        }
-       ]
-      },
-      {
-       "day": 4,
-       "start": "15:30",
-       "end": "17:00",
-       "room": "Aula 4.1.D03",
-       "type": null,
-       "slots": [
-        {
-         "dates": "20.nov",
-         "room": "Aula 4.1.D03"
         }
        ]
       }
@@ -1676,7 +1702,11 @@
        "type": null,
        "slots": [
         {
-         "dates": "16.nov",
+         "dates": "19.oct",
+         "room": "Aula 4.0.D01"
+        },
+        {
+         "dates": "23.nov-30.nov",
          "room": "Aula 4.0.D01"
         }
        ]

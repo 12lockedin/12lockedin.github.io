@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Derecho Penal y Procesal Penal - Presencial",
  "year": "2026",
- "generatedAt": "2026-11-16T13:04:49Z",
+ "generatedAt": "2026-11-23T14:59:41Z",
  "subjects": [
   {
    "code": "11999",
@@ -1823,6 +1823,19 @@
        "slots": [
         {
          "dates": "12.may",
+         "room": "Aula 0.A.09"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "16:00",
+       "end": "17:30",
+       "room": "Aula 0.A.09",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "22.abr",
          "room": "Aula 0.A.09"
         }
        ]

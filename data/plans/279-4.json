@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Marketing - Presencial",
  "year": "2026",
- "generatedAt": "2026-11-16T12:45:09Z",
+ "generatedAt": "2026-11-23T14:38:00Z",
  "subjects": [
   {
    "code": "16226",
@@ -389,7 +389,15 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "12.nov-17.dic",
+         "dates": "12.nov",
+         "room": "Aula 2.A.03"
+        },
+        {
+         "dates": "19.nov",
+         "room": "Aula 0.A.07"
+        },
+        {
+         "dates": "26.nov-17.dic",
          "room": "Aula 2.A.03"
         },
         {
@@ -406,7 +414,15 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "12.nov-17.dic",
+         "dates": "12.nov",
+         "room": "Aula 2.A.03"
+        },
+        {
+         "dates": "19.nov",
+         "room": "Aula 0.A.07"
+        },
+        {
+         "dates": "26.nov-17.dic",
          "room": "Aula 2.A.03"
         },
         {

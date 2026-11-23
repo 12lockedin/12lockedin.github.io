@@ -4,7 +4,7 @@
  "type": "grado",
  "name": "Grado en Ingeniería de la Energía",
  "year": "2026",
- "generatedAt": "2026-11-16T13:05:17Z",
+ "generatedAt": "2026-11-23T15:00:15Z",
  "subjects": [
   {
    "code": "13966",
@@ -178,6 +178,23 @@
        "day": 3,
        "start": "12:30",
        "end": "14:00",
+       "room": "Aula 4.1.E01",
+       "type": null,
+       "slots": [
+        {
+         "dates": "08.oct",
+         "room": "Aula 4.1.E01"
+        },
+        {
+         "dates": "26.nov-10.dic",
+         "room": "Aula 2.3.D04"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "12:30",
+       "end": "14:00",
        "room": "Aula 2.3.A04",
        "type": null,
        "slots": [
@@ -188,19 +205,6 @@
         {
          "dates": "12.nov",
          "room": "Aula 2.3.D04"
-        }
-       ]
-      },
-      {
-       "day": 3,
-       "start": "12:30",
-       "end": "14:00",
-       "room": "Aula 4.1.E01",
-       "type": null,
-       "slots": [
-        {
-         "dates": "08.oct",
-         "room": "Aula 4.1.E01"
         }
        ]
       },
@@ -216,7 +220,15 @@
          "room": "Aula 2.3.C01"
         },
         {
-         "dates": "16.oct-11.dic",
+         "dates": "16.oct-20.nov",
+         "room": "Aula 2.3.C01"
+        },
+        {
+         "dates": "27.nov",
+         "room": "Aula 4.2.E04"
+        },
+        {
+         "dates": "04.dic-11.dic",
          "room": "Aula 2.3.C01"
         }
        ]
@@ -700,6 +712,19 @@
        ]
       },
       {
+       "day": 1,
+       "start": "19:00",
+       "end": "20:30",
+       "room": "Aula 1.1.G02",
+       "type": null,
+       "slots": [
+        {
+         "dates": "01.dic",
+         "room": "Aula 1.1.G02"
+        }
+       ]
+      },
+      {
        "day": 2,
        "start": "15:30",
        "end": "17:00",
@@ -883,12 +908,12 @@
        "day": 2,
        "start": "09:00",
        "end": "10:30",
-       "room": "Aula 1.0.B03",
+       "room": "LAB 4.S.B01 (Fisica)",
        "type": null,
        "slots": [
         {
-         "dates": "09.sep-09.dic",
-         "room": "Aula 1.0.B03"
+         "dates": "28.oct",
+         "room": "LAB 4.S.B01 (Fisica)"
         }
        ]
       },
@@ -896,12 +921,12 @@
        "day": 2,
        "start": "09:00",
        "end": "10:30",
-       "room": "LAB 4.S.B01 (Fisica)",
+       "room": "Aula 1.0.B03",
        "type": null,
        "slots": [
         {
-         "dates": "28.oct",
-         "room": "LAB 4.S.B01 (Fisica)"
+         "dates": "09.sep-09.dic",
+         "room": "Aula 1.0.B03"
         }
        ]
       },
@@ -1277,6 +1302,19 @@
        "day": 1,
        "start": "15:30",
        "end": "17:00",
+       "room": "Aula 2.3.C02",
+       "type": "Básica",
+       "slots": [
+        {
+         "dates": "03.nov",
+         "room": "Aula 2.3.C02"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "15:30",
+       "end": "17:00",
        "room": "Aula INF 1.2.G.02",
        "type": "Básica",
        "slots": [
@@ -1295,19 +1333,6 @@
         {
          "dates": "01.dic",
          "room": "Aula 1.1.G02"
-        }
-       ]
-      },
-      {
-       "day": 1,
-       "start": "15:30",
-       "end": "17:00",
-       "room": "Aula 2.3.C02",
-       "type": "Básica",
-       "slots": [
-        {
-         "dates": "03.nov",
-         "room": "Aula 2.3.C02"
         }
        ]
       },
@@ -1575,7 +1600,15 @@
          "room": "Aula 1.0.C01"
         },
         {
-         "dates": "16.oct-11.dic",
+         "dates": "16.oct-27.nov",
+         "room": "Aula 1.0.C01"
+        },
+        {
+         "dates": "04.dic",
+         "room": "Aula 4.2.E04"
+        },
+        {
+         "dates": "11.dic",
          "room": "Aula 1.0.C01"
         }
        ]
@@ -1830,6 +1863,23 @@
        "day": 0,
        "start": "19:00",
        "end": "20:30",
+       "room": "Aula 2.3.A05",
+       "type": "Obligatoria",
+       "slots": [
+        {
+         "dates": "07.sep-05.oct",
+         "room": "Aula 2.3.A05"
+        },
+        {
+         "dates": "09.nov-30.nov",
+         "room": "Aula 2.3.A05"
+        }
+       ]
+      },
+      {
+       "day": 0,
+       "start": "19:00",
+       "end": "20:30",
        "room": "Aula 2.3.C04",
        "type": "Obligatoria",
        "slots": [
@@ -1849,23 +1899,6 @@
         {
          "dates": "26.oct",
          "room": "Aula INF 7.0.J03 DUAL + TEL"
-        }
-       ]
-      },
-      {
-       "day": 0,
-       "start": "19:00",
-       "end": "20:30",
-       "room": "Aula 2.3.A05",
-       "type": "Obligatoria",
-       "slots": [
-        {
-         "dates": "07.sep-05.oct",
-         "room": "Aula 2.3.A05"
-        },
-        {
-         "dates": "09.nov-30.nov",
-         "room": "Aula 2.3.A05"
         }
        ]
       },
@@ -1920,33 +1953,6 @@
         {
          "dates": "11.nov",
          "room": "Aula INF 7.0.J03 DUAL + TEL"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "code": "14018",
-   "name": "CIENCIA E ING MATERIALES, 2º,2ºC",
-   "course": 2,
-   "term": 1,
-   "groups": [
-    {
-     "id": "1029",
-     "kind": "reducido",
-     "sessions": [
-      {
-       "day": 0,
-       "start": "19:00",
-       "end": "20:30",
-       "room": "Aula 2.3.D05",
-       "type": null,
-       "slots": [
-        {
-         "dates": "25.ene",
-         "room": "Aula 2.3.D05"
         }
        ]
       }
@@ -2919,7 +2925,15 @@
        "type": null,
        "slots": [
         {
-         "dates": "14.dic",
+         "dates": "07.sep-05.oct",
+         "room": "Aula 1.0.H03"
+        },
+        {
+         "dates": "19.oct-26.oct",
+         "room": "Aula 1.0.H03"
+        },
+        {
+         "dates": "09.nov-30.nov",
          "room": "Aula 1.0.H03"
         }
        ]
@@ -3150,6 +3164,19 @@
        "day": 2,
        "start": "09:00",
        "end": "10:30",
+       "room": "LAB 1.0.S01 (Ing Electrica)",
+       "type": "Obligatoria",
+       "slots": [
+        {
+         "dates": "02.dic",
+         "room": "LAB 1.0.S01 (Ing Electrica)"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "09:00",
+       "end": "10:30",
        "room": "Aula INF 1.2.G.01",
        "type": "Obligatoria",
        "slots": [
@@ -3159,19 +3186,6 @@
         },
         {
          "dates": "14.oct",
-         "room": "LAB 1.0.S01 (Ing Electrica)"
-        }
-       ]
-      },
-      {
-       "day": 2,
-       "start": "09:00",
-       "end": "10:30",
-       "room": "LAB 1.0.S01 (Ing Electrica)",
-       "type": "Obligatoria",
-       "slots": [
-        {
-         "dates": "02.dic",
          "room": "LAB 1.0.S01 (Ing Electrica)"
         }
        ]
@@ -3206,6 +3220,10 @@
         },
         {
          "dates": "27.nov",
+         "room": "LAB 1.0.S01 (Ing Electrica)"
+        },
+        {
+         "dates": "11.dic",
          "room": "LAB 1.0.S01 (Ing Electrica)"
         }
        ]

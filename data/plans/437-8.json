@@ -4,7 +4,7 @@
  "type": "grado",
  "name": "Doble Grado en Ingeniería Informática y Administración de Empresas",
  "year": "2026",
- "generatedAt": "2026-11-16T12:59:52Z",
+ "generatedAt": "2026-11-23T14:54:06Z",
  "subjects": [
   {
    "code": "19408",
@@ -224,15 +224,7 @@
        "type": null,
        "slots": [
         {
-         "dates": "07.sep-05.oct",
-         "room": "Aula 1.0.A05"
-        },
-        {
-         "dates": "19.oct-26.oct",
-         "room": "Aula 1.0.A05"
-        },
-        {
-         "dates": "09.nov-30.nov",
+         "dates": "14.dic",
          "room": "Aula 1.0.A05"
         }
        ]
@@ -1052,19 +1044,7 @@
        "type": null,
        "slots": [
         {
-         "dates": "09.oct",
-         "room": "Aula 1.0.A06"
-        },
-        {
-         "dates": "23.oct",
-         "room": "Aula 1.0.A06"
-        },
-        {
-         "dates": "27.nov",
-         "room": "Aula 1.0.A06"
-        },
-        {
-         "dates": "11.dic",
+         "dates": "20.nov",
          "room": "Aula 1.0.A06"
         }
        ]

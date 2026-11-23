@@ -1,7 +1,7 @@
 {
  "year": "2026",
- "generatedAt": "2026-11-16T12:43:04Z",
- "count": 216,
+ "generatedAt": "2026-11-23T14:35:30Z",
+ "count": 215,
  "programmes": [
   {
    "type": "grado",
@@ -62,13 +62,6 @@
   {
    "type": "grado",
    "plan": 574,
-   "centro": 1,
-   "name": "Doble Grado en Derecho y Ciencias Políticas",
-   "campus": "Getafe"
-  },
-  {
-   "type": "grado",
-   "plan": 175,
    "centro": 1,
    "name": "Doble Grado en Derecho y Ciencias Políticas",
    "campus": "Getafe"

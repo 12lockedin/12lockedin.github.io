@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Dirección de Empresas- Master in Management",
  "year": "2026",
- "generatedAt": "2026-11-16T12:53:57Z",
+ "generatedAt": "2026-11-23T14:47:48Z",
  "subjects": [
   {
    "code": "17858",
@@ -541,12 +541,12 @@
       {
        "day": 2,
        "start": "11:45",
-       "end": "12:15",
+       "end": "13:15",
        "room": "Aula 0.A.04",
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "09.sep-23.sep",
+         "dates": "30.sep-21.oct",
          "room": "Aula 0.A.04"
         }
        ]
@@ -554,12 +554,12 @@
       {
        "day": 2,
        "start": "11:45",
-       "end": "13:15",
+       "end": "12:15",
        "room": "Aula 0.A.04",
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "30.sep-21.oct",
+         "dates": "09.sep-23.sep",
          "room": "Aula 0.A.04"
         }
        ]

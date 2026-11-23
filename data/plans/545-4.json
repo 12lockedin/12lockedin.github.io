@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Ingeniería Biomecánica y Dispositivos Médicos",
  "year": "2026",
- "generatedAt": "2026-11-16T13:18:05Z",
+ "generatedAt": "2026-11-23T15:14:25Z",
  "subjects": [
   {
    "code": "20077",
@@ -90,6 +90,19 @@
       {
        "day": 0,
        "start": "15:30",
+       "end": "20:30",
+       "room": "Aula 7.2.H03",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "28.sep-05.oct",
+         "room": "Aula 7.2.H03"
+        }
+       ]
+      },
+      {
+       "day": 0,
+       "start": "15:30",
        "end": "18:45",
        "room": "Aula 7.2.H03",
        "type": "Máster oficial",
@@ -100,19 +113,6 @@
         },
         {
          "dates": "19.oct",
-         "room": "Aula 7.2.H03"
-        }
-       ]
-      },
-      {
-       "day": 0,
-       "start": "15:30",
-       "end": "20:30",
-       "room": "Aula 7.2.H03",
-       "type": "Máster oficial",
-       "slots": [
-        {
-         "dates": "28.sep-05.oct",
          "room": "Aula 7.2.H03"
         }
        ]
@@ -360,6 +360,31 @@
       {
        "day": 3,
        "start": "17:15",
+       "end": "20:30",
+       "room": "Aula 7.2.H03",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "10.sep-17.sep",
+         "room": "Aula 7.2.H03"
+        },
+        {
+         "dates": "01.oct",
+         "room": "Aula 7.2.H03"
+        },
+        {
+         "dates": "22.oct",
+         "room": "Aula 7.2.H03"
+        },
+        {
+         "dates": "19.nov-17.dic",
+         "room": "Aula 7.2.H03"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "17:15",
        "end": "18:45",
        "room": "Aula 7.2.H03",
        "type": "Máster oficial",
@@ -383,31 +408,10 @@
         {
          "dates": "12.nov",
          "room": "Aula INF 1.2.G.02"
-        }
-       ]
-      },
-      {
-       "day": 3,
-       "start": "17:15",
-       "end": "20:30",
-       "room": "Aula 7.2.H03",
-       "type": "Máster oficial",
-       "slots": [
-        {
-         "dates": "10.sep-17.sep",
-         "room": "Aula 7.2.H03"
         },
         {
-         "dates": "01.oct",
-         "room": "Aula 7.2.H03"
-        },
-        {
-         "dates": "22.oct",
-         "room": "Aula 7.2.H03"
-        },
-        {
-         "dates": "19.nov-17.dic",
-         "room": "Aula 7.2.H03"
+         "dates": "26.nov",
+         "room": "Aula 7.1.H01"
         }
        ]
       },
@@ -437,10 +441,6 @@
         {
          "dates": "12.nov",
          "room": "Aula 7.2.H03"
-        },
-        {
-         "dates": "26.nov",
-         "room": "Aula 7.2.H01"
         }
        ]
       }

@@ -4,7 +4,7 @@
  "type": "grado",
  "name": "Grado en Derecho",
  "year": "2026",
- "generatedAt": "2026-11-16T12:52:46Z",
+ "generatedAt": "2026-11-23T14:46:30Z",
  "subjects": [
   {
    "code": "19408",
@@ -119,6 +119,19 @@
      "kind": "magistral",
      "sessions": [
       {
+       "day": 1,
+       "start": "12:30",
+       "end": "14:00",
+       "room": "Aula 1.0.A01",
+       "type": null,
+       "slots": [
+        {
+         "dates": "17.nov",
+         "room": "Aula 1.0.A01"
+        }
+       ]
+      },
+      {
        "day": 2,
        "start": "10:45",
        "end": "12:15",
@@ -137,6 +150,19 @@
      "id": "11",
      "kind": "magistral",
      "sessions": [
+      {
+       "day": 1,
+       "start": "14:30",
+       "end": "16:00",
+       "room": "Aula 1.0.A01",
+       "type": null,
+       "slots": [
+        {
+         "dates": "17.nov",
+         "room": "Aula 1.0.A01"
+        }
+       ]
+      },
       {
        "day": 2,
        "start": "12:30",
@@ -594,12 +620,38 @@
        "day": 3,
        "start": "10:45",
        "end": "12:15",
+       "room": "Aula 1.1.A10",
+       "type": null,
+       "slots": [
+        {
+         "dates": "19.nov",
+         "room": "Aula 1.1.A10"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "10:45",
+       "end": "12:15",
        "room": "Aula 1.0.B03",
        "type": null,
        "slots": [
         {
          "dates": "10.sep-10.dic",
          "room": "Aula 1.0.B03"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "10:45",
+       "end": "12:15",
+       "room": "Aula 1.1.A10",
+       "type": null,
+       "slots": [
+        {
+         "dates": "20.nov",
+         "room": "Aula 1.1.A10"
         }
        ]
       },

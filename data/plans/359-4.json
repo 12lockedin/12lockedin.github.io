@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Comunicación Publicitaria",
  "year": "2026",
- "generatedAt": "2026-11-16T12:48:12Z",
+ "generatedAt": "2026-11-23T14:41:25Z",
  "subjects": [
   {
    "code": "17118",
@@ -16,48 +16,40 @@
      "id": "1",
      "sessions": [
       {
-       "day": 1,
+       "day": 4,
        "start": "09:00",
        "end": "10:30",
        "room": "Aula 1.A.11",
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "10.nov-01.dic",
-         "room": "Aula 1.A.11"
-        },
-        {
-         "dates": "15.dic",
+         "dates": "20.nov-27.nov",
          "room": "Aula 1.A.11"
         }
        ]
       },
       {
-       "day": 1,
+       "day": 4,
        "start": "10:45",
        "end": "12:15",
        "room": "Aula 1.A.11",
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "10.nov-01.dic",
-         "room": "Aula 1.A.11"
-        },
-        {
-         "dates": "15.dic",
+         "dates": "20.nov-18.dic",
          "room": "Aula 1.A.11"
         }
        ]
       },
       {
-       "day": 1,
+       "day": 4,
        "start": "12:30",
        "end": "14:00",
        "room": "Aula 1.A.11",
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "10.nov-01.dic",
+         "dates": "13.nov-18.dic",
          "room": "Aula 1.A.11"
         }
        ]
@@ -218,40 +210,73 @@
      "id": "1",
      "sessions": [
       {
-       "day": 3,
+       "day": 0,
        "start": "09:00",
        "end": "10:30",
        "room": "Aula 1.A.11",
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "12.nov-10.dic",
+         "dates": "16.nov",
+         "room": "Aula 1.A.11"
+        },
+        {
+         "dates": "30.nov",
+         "room": "Aula 1.A.11"
+        },
+        {
+         "dates": "14.dic",
          "room": "Aula 1.A.11"
         }
        ]
       },
       {
-       "day": 3,
+       "day": 0,
        "start": "10:45",
        "end": "12:15",
        "room": "Aula 1.A.11",
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "12.nov-10.dic",
+         "dates": "16.nov",
+         "room": "Aula 1.A.11"
+        },
+        {
+         "dates": "30.nov",
+         "room": "Aula 1.A.11"
+        },
+        {
+         "dates": "14.dic",
          "room": "Aula 1.A.11"
         }
        ]
       },
       {
-       "day": 3,
-       "start": "12:30",
-       "end": "14:00",
+       "day": 4,
+       "start": "09:00",
+       "end": "10:30",
        "room": "Aula 1.A.11",
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "12.nov-03.dic",
+         "dates": "13.nov",
+         "room": "Aula 1.A.11"
+        },
+        {
+         "dates": "04.dic",
+         "room": "Aula 1.A.11"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "10:45",
+       "end": "12:15",
+       "room": "Aula 1.A.11",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "13.nov",
          "room": "Aula 1.A.11"
         }
        ]
@@ -385,7 +410,7 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "11.nov-09.dic",
+         "dates": "11.nov-16.dic",
          "room": "Aula 1.A.11"
         }
        ]
@@ -398,7 +423,7 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "11.nov-09.dic",
+         "dates": "11.nov-16.dic",
          "room": "Aula 1.A.11"
         }
        ]
@@ -411,7 +436,7 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "11.nov-02.dic",
+         "dates": "11.nov-18.nov",
          "room": "Aula 1.A.11"
         }
        ]
@@ -437,11 +462,7 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "16.nov-30.nov",
-         "room": "Aula 1.A.11"
-        },
-        {
-         "dates": "14.dic",
+         "dates": "23.nov",
          "room": "Aula 1.A.11"
         }
        ]
@@ -454,11 +475,7 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "16.nov-30.nov",
-         "room": "Aula 1.A.11"
-        },
-        {
-         "dates": "14.dic",
+         "dates": "23.nov",
          "room": "Aula 1.A.11"
         }
        ]
@@ -471,54 +488,70 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "16.nov",
-         "room": "Aula 1.A.11"
-        },
-        {
-         "dates": "30.nov",
-         "room": "Aula 1.A.11"
-        },
-        {
-         "dates": "14.dic",
+         "dates": "23.nov",
          "room": "Aula 1.A.11"
         }
        ]
       },
       {
-       "day": 2,
+       "day": 1,
        "start": "09:00",
        "end": "10:30",
        "room": "Aula 1.A.11",
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "16.dic",
+         "dates": "10.nov-17.nov",
+         "room": "Aula 1.A.11"
+        },
+        {
+         "dates": "01.dic",
+         "room": "Aula 1.A.11"
+        },
+        {
+         "dates": "15.dic",
          "room": "Aula 1.A.11"
         }
        ]
       },
       {
-       "day": 2,
+       "day": 1,
        "start": "10:45",
        "end": "12:15",
        "room": "Aula 1.A.11",
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "16.dic",
+         "dates": "10.nov-17.nov",
+         "room": "Aula 1.A.11"
+        },
+        {
+         "dates": "01.dic",
+         "room": "Aula 1.A.11"
+        },
+        {
+         "dates": "15.dic",
          "room": "Aula 1.A.11"
         }
        ]
       },
       {
-       "day": 2,
+       "day": 1,
        "start": "12:30",
        "end": "14:00",
        "room": "Aula 1.A.11",
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "16.dic",
+         "dates": "10.nov-17.nov",
+         "room": "Aula 1.A.11"
+        },
+        {
+         "dates": "01.dic",
+         "room": "Aula 1.A.11"
+        },
+        {
+         "dates": "15.dic",
          "room": "Aula 1.A.11"
         }
        ]
@@ -589,40 +622,40 @@
      "id": "1",
      "sessions": [
       {
-       "day": 4,
+       "day": 3,
        "start": "09:00",
        "end": "10:30",
        "room": "Aula 1.A.11",
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "13.nov-11.dic",
+         "dates": "12.nov-10.dic",
          "room": "Aula 1.A.11"
         }
        ]
       },
       {
-       "day": 4,
+       "day": 3,
        "start": "10:45",
        "end": "12:15",
        "room": "Aula 1.A.11",
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "13.nov-11.dic",
+         "dates": "12.nov-10.dic",
          "room": "Aula 1.A.11"
         }
        ]
       },
       {
-       "day": 4,
+       "day": 3,
        "start": "12:30",
        "end": "14:00",
        "room": "Aula 1.A.11",
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "13.nov-04.dic",
+         "dates": "12.nov-03.dic",
          "room": "Aula 1.A.11"
         }
        ]

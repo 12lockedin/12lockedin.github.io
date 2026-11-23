@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Robótica y Automatización",
  "year": "2026",
- "generatedAt": "2026-11-16T12:45:23Z",
+ "generatedAt": "2026-11-23T14:38:15Z",
  "subjects": [
   {
    "code": "14922",
@@ -454,6 +454,19 @@
     {
      "id": "1",
      "sessions": [
+      {
+       "day": 1,
+       "start": "10:45",
+       "end": "12:15",
+       "room": "Aula 2.0.C05",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "24.nov",
+         "room": "Aula 2.0.C05"
+        }
+       ]
+      },
       {
        "day": 2,
        "start": "12:30",

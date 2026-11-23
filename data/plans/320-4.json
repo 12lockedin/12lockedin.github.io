@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Cine y Televisión",
  "year": "2026",
- "generatedAt": "2026-11-16T12:46:12Z",
+ "generatedAt": "2026-11-23T14:39:10Z",
  "subjects": [
   {
    "code": "12307",
@@ -130,7 +130,7 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "20.nov-27.nov",
+         "dates": "20.nov-18.dic",
          "room": "Aula -1.A.06"
         }
        ]
@@ -156,7 +156,7 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "20.nov-27.nov",
+         "dates": "20.nov-18.dic",
          "room": "Aula -1.A.06"
         }
        ]
@@ -283,6 +283,10 @@
         {
          "dates": "22.oct",
          "room": "Aula -1.A.06"
+        },
+        {
+         "dates": "10.dic",
+         "room": "Aula -1.A.06"
         }
        ]
       },
@@ -295,6 +299,10 @@
        "slots": [
         {
          "dates": "22.oct",
+         "room": "Aula -1.A.06"
+        },
+        {
+         "dates": "10.dic",
          "room": "Aula -1.A.06"
         }
        ]
@@ -532,39 +540,7 @@
    "name": "Los Oficios del Audiovisual",
    "course": 1,
    "term": 1,
-   "groups": [
-    {
-     "id": "1",
-     "sessions": [
-      {
-       "day": 2,
-       "start": "10:45",
-       "end": "12:15",
-       "room": "Aula -1.A.06",
-       "type": "Máster oficial",
-       "slots": [
-        {
-         "dates": "02.dic-16.dic",
-         "room": "Aula -1.A.06"
-        }
-       ]
-      },
-      {
-       "day": 2,
-       "start": "12:30",
-       "end": "14:00",
-       "room": "Aula -1.A.06",
-       "type": "Máster oficial",
-       "slots": [
-        {
-         "dates": "02.dic-16.dic",
-         "room": "Aula -1.A.06"
-        }
-       ]
-      }
-     ]
-    }
-   ]
+   "groups": []
   },
   {
    "code": "12313",
@@ -577,15 +553,37 @@
      "sessions": [
       {
        "day": 0,
+       "start": "10:00",
+       "end": "11:30",
+       "room": "Aula -1.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "14.dic",
+         "room": "Aula -1.A.06"
+        }
+       ]
+      },
+      {
+       "day": 0,
        "start": "10:45",
        "end": "12:15",
        "room": "Aula -1.A.06",
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "23.nov-30.nov",
+         "dates": "23.nov",
          "room": "Aula -1.A.06"
-        },
+        }
+       ]
+      },
+      {
+       "day": 0,
+       "start": "11:45",
+       "end": "13:15",
+       "room": "Aula -1.A.06",
+       "type": "Máster oficial",
+       "slots": [
         {
          "dates": "14.dic",
          "room": "Aula -1.A.06"
@@ -600,11 +598,7 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "23.nov-30.nov",
-         "room": "Aula -1.A.06"
-        },
-        {
-         "dates": "14.dic",
+         "dates": "23.nov",
          "room": "Aula -1.A.06"
         }
        ]
@@ -619,6 +613,10 @@
         {
          "dates": "18.nov",
          "room": "Aula -1.A.06"
+        },
+        {
+         "dates": "02.dic-16.dic",
+         "room": "Aula -1.A.06"
         }
        ]
       },
@@ -631,6 +629,10 @@
        "slots": [
         {
          "dates": "18.nov",
+         "room": "Aula -1.A.06"
+        },
+        {
+         "dates": "02.dic-16.dic",
          "room": "Aula -1.A.06"
         }
        ]
@@ -675,6 +677,45 @@
      "id": "1",
      "sessions": [
       {
+       "day": 0,
+       "start": "10:00",
+       "end": "11:30",
+       "room": "Aula -1.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "30.nov",
+         "room": "Aula -1.A.06"
+        }
+       ]
+      },
+      {
+       "day": 0,
+       "start": "11:45",
+       "end": "13:15",
+       "room": "Aula -1.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "30.nov",
+         "room": "Aula -1.A.06"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "10:00",
+       "end": "11:30",
+       "room": "Aula -1.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "15.dic",
+         "room": "Aula -1.A.06"
+        }
+       ]
+      },
+      {
        "day": 1,
        "start": "10:45",
        "end": "12:15",
@@ -684,7 +725,16 @@
         {
          "dates": "01.dic",
          "room": "Aula -1.A.06"
-        },
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "11:45",
+       "end": "14:00",
+       "room": "Aula -1.A.06",
+       "type": "Máster oficial",
+       "slots": [
         {
          "dates": "15.dic",
          "room": "Aula -1.A.06"
@@ -700,10 +750,6 @@
        "slots": [
         {
          "dates": "01.dic",
-         "room": "Aula -1.A.06"
-        },
-        {
-         "dates": "15.dic",
          "room": "Aula -1.A.06"
         }
        ]
@@ -735,27 +781,35 @@
        ]
       },
       {
-       "day": 4,
-       "start": "10:45",
-       "end": "12:15",
+       "day": 3,
+       "start": "10:00",
+       "end": "11:30",
        "room": "Aula -1.A.06",
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "11.dic",
+         "dates": "03.dic",
+         "room": "Aula -1.A.06"
+        },
+        {
+         "dates": "17.dic",
          "room": "Aula -1.A.06"
         }
        ]
       },
       {
-       "day": 4,
-       "start": "12:30",
+       "day": 3,
+       "start": "11:45",
        "end": "14:00",
        "room": "Aula -1.A.06",
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "11.dic",
+         "dates": "03.dic",
+         "room": "Aula -1.A.06"
+        },
+        {
+         "dates": "17.dic",
          "room": "Aula -1.A.06"
         }
        ]
