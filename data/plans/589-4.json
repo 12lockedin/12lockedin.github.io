@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Ciencia y Tecnología Aeroespaciales",
  "year": "2026",
- "generatedAt": "2026-11-23T15:25:30Z",
+ "generatedAt": "2026-11-30T16:28:09Z",
  "subjects": [
   {
    "code": "12435",
@@ -449,6 +449,19 @@
        ]
       },
       {
+       "day": 0,
+       "start": "19:00",
+       "end": "20:30",
+       "room": "Aula 7.2.J04",
+       "type": null,
+       "slots": [
+        {
+         "dates": "30.nov",
+         "room": "Aula 7.2.J04"
+        }
+       ]
+      },
+      {
        "day": 2,
        "start": "17:15",
        "end": "18:45",
@@ -471,6 +484,10 @@
         {
          "dates": "04.nov-25.nov",
          "room": "Aula 7.2.J02"
+        },
+        {
+         "dates": "09.dic",
+         "room": "Aula 7.2.J04"
         }
        ]
       },
@@ -504,12 +521,12 @@
        "day": 0,
        "start": "15:30",
        "end": "17:00",
-       "room": "Aula 7.1.J03",
+       "room": "Aula 7.2.J04",
        "type": null,
        "slots": [
         {
-         "dates": "09.nov",
-         "room": "Aula 7.1.J03"
+         "dates": "26.oct",
+         "room": "Aula 7.2.J04"
         }
        ]
       },
@@ -517,12 +534,12 @@
        "day": 0,
        "start": "15:30",
        "end": "17:00",
-       "room": "Aula 7.2.J04",
+       "room": "Aula 7.1.J03",
        "type": null,
        "slots": [
         {
-         "dates": "26.oct",
-         "room": "Aula 7.2.J04"
+         "dates": "09.nov",
+         "room": "Aula 7.1.J03"
         }
        ]
       },
@@ -845,6 +862,19 @@
      "sessions": [
       {
        "day": 0,
+       "start": "15:30",
+       "end": "17:00",
+       "room": "Aula 7.1.J03",
+       "type": null,
+       "slots": [
+        {
+         "dates": "30.nov",
+         "room": "Aula 7.1.J03"
+        }
+       ]
+      },
+      {
+       "day": 0,
        "start": "17:15",
        "end": "18:45",
        "room": "Aula 7.1.J03",
@@ -859,7 +889,11 @@
          "room": "Aula 7.1.J03"
         },
         {
-         "dates": "09.nov-30.nov",
+         "dates": "09.nov-16.nov",
+         "room": "Aula 7.1.J03"
+        },
+        {
+         "dates": "30.nov",
          "room": "Aula 7.1.J03"
         }
        ]
@@ -874,6 +908,19 @@
         {
          "dates": "13.oct",
          "room": "Aula 7.2.J02"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "14:00",
+       "end": "15:30",
+       "room": "Aula 7.1.J03",
+       "type": null,
+       "slots": [
+        {
+         "dates": "02.dic",
+         "room": "Aula 7.1.J03"
         }
        ]
       },
@@ -929,6 +976,19 @@
         {
          "dates": "05.nov",
          "room": "Aula 7.1.J05"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "14:00",
+       "end": "15:30",
+       "room": "Aula 7.1.J03",
+       "type": null,
+       "slots": [
+        {
+         "dates": "11.dic",
+         "room": "Aula 7.1.J03"
         }
        ]
       }
@@ -1009,12 +1069,12 @@
        "day": 3,
        "start": "15:30",
        "end": "17:00",
-       "room": "LAB 7.0.H04 (Aero)",
+       "room": "Aula 7.2.J04",
        "type": null,
        "slots": [
         {
-         "dates": "15.oct",
-         "room": "LAB 7.0.H04 (Aero)"
+         "dates": "19.nov",
+         "room": "Aula 7.2.J04"
         }
        ]
       },
@@ -1022,12 +1082,12 @@
        "day": 3,
        "start": "15:30",
        "end": "17:00",
-       "room": "Aula 7.2.J04",
+       "room": "LAB 7.0.H04 (Aero)",
        "type": null,
        "slots": [
         {
-         "dates": "19.nov",
-         "room": "Aula 7.2.J04"
+         "dates": "15.oct",
+         "room": "LAB 7.0.H04 (Aero)"
         }
        ]
       },
@@ -1052,12 +1112,12 @@
        "day": 3,
        "start": "19:00",
        "end": "20:30",
-       "room": "Aula 7.1.J03",
+       "room": "LAB 7.0.H04 (Aero)",
        "type": null,
        "slots": [
         {
-         "dates": "01.oct",
-         "room": "Aula 7.1.J03"
+         "dates": "15.oct",
+         "room": "LAB 7.0.H04 (Aero)"
         }
        ]
       },
@@ -1065,12 +1125,12 @@
        "day": 3,
        "start": "19:00",
        "end": "20:30",
-       "room": "LAB 7.0.H04 (Aero)",
+       "room": "Aula 7.1.J03",
        "type": null,
        "slots": [
         {
-         "dates": "15.oct",
-         "room": "LAB 7.0.H04 (Aero)"
+         "dates": "01.oct",
+         "room": "Aula 7.1.J03"
         }
        ]
       }
@@ -1090,19 +1150,6 @@
       {
        "day": 0,
        "start": "09:00",
-       "end": "15:00",
-       "room": "Aula 7.2.H03",
-       "type": "Máster oficial",
-       "slots": [
-        {
-         "dates": "30.nov",
-         "room": "Aula 7.2.H03"
-        }
-       ]
-      },
-      {
-       "day": 0,
-       "start": "09:00",
        "end": "10:30",
        "room": "Aula 1.2.G04",
        "type": "Máster oficial",
@@ -1118,6 +1165,19 @@
         {
          "dates": "09.nov-16.nov",
          "room": "Aula 1.2.G04"
+        }
+       ]
+      },
+      {
+       "day": 0,
+       "start": "09:00",
+       "end": "15:00",
+       "room": "Aula 7.2.H03",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "30.nov",
+         "room": "Aula 7.2.H03"
         }
        ]
       },
@@ -1194,6 +1254,19 @@
        "day": 1,
        "start": "17:15",
        "end": "18:45",
+       "room": "Aula * DOCENCIA EXTERNA LEGANES",
+       "type": null,
+       "slots": [
+        {
+         "dates": "27.oct",
+         "room": "Aula * DOCENCIA EXTERNA LEGANES"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "17:15",
+       "end": "18:45",
        "room": "Aula 7.1.J04",
        "type": null,
        "slots": [
@@ -1209,32 +1282,6 @@
       },
       {
        "day": 1,
-       "start": "17:15",
-       "end": "18:45",
-       "room": "Aula * DOCENCIA EXTERNA LEGANES",
-       "type": null,
-       "slots": [
-        {
-         "dates": "27.oct",
-         "room": "Aula * DOCENCIA EXTERNA LEGANES"
-        }
-       ]
-      },
-      {
-       "day": 1,
-       "start": "19:00",
-       "end": "20:30",
-       "room": "Aula * DOCENCIA EXTERNA LEGANES",
-       "type": null,
-       "slots": [
-        {
-         "dates": "27.oct",
-         "room": "Aula * DOCENCIA EXTERNA LEGANES"
-        }
-       ]
-      },
-      {
-       "day": 1,
        "start": "19:00",
        "end": "20:30",
        "room": "Aula 7.1.J04",
@@ -1243,6 +1290,19 @@
         {
          "dates": "03.nov",
          "room": "Aula 7.1.J04"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "19:00",
+       "end": "20:30",
+       "room": "Aula * DOCENCIA EXTERNA LEGANES",
+       "type": null,
+       "slots": [
+        {
+         "dates": "27.oct",
+         "room": "Aula * DOCENCIA EXTERNA LEGANES"
         }
        ]
       },
@@ -1332,19 +1392,6 @@
        "day": 1,
        "start": "14:00",
        "end": "15:30",
-       "room": "Aulas INF 7.0.J02 DUAL+ TEL y INF 7.0.J05 DUAL",
-       "type": null,
-       "slots": [
-        {
-         "dates": "15.dic",
-         "room": "Aulas INF 7.0.J02 DUAL+ TEL y INF 7.0.J05 DUAL"
-        }
-       ]
-      },
-      {
-       "day": 1,
-       "start": "14:00",
-       "end": "15:30",
        "room": "Aula 7.2.J04",
        "type": null,
        "slots": [
@@ -1364,14 +1411,14 @@
       },
       {
        "day": 1,
-       "start": "15:30",
-       "end": "17:00",
-       "room": "Aula 7.2.J04",
+       "start": "14:00",
+       "end": "15:30",
+       "room": "Aulas INF 7.0.J02 DUAL+ TEL y INF 7.0.J05 DUAL",
        "type": null,
        "slots": [
         {
-         "dates": "08.sep-01.dic",
-         "room": "Aula 7.2.J04"
+         "dates": "15.dic",
+         "room": "Aulas INF 7.0.J02 DUAL+ TEL y INF 7.0.J05 DUAL"
         }
        ]
       },
@@ -1398,6 +1445,19 @@
         {
          "dates": "15.dic",
          "room": "Aulas INF 7.0.J02 DUAL+ TEL y INF 7.0.J05 DUAL"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "15:30",
+       "end": "17:00",
+       "room": "Aula 7.2.J04",
+       "type": null,
+       "slots": [
+        {
+         "dates": "08.sep-01.dic",
+         "room": "Aula 7.2.J04"
         }
        ]
       },
@@ -1618,7 +1678,7 @@
        "type": null,
        "slots": [
         {
-         "dates": "29.ene-19.mar",
+         "dates": "29.ene-12.mar",
          "room": "Aula 7.1.J01"
         },
         {
@@ -1854,7 +1914,7 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "29.ene-19.mar",
+         "dates": "29.ene-12.mar",
          "room": "Aula 7.2.H03"
         },
         {
@@ -2004,7 +2064,7 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "29.ene-19.mar",
+         "dates": "29.ene-12.mar",
          "room": "Aula 7.2.H03"
         },
         {
@@ -2021,7 +2081,7 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "29.ene-19.mar",
+         "dates": "29.ene-12.mar",
          "room": "Aula 7.2.H03"
         },
         {

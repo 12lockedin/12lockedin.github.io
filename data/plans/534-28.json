@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Doble Máster en Ingeniería de Telecomunicación y Internet de las Cosas: Tecnologías Aplicadas",
  "year": "2026",
- "generatedAt": "2026-11-23T15:11:47Z",
+ "generatedAt": "2026-11-30T16:09:59Z",
  "subjects": [
   {
    "code": "18113",
@@ -138,8 +138,12 @@
          "room": "Aula -1.A.05"
         },
         {
-         "dates": "16.nov-30.nov",
+         "dates": "16.nov-23.nov",
          "room": "Aula -1.A.05"
+        },
+        {
+         "dates": "30.nov",
+         "room": "Aula 1.A.06 INF"
         },
         {
          "dates": "14.dic",

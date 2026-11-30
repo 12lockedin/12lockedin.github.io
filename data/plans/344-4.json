@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Asesoría Jurídica de Empresas",
  "year": "2026",
- "generatedAt": "2026-11-23T14:40:29Z",
+ "generatedAt": "2026-11-30T15:28:31Z",
  "subjects": [
   {
    "code": "16820",
@@ -725,19 +725,6 @@
       },
       {
        "day": 2,
-       "start": "16:00",
-       "end": "17:30",
-       "room": "Aula 1.A.03",
-       "type": "Máster oficial",
-       "slots": [
-        {
-         "dates": "23.sep",
-         "room": "Aula 1.A.03"
-        }
-       ]
-      },
-      {
-       "day": 2,
        "start": "17:45",
        "end": "19:15",
        "room": "Aula 1.A.03",
@@ -769,11 +756,7 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "09.sep-16.sep",
-         "room": "Aula 1.A.03"
-        },
-        {
-         "dates": "30.sep-14.oct",
+         "dates": "09.sep-14.oct",
          "room": "Aula 1.A.03"
         },
         {

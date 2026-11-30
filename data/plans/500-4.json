@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Bibliotecas, Archivos y Continuidad Digital Online",
  "year": "2026",
- "generatedAt": "2026-11-23T15:06:23Z",
+ "generatedAt": "2026-11-30T16:01:35Z",
  "subjects": [
   {
    "code": "17880",
@@ -140,11 +140,20 @@
          "room": "Aula Virtual"
         },
         {
-         "dates": "25.nov",
-         "room": "Aula Virtual"
-        },
-        {
          "dates": "16.dic",
+         "room": "Aula Virtual"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "09:00",
+       "end": "14:30",
+       "room": "Aula Virtual",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "26.nov",
          "room": "Aula Virtual"
         }
        ]
@@ -469,19 +478,6 @@
       {
        "day": 4,
        "start": "19:00",
-       "end": "19:45",
-       "room": "Aula Sala Polivalente 1.A.14",
-       "type": "Máster oficial",
-       "slots": [
-        {
-         "dates": "15.ene",
-         "room": "Aula Sala Polivalente 1.A.14"
-        }
-       ]
-      },
-      {
-       "day": 4,
-       "start": "19:00",
        "end": "20:00",
        "room": "Aula Sala Polivalente 1.A.14",
        "type": "Máster oficial",
@@ -492,6 +488,19 @@
         },
         {
          "dates": "20.nov",
+         "room": "Aula Sala Polivalente 1.A.14"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "19:00",
+       "end": "19:45",
+       "room": "Aula Sala Polivalente 1.A.14",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "15.ene",
          "room": "Aula Sala Polivalente 1.A.14"
         }
        ]

@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Aprendizaje Automático para la Salud",
  "year": "2026",
- "generatedAt": "2026-11-23T15:04:23Z",
+ "generatedAt": "2026-11-30T15:59:16Z",
  "subjects": [
   {
    "code": "19276",
@@ -15,6 +15,19 @@
     {
      "id": "1",
      "sessions": [
+      {
+       "day": 0,
+       "start": "15:00",
+       "end": "16:00",
+       "room": "Aula 4.1.E02",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "30.nov",
+         "room": "Aula 4.1.E02"
+        }
+       ]
+      },
       {
        "day": 1,
        "start": "10:45",
@@ -366,63 +379,321 @@
    "name": "Aprendizaje Automático Probabilístico y Generativo",
    "course": 1,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 1,
+       "start": "12:30",
+       "end": "14:00",
+       "room": "Aula 2.0.C03",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "26.ene-16.mar",
+         "room": "Aula 2.0.C03"
+        },
+        {
+         "dates": "30.mar-11.may",
+         "room": "Aula 2.0.C03"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "12:30",
+       "end": "14:00",
+       "room": "Aula 2.0.C03",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "27.ene-17.mar",
+         "room": "Aula 2.0.C03"
+        },
+        {
+         "dates": "31.mar-12.may",
+         "room": "Aula 2.0.C03"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "code": "19284",
    "name": "Imágenes y Navegación Quirúrgica",
    "course": 1,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 0,
+       "start": "12:30",
+       "end": "14:00",
+       "room": "Aula 2.0.C03",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "25.ene-15.mar",
+         "room": "Aula 2.0.C03"
+        },
+        {
+         "dates": "05.abr-10.may",
+         "room": "Aula 2.0.C03"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "code": "19289",
    "name": "Inteligencia Artificial en radiología y microscopía",
    "course": 1,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 2,
+       "start": "09:00",
+       "end": "10:30",
+       "room": "Aula 2.0.C03",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "27.ene-17.mar",
+         "room": "Aula 2.0.C03"
+        },
+        {
+         "dates": "31.mar-12.may",
+         "room": "Aula 2.0.C03"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "code": "19292",
    "name": "Medicina Personalizada",
    "course": 1,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 3,
+       "start": "09:00",
+       "end": "10:30",
+       "room": "Aula 2.0.C03",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "28.ene-18.mar",
+         "room": "Aula 2.0.C03"
+        },
+        {
+         "dates": "01.abr-13.may",
+         "room": "Aula 2.0.C03"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "code": "19283",
    "name": "Metodologías de Investigación",
    "course": 1,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 0,
+       "start": "10:45",
+       "end": "12:15",
+       "room": "Aula 2.0.C03",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "25.ene-15.mar",
+         "room": "Aula 2.0.C03"
+        },
+        {
+         "dates": "05.abr-10.may",
+         "room": "Aula 2.0.C03"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "code": "19285",
    "name": "Neuroimagen",
    "course": 1,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 3,
+       "start": "12:30",
+       "end": "14:00",
+       "room": "Aula 2.0.C04",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "28.ene-18.mar",
+         "room": "Aula 2.0.C04"
+        },
+        {
+         "dates": "01.abr-13.may",
+         "room": "Aula 2.0.C04"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "code": "20646",
    "name": "Procesado del Lenguaje Natural",
    "course": 1,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 1,
+       "start": "10:45",
+       "end": "12:15",
+       "room": "Aula 2.0.C03",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "26.ene-16.mar",
+         "room": "Aula 2.0.C03"
+        },
+        {
+         "dates": "30.mar-11.may",
+         "room": "Aula 2.0.C03"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "10:45",
+       "end": "12:15",
+       "room": "Aula 2.0.C03",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "28.ene-18.mar",
+         "room": "Aula 2.0.C03"
+        },
+        {
+         "dates": "01.abr-13.may",
+         "room": "Aula 2.0.C03"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "code": "19282",
    "name": "Reconstrucción de Imágenes Médicas",
    "course": 1,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 0,
+       "start": "09:00",
+       "end": "10:30",
+       "room": "Aula 2.0.C03",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "25.ene-15.mar",
+         "room": "Aula 2.0.C03"
+        },
+        {
+         "dates": "05.abr-10.may",
+         "room": "Aula 2.0.C03"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "10:45",
+       "end": "12:15",
+       "room": "Aula 2.0.C03",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "27.ene-17.mar",
+         "room": "Aula 2.0.C03"
+        },
+        {
+         "dates": "31.mar-12.may",
+         "room": "Aula 2.0.C03"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "code": "19293",
    "name": "Tecnologías del habla para salud",
    "course": 1,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 1,
+       "start": "12:30",
+       "end": "14:00",
+       "room": "Aula 2.3.C02B",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "26.ene-16.mar",
+         "room": "Aula 2.3.C02B"
+        },
+        {
+         "dates": "30.mar-11.may",
+         "room": "Aula 2.3.C02B"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "code": "19288",
@@ -436,7 +707,47 @@
    "name": "Visión por Ordenador",
    "course": 1,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 1,
+       "start": "09:00",
+       "end": "10:30",
+       "room": "Aula 2.0.C03",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "26.ene-16.mar",
+         "room": "Aula 2.0.C03"
+        },
+        {
+         "dates": "30.mar-11.may",
+         "room": "Aula 2.0.C03"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "12:30",
+       "end": "14:00",
+       "room": "Aula 2.0.C03",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "28.ene-18.mar",
+         "room": "Aula 2.0.C03"
+        },
+        {
+         "dates": "01.abr-13.may",
+         "room": "Aula 2.0.C03"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

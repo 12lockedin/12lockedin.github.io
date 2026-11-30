@@ -4,7 +4,7 @@
  "type": "grado",
  "name": "Grado en Ingeniería Biomédica",
  "year": "2026",
- "generatedAt": "2026-11-23T14:51:55Z",
+ "generatedAt": "2026-11-30T15:43:17Z",
  "subjects": [
   {
    "code": "15541",
@@ -434,19 +434,6 @@
        "day": 0,
        "start": "12:30",
        "end": "14:00",
-       "room": "Aula 7.0.J06",
-       "type": null,
-       "slots": [
-        {
-         "dates": "14.dic",
-         "room": "Aula 7.0.J06"
-        }
-       ]
-      },
-      {
-       "day": 0,
-       "start": "12:30",
-       "end": "14:00",
        "room": "Aula 7.0.J01",
        "type": null,
        "slots": [
@@ -461,6 +448,19 @@
         {
          "dates": "09.nov-30.nov",
          "room": "Aula 7.0.J01"
+        }
+       ]
+      },
+      {
+       "day": 0,
+       "start": "12:30",
+       "end": "14:00",
+       "room": "Aula 7.0.J06",
+       "type": null,
+       "slots": [
+        {
+         "dates": "14.dic",
+         "room": "Aula 7.0.J06"
         }
        ]
       },
@@ -966,8 +966,12 @@
        "type": null,
        "slots": [
         {
-         "dates": "08.sep-01.dic",
+         "dates": "08.sep-24.nov",
          "room": "Aula 7.0.J01"
+        },
+        {
+         "dates": "01.dic",
+         "room": "Aulas 7.0.J01 y 7.1.J06"
         }
        ]
       },
@@ -1001,19 +1005,6 @@
        "day": 4,
        "start": "12:30",
        "end": "14:00",
-       "room": "Aula 1.1.G02",
-       "type": null,
-       "slots": [
-        {
-         "dates": "27.nov",
-         "room": "Aula 1.1.G02"
-        }
-       ]
-      },
-      {
-       "day": 4,
-       "start": "12:30",
-       "end": "14:00",
        "room": "Aula 7.0.J01",
        "type": null,
        "slots": [
@@ -1024,6 +1015,19 @@
         {
          "dates": "20.nov",
          "room": "Aula 7.0.J01"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "12:30",
+       "end": "14:00",
+       "room": "Aula 1.1.G02",
+       "type": null,
+       "slots": [
+        {
+         "dates": "27.nov",
+         "room": "Aula 1.1.G02"
         }
        ]
       }

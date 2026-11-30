@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Ingeniería Espacial",
  "year": "2026",
- "generatedAt": "2026-11-23T15:04:12Z",
+ "generatedAt": "2026-11-30T15:59:05Z",
  "subjects": [
   {
    "code": "19239",
@@ -497,6 +497,19 @@
        ]
       },
       {
+       "day": 0,
+       "start": "19:00",
+       "end": "20:30",
+       "room": "Aula 7.2.J04",
+       "type": null,
+       "slots": [
+        {
+         "dates": "30.nov",
+         "room": "Aula 7.2.J04"
+        }
+       ]
+      },
+      {
        "day": 2,
        "start": "17:15",
        "end": "18:45",
@@ -519,6 +532,10 @@
         {
          "dates": "04.nov-25.nov",
          "room": "Aula 7.2.J02"
+        },
+        {
+         "dates": "09.dic",
+         "room": "Aula 7.2.J04"
         }
        ]
       },
@@ -608,7 +625,15 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "09.nov-30.nov",
+         "dates": "09.nov-16.nov",
+         "room": "Aula 7.2.H01"
+        },
+        {
+         "dates": "23.nov",
+         "room": "Aulas 7.2.H01 y 7.2.J02"
+        },
+        {
+         "dates": "30.nov",
          "room": "Aula 7.2.H01"
         },
         {

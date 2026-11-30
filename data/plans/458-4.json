@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Matemática Aplicada y Computacional",
  "year": "2026",
- "generatedAt": "2026-11-23T15:01:30Z",
+ "generatedAt": "2026-11-30T15:56:32Z",
  "subjects": [
   {
    "code": "18768",
@@ -439,19 +439,6 @@
        "day": 0,
        "start": "10:45",
        "end": "12:15",
-       "room": "Aula INF 1.2.G.03 DUAL",
-       "type": "Máster oficial",
-       "slots": [
-        {
-         "dates": "09.nov",
-         "room": "Aula INF 1.2.G.03 DUAL"
-        }
-       ]
-      },
-      {
-       "day": 0,
-       "start": "10:45",
-       "end": "12:15",
        "room": "Aula 2.0.C04",
        "type": "Máster oficial",
        "slots": [
@@ -470,6 +457,19 @@
         {
          "dates": "14.dic",
          "room": "Aula 2.0.C04"
+        }
+       ]
+      },
+      {
+       "day": 0,
+       "start": "10:45",
+       "end": "12:15",
+       "room": "Aula INF 1.2.G.03 DUAL",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "09.nov",
+         "room": "Aula INF 1.2.G.03 DUAL"
         }
        ]
       },

@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Acceso a las Profesiones de Abogacía y Procura - Edición Septiembre",
  "year": "2026",
- "generatedAt": "2026-11-23T15:10:04Z",
+ "generatedAt": "2026-11-30T16:08:24Z",
  "subjects": [
   {
    "code": "16283",
@@ -1164,19 +1164,6 @@
          "room": "Aula 1.A.02"
         }
        ]
-      },
-      {
-       "day": 4,
-       "start": "12:30",
-       "end": "14:00",
-       "room": "Aula 1.A.02",
-       "type": "Máster oficial",
-       "slots": [
-        {
-         "dates": "19.mar",
-         "room": "Aula 1.A.02"
-        }
-       ]
       }
      ]
     }
@@ -1317,19 +1304,6 @@
        "slots": [
         {
          "dates": "04.mar-18.mar",
-         "room": "Aula 1.A.03"
-        }
-       ]
-      },
-      {
-       "day": 4,
-       "start": "12:30",
-       "end": "14:00",
-       "room": "Aula 1.A.03",
-       "type": "Máster oficial",
-       "slots": [
-        {
-         "dates": "19.mar",
          "room": "Aula 1.A.03"
         }
        ]

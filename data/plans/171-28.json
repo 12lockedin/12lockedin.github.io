@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Ingeniería de Telecomunicación",
  "year": "2026",
- "generatedAt": "2026-11-23T14:36:15Z",
+ "generatedAt": "2026-11-30T15:24:34Z",
  "subjects": [
   {
    "code": "17053",
@@ -75,12 +75,12 @@
        "day": 1,
        "start": "17:15",
        "end": "18:45",
-       "room": "Aula 4.0.E05",
+       "room": "Aula 4.1.E04",
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "08.sep-01.dic",
-         "room": "Aula 4.0.E05"
+         "dates": "15.dic",
+         "room": "Aula 4.1.E04"
         }
        ]
       },
@@ -88,12 +88,12 @@
        "day": 1,
        "start": "17:15",
        "end": "18:45",
-       "room": "Aula 4.1.E04",
+       "room": "Aula 4.0.E05",
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "15.dic",
-         "room": "Aula 4.1.E04"
+         "dates": "08.sep-01.dic",
+         "room": "Aula 4.0.E05"
         }
        ]
       },
@@ -357,6 +357,19 @@
        "day": 2,
        "start": "15:30",
        "end": "17:00",
+       "room": "Aula 4.1.D01",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "09.sep-09.dic",
+         "room": "Aula 4.1.D01"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "15:30",
+       "end": "17:00",
        "room": "Aula INF 4.S.D.03",
        "type": "Máster oficial",
        "slots": [
@@ -367,19 +380,6 @@
         {
          "dates": "02.dic",
          "room": "Aula INF 7.0.J05 DUAL"
-        }
-       ]
-      },
-      {
-       "day": 2,
-       "start": "15:30",
-       "end": "17:00",
-       "room": "Aula 4.1.D01",
-       "type": "Máster oficial",
-       "slots": [
-        {
-         "dates": "09.sep-09.dic",
-         "room": "Aula 4.1.D01"
         }
        ]
       }
@@ -987,7 +987,15 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "08.oct",
+         "dates": "01.oct",
+         "room": "Aula 4.1.E05"
+        },
+        {
+         "dates": "15.oct",
+         "room": "Aula 4.1.E05"
+        },
+        {
+         "dates": "12.nov",
          "room": "Aula 4.1.E05"
         }
        ]
@@ -1000,15 +1008,7 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "01.oct",
-         "room": "Aula 4.1.E05"
-        },
-        {
-         "dates": "15.oct",
-         "room": "Aula 4.1.E05"
-        },
-        {
-         "dates": "12.nov",
+         "dates": "08.oct",
          "room": "Aula 4.1.E05"
         }
        ]
@@ -1407,7 +1407,7 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "29.ene-19.mar",
+         "dates": "29.ene-12.mar",
          "room": "Aula 0.A.06"
         },
         {
@@ -1454,7 +1454,7 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "29.ene-19.mar",
+         "dates": "29.ene-12.mar",
          "room": "Aula 4.0.D01"
         },
         {
@@ -1493,7 +1493,7 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "29.ene-19.mar",
+         "dates": "29.ene-12.mar",
          "room": "Aula 0.A.06"
         },
         {

@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Economía de la Competencia, Regulación y Mercados",
  "year": "2026",
- "generatedAt": "2026-11-23T15:29:29Z",
+ "generatedAt": "2026-11-30T16:27:43Z",
  "subjects": [
   {
    "code": "20839",
@@ -184,6 +184,19 @@
      "sessions": [
       {
        "day": 0,
+       "start": "16:00",
+       "end": "20:30",
+       "room": "Aula 10.2.12",
+       "type": null,
+       "slots": [
+        {
+         "dates": "11.ene",
+         "room": "Aula 10.2.12"
+        }
+       ]
+      },
+      {
+       "day": 0,
        "start": "16:15",
        "end": "17:45",
        "room": "Aula 20.0.C02",
@@ -211,12 +224,12 @@
       {
        "day": 1,
        "start": "18:00",
-       "end": "19:30",
+       "end": "20:00",
        "room": "Aula 20.0.C02",
        "type": null,
        "slots": [
         {
-         "dates": "10.nov-01.dic",
+         "dates": "03.nov",
          "room": "Aula 20.0.C02"
         }
        ]
@@ -224,12 +237,12 @@
       {
        "day": 1,
        "start": "18:00",
-       "end": "20:00",
+       "end": "19:30",
        "room": "Aula 20.0.C02",
        "type": null,
        "slots": [
         {
-         "dates": "03.nov",
+         "dates": "10.nov-01.dic",
          "room": "Aula 20.0.C02"
         }
        ]
@@ -728,21 +741,125 @@
    "name": "Sectores Regulados I",
    "course": 1,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 2,
+       "start": "14:30",
+       "end": "16:00",
+       "room": "Aula 1.A.05",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "27.ene-24.feb",
+         "room": "Aula 1.A.05"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "16:15",
+       "end": "17:45",
+       "room": "Aula 1.A.05",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "27.ene-24.feb",
+         "room": "Aula 1.A.05"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "code": "20847",
    "name": "Sectores Regulados II",
    "course": 1,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 2,
+       "start": "18:00",
+       "end": "19:30",
+       "room": "Aula 1.A.05",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "27.ene-24.feb",
+         "room": "Aula 1.A.05"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "19:45",
+       "end": "21:00",
+       "room": "Aula 1.A.05",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "27.ene-24.feb",
+         "room": "Aula 1.A.05"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "code": "20848",
    "name": "Seminarios sobre Sectores Regulados",
    "course": 1,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 2,
+       "start": "18:00",
+       "end": "19:30",
+       "room": "Aula 1.A.05",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "03.mar-10.mar",
+         "room": "Aula 1.A.05"
+        },
+        {
+         "dates": "31.mar-14.abr",
+         "room": "Aula 1.A.05"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "19:45",
+       "end": "21:00",
+       "room": "Aula 1.A.05",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "03.mar-10.mar",
+         "room": "Aula 1.A.05"
+        },
+        {
+         "dates": "31.mar-14.abr",
+         "room": "Aula 1.A.05"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

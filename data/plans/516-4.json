@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Investigación en Comunicación",
  "year": "2026",
- "generatedAt": "2026-11-23T15:10:28Z",
+ "generatedAt": "2026-11-30T16:08:45Z",
  "subjects": [
   {
    "code": "19741",
@@ -333,7 +333,7 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "29.ene-19.mar",
+         "dates": "29.ene-12.mar",
          "room": "Aula 18.0.A04"
         },
         {
@@ -354,7 +354,7 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "29.ene-19.mar",
+         "dates": "29.ene-12.mar",
          "room": "Aula 18.0.A04"
         },
         {

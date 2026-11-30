@@ -4,7 +4,7 @@
  "type": "grado",
  "name": "Grado en Ingeniería Física",
  "year": "2026",
- "generatedAt": "2026-11-23T14:53:23Z",
+ "generatedAt": "2026-11-30T15:44:27Z",
  "subjects": [
   {
    "code": "18296",
@@ -212,23 +212,6 @@
        "day": 2,
        "start": "12:30",
        "end": "14:00",
-       "room": "Aula 4.1.D01",
-       "type": null,
-       "slots": [
-        {
-         "dates": "23.sep",
-         "room": "Aula 4.1.D01"
-        },
-        {
-         "dates": "07.oct",
-         "room": "Aula 4.1.D03"
-        }
-       ]
-      },
-      {
-       "day": 2,
-       "start": "12:30",
-       "end": "14:00",
        "room": "LAB 4.S.B01 (Fisica)",
        "type": null,
        "slots": [
@@ -247,6 +230,23 @@
         {
          "dates": "18.nov",
          "room": "LAB 4.S.D04 (Física)"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "12:30",
+       "end": "14:00",
+       "room": "Aula 4.1.D01",
+       "type": null,
+       "slots": [
+        {
+         "dates": "23.sep",
+         "room": "Aula 4.1.D01"
+        },
+        {
+         "dates": "07.oct",
+         "room": "Aula 4.1.D03"
         }
        ]
       },
@@ -292,6 +292,19 @@
        "day": 3,
        "start": "17:15",
        "end": "18:45",
+       "room": "Aula 2.3.A05",
+       "type": null,
+       "slots": [
+        {
+         "dates": "10.sep-10.dic",
+         "room": "Aula 2.3.A05"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "17:15",
+       "end": "18:45",
        "room": "Aula 2.3.C04",
        "type": null,
        "slots": [
@@ -302,19 +315,6 @@
         {
          "dates": "12.nov",
          "room": "Aula 2.3.C04"
-        }
-       ]
-      },
-      {
-       "day": 3,
-       "start": "17:15",
-       "end": "18:45",
-       "room": "Aula 2.3.A05",
-       "type": null,
-       "slots": [
-        {
-         "dates": "10.sep-10.dic",
-         "room": "Aula 2.3.A05"
         }
        ]
       },
@@ -669,19 +669,6 @@
        "day": 1,
        "start": "10:45",
        "end": "12:15",
-       "room": "Aula 2.3.B04",
-       "type": null,
-       "slots": [
-        {
-         "dates": "10.nov",
-         "room": "Aula 2.3.B04"
-        }
-       ]
-      },
-      {
-       "day": 1,
-       "start": "10:45",
-       "end": "12:15",
        "room": "Aula 7.1.H01",
        "type": null,
        "slots": [
@@ -692,6 +679,19 @@
         {
          "dates": "17.nov-24.nov",
          "room": "Aula 7.1.H01"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "10:45",
+       "end": "12:15",
+       "room": "Aula 2.3.B04",
+       "type": null,
+       "slots": [
+        {
+         "dates": "10.nov",
+         "room": "Aula 2.3.B04"
         }
        ]
       },
@@ -2121,7 +2121,15 @@
        "type": null,
        "slots": [
         {
-         "dates": "14.dic",
+         "dates": "07.sep-05.oct",
+         "room": "Aula 1.0.F01"
+        },
+        {
+         "dates": "19.oct-26.oct",
+         "room": "Aula 1.0.F01"
+        },
+        {
+         "dates": "09.nov-30.nov",
          "room": "Aula 1.0.F01"
         }
        ]

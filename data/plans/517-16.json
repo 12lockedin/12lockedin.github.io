@@ -4,7 +4,7 @@
  "type": "grado",
  "name": "Grado en Neurociencia",
  "year": "2026",
- "generatedAt": "2026-11-23T15:10:36Z",
+ "generatedAt": "2026-11-30T16:08:51Z",
  "subjects": [
   {
    "code": "19760",
@@ -604,19 +604,6 @@
        "day": 2,
        "start": "09:00",
        "end": "13:00",
-       "room": "LAB-20.1.E01",
-       "type": "Obligatoria",
-       "slots": [
-        {
-         "dates": "11.nov",
-         "room": "LAB-20.1.E01"
-        }
-       ]
-      },
-      {
-       "day": 2,
-       "start": "09:00",
-       "end": "13:00",
        "room": "LAB-20.1.A01",
        "type": "Obligatoria",
        "slots": [
@@ -627,6 +614,32 @@
         {
          "dates": "18.nov",
          "room": "LAB-20.1.A01"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "09:00",
+       "end": "13:00",
+       "room": "LAB-20.1.E01",
+       "type": "Obligatoria",
+       "slots": [
+        {
+         "dates": "11.nov",
+         "room": "LAB-20.1.E01"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "09:00",
+       "end": "13:00",
+       "room": "LAB-20.1.E01",
+       "type": "Obligatoria",
+       "slots": [
+        {
+         "dates": "12.nov",
+         "room": "LAB-20.1.E01"
         }
        ]
       },
@@ -644,19 +657,6 @@
         {
          "dates": "19.nov",
          "room": "LAB-20.1.A01"
-        }
-       ]
-      },
-      {
-       "day": 3,
-       "start": "09:00",
-       "end": "13:00",
-       "room": "LAB-20.1.E01",
-       "type": "Obligatoria",
-       "slots": [
-        {
-         "dates": "12.nov",
-         "room": "LAB-20.1.E01"
         }
        ]
       }
@@ -802,23 +802,6 @@
       {
        "day": 4,
        "start": "09:00",
-       "end": "11:00",
-       "room": "Aula INF-15.S.04",
-       "type": "Obligatoria",
-       "slots": [
-        {
-         "dates": "09.oct",
-         "room": "Aula INF-15.S.04"
-        },
-        {
-         "dates": "27.nov",
-         "room": "Aula INF-15.S.04"
-        }
-       ]
-      },
-      {
-       "day": 4,
-       "start": "09:00",
        "end": "13:00",
        "room": "Aula INF-15.S.04",
        "type": "Obligatoria",
@@ -829,6 +812,23 @@
         },
         {
          "dates": "06.nov-20.nov",
+         "room": "Aula INF-15.S.04"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "09:00",
+       "end": "11:00",
+       "room": "Aula INF-15.S.04",
+       "type": "Obligatoria",
+       "slots": [
+        {
+         "dates": "09.oct",
+         "room": "Aula INF-15.S.04"
+        },
+        {
+         "dates": "27.nov",
          "room": "Aula INF-15.S.04"
         }
        ]

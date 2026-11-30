@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Tecnologías e Ingeniería Cuánticas",
  "year": "2026",
- "generatedAt": "2026-11-23T15:03:54Z",
+ "generatedAt": "2026-11-30T15:58:47Z",
  "subjects": [
   {
    "code": "19598",
@@ -601,10 +601,6 @@
         {
          "dates": "09.nov-30.nov",
          "room": "Aula 4.2.E02"
-        },
-        {
-         "dates": "14.dic",
-         "room": "Aula 4.2.E02"
         }
        ]
       },
@@ -630,6 +626,19 @@
        "slots": [
         {
          "dates": "04.nov-16.dic",
+         "room": "Aula 4.2.E02"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "19:00",
+       "end": "20:30",
+       "room": "Aula 4.2.E02",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "16.dic",
          "room": "Aula 4.2.E02"
         }
        ]
@@ -878,7 +887,7 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "29.ene-19.mar",
+         "dates": "29.ene-12.mar",
          "room": "Aula 4.2.E02"
         },
         {
@@ -895,7 +904,7 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "29.ene-19.mar",
+         "dates": "29.ene-12.mar",
          "room": "Aula 4.2.E02"
         },
         {

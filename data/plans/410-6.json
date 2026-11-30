@@ -4,7 +4,7 @@
  "type": "grado",
  "name": "Doble Grado en Derecho y Administración de Empresas",
  "year": "2026",
- "generatedAt": "2026-11-23T14:49:17Z",
+ "generatedAt": "2026-11-30T15:38:49Z",
  "subjects": [
   {
    "code": "19408",
@@ -292,7 +292,7 @@
        "type": null,
        "slots": [
         {
-         "dates": "13.nov",
+         "dates": "11.sep-11.dic",
          "room": "Aula 1.0.B07"
         }
        ]
@@ -541,7 +541,15 @@
        "type": null,
        "slots": [
         {
-         "dates": "09.sep-09.dic",
+         "dates": "09.sep-25.nov",
+         "room": "Aula 1.0.B04"
+        },
+        {
+         "dates": "02.dic",
+         "room": "Aula 1.0.B07"
+        },
+        {
+         "dates": "09.dic",
          "room": "Aula 1.0.B04"
         }
        ]
@@ -560,7 +568,15 @@
        "type": null,
        "slots": [
         {
-         "dates": "09.sep-09.dic",
+         "dates": "09.sep-25.nov",
+         "room": "Aula 1.0.B05"
+        },
+        {
+         "dates": "02.dic",
+         "room": "Aula 1.0.B07"
+        },
+        {
+         "dates": "09.dic",
          "room": "Aula 1.0.B05"
         }
        ]

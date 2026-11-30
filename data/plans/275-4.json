@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Ingeniería de Máquinas y Transportes",
  "year": "2026",
- "generatedAt": "2026-11-23T14:37:26Z",
+ "generatedAt": "2026-11-30T15:25:35Z",
  "subjects": [
   {
    "code": "16091",
@@ -259,8 +259,21 @@
          "room": "Aula INF 2.2.C.03 DUAL"
         },
         {
-         "dates": "22.oct-17.dic",
+         "dates": "22.oct-10.dic",
          "room": "Aula INF 2.2.C.03 DUAL"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "17:15",
+       "end": "20:30",
+       "room": "Aula 2.0.C15",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "17.dic",
+         "room": "Aula 2.0.C15"
         }
        ]
       },
@@ -276,7 +289,7 @@
          "room": "Aula INF 2.2.C.03 DUAL"
         },
         {
-         "dates": "22.oct-17.dic",
+         "dates": "22.oct-10.dic",
          "room": "Aula INF 2.2.C.03 DUAL"
         }
        ]
@@ -294,6 +307,19 @@
     {
      "id": "1",
      "sessions": [
+      {
+       "day": 2,
+       "start": "17:15",
+       "end": "18:45",
+       "room": "Aula 1.0.B01",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "25.nov",
+         "room": "Aula 1.0.B01"
+        }
+       ]
+      },
       {
        "day": 2,
        "start": "17:15",
@@ -324,19 +350,6 @@
         {
          "dates": "18.nov-16.dic",
          "room": "Aula 2.0.C15"
-        }
-       ]
-      },
-      {
-       "day": 2,
-       "start": "17:15",
-       "end": "18:45",
-       "room": "Aula 1.0.B01",
-       "type": "Máster oficial",
-       "slots": [
-        {
-         "dates": "25.nov",
-         "room": "Aula 1.0.B01"
         }
        ]
       },

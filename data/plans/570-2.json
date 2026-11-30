@@ -4,7 +4,7 @@
  "type": "grado",
  "name": "Grado en Ingeniería Informática",
  "year": "2026",
- "generatedAt": "2026-11-23T15:20:31Z",
+ "generatedAt": "2026-11-30T16:18:51Z",
  "subjects": [
   {
    "code": "19893",
@@ -1759,12 +1759,12 @@
        "day": 2,
        "start": "12:30",
        "end": "14:00",
-       "room": "Aula INF 2.2.C.03 DUAL",
+       "room": "Aula INF 4.S.D.01",
        "type": null,
        "slots": [
         {
-         "dates": "23.sep",
-         "room": "Aula INF 2.2.C.03 DUAL"
+         "dates": "02.dic",
+         "room": "Aula INF 4.S.D.01"
         }
        ]
       },
@@ -1772,12 +1772,12 @@
        "day": 2,
        "start": "12:30",
        "end": "14:00",
-       "room": "Aula INF 4.S.D.01",
+       "room": "Aula INF 2.2.C.03 DUAL",
        "type": null,
        "slots": [
         {
-         "dates": "02.dic",
-         "room": "Aula INF 4.S.D.01"
+         "dates": "23.sep",
+         "room": "Aula INF 2.2.C.03 DUAL"
         }
        ]
       },
@@ -2020,12 +2020,12 @@
        "day": 2,
        "start": "12:30",
        "end": "14:00",
-       "room": "Aula 7.1.J06",
+       "room": "Aula 4.1.D03",
        "type": null,
        "slots": [
         {
-         "dates": "09.sep-09.dic",
-         "room": "Aula 7.1.J06"
+         "dates": "21.oct",
+         "room": "Aula 4.1.D03"
         }
        ]
       },
@@ -2033,12 +2033,12 @@
        "day": 2,
        "start": "12:30",
        "end": "14:00",
-       "room": "Aula 4.1.D03",
+       "room": "Aula 7.1.J06",
        "type": null,
        "slots": [
         {
-         "dates": "21.oct",
-         "room": "Aula 4.1.D03"
+         "dates": "09.sep-09.dic",
+         "room": "Aula 7.1.J06"
         }
        ]
       },
@@ -2303,19 +2303,6 @@
        "day": 1,
        "start": "10:45",
        "end": "12:15",
-       "room": "Aula 2.3.C01",
-       "type": null,
-       "slots": [
-        {
-         "dates": "15.dic",
-         "room": "Aula 2.3.C01"
-        }
-       ]
-      },
-      {
-       "day": 1,
-       "start": "10:45",
-       "end": "12:15",
        "room": "Aula 4.0.D03",
        "type": null,
        "slots": [
@@ -2326,6 +2313,19 @@
         {
          "dates": "06.oct-13.oct",
          "room": "Aula 4.0.D03"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "10:45",
+       "end": "12:15",
+       "room": "Aula 2.3.C01",
+       "type": null,
+       "slots": [
+        {
+         "dates": "15.dic",
+         "room": "Aula 2.3.C01"
         }
        ]
       },
@@ -2741,12 +2741,12 @@
        "day": 1,
        "start": "15:30",
        "end": "17:00",
-       "room": "Aula 7.1.J07",
+       "room": "Aula 2.3.B01",
        "type": null,
        "slots": [
         {
-         "dates": "20.oct",
-         "room": "Aula 7.1.J07"
+         "dates": "08.sep-01.dic",
+         "room": "Aula 2.3.B01"
         }
        ]
       },
@@ -2754,12 +2754,12 @@
        "day": 1,
        "start": "15:30",
        "end": "17:00",
-       "room": "Aula 2.3.B01",
+       "room": "Aula 7.1.J07",
        "type": null,
        "slots": [
         {
-         "dates": "08.sep-01.dic",
-         "room": "Aula 2.3.B01"
+         "dates": "20.oct",
+         "room": "Aula 7.1.J07"
         }
        ]
       },
@@ -3089,7 +3089,7 @@
        "type": null,
        "slots": [
         {
-         "dates": "19.nov",
+         "dates": "19.nov-26.nov",
          "room": "Aula 2.3.A05"
         }
        ]
@@ -3369,19 +3369,6 @@
        "day": 1,
        "start": "15:30",
        "end": "17:00",
-       "room": "Aula 7.1.J03",
-       "type": null,
-       "slots": [
-        {
-         "dates": "13.oct",
-         "room": "Aula 7.1.J03"
-        }
-       ]
-      },
-      {
-       "day": 1,
-       "start": "15:30",
-       "end": "17:00",
        "room": "Aula INF 2.2.C.04 DUAL",
        "type": null,
        "slots": [
@@ -3396,6 +3383,19 @@
         {
          "dates": "17.nov-01.dic",
          "room": "Aula INF 2.2.C.04 DUAL"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "15:30",
+       "end": "17:00",
+       "room": "Aula 7.1.J03",
+       "type": null,
+       "slots": [
+        {
+         "dates": "13.oct",
+         "room": "Aula 7.1.J03"
         }
        ]
       }
@@ -3439,6 +3439,19 @@
        "day": 2,
        "start": "09:00",
        "end": "10:30",
+       "room": "Aula 2.3.D04",
+       "type": null,
+       "slots": [
+        {
+         "dates": "09.dic",
+         "room": "Aula 2.3.D04"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "09:00",
+       "end": "10:30",
        "room": "Aula 2.3.A04",
        "type": null,
        "slots": [
@@ -3452,10 +3465,6 @@
         },
         {
          "dates": "18.nov",
-         "room": "Aula 2.3.A04"
-        },
-        {
-         "dates": "02.dic",
          "room": "Aula 2.3.A04"
         }
        ]
@@ -3533,19 +3542,6 @@
        "day": 3,
        "start": "15:30",
        "end": "17:00",
-       "room": "Aula 7.1.J01",
-       "type": null,
-       "slots": [
-        {
-         "dates": "15.oct",
-         "room": "Aula 7.1.J01"
-        }
-       ]
-      },
-      {
-       "day": 3,
-       "start": "15:30",
-       "end": "17:00",
        "room": "Aula INF 2.2.C.03 DUAL",
        "type": null,
        "slots": [
@@ -3560,6 +3556,19 @@
         {
          "dates": "19.nov-10.dic",
          "room": "Aula INF 2.2.C.03 DUAL"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "15:30",
+       "end": "17:00",
+       "room": "Aula 7.1.J01",
+       "type": null,
+       "slots": [
+        {
+         "dates": "15.oct",
+         "room": "Aula 7.1.J01"
         }
        ]
       }
@@ -3614,8 +3623,12 @@
          "room": "Aula 4.0.E06"
         },
         {
-         "dates": "09.nov-30.nov",
+         "dates": "09.nov-23.nov",
          "room": "Aula 4.0.E06"
+        },
+        {
+         "dates": "30.nov",
+         "room": "Aula 4.2.E05"
         }
        ]
       },
@@ -3801,7 +3814,7 @@
        "type": null,
        "slots": [
         {
-         "dates": "19.oct",
+         "dates": "23.nov",
          "room": "Aula 2.3.C01"
         }
        ]
@@ -4300,19 +4313,6 @@
        "day": 4,
        "start": "10:45",
        "end": "12:15",
-       "room": "Aula INF 7.0.J04 DUAL",
-       "type": null,
-       "slots": [
-        {
-         "dates": "27.nov",
-         "room": "Aula INF 7.0.J04 DUAL"
-        }
-       ]
-      },
-      {
-       "day": 4,
-       "start": "10:45",
-       "end": "12:15",
        "room": "Aula 2.3.C03",
        "type": null,
        "slots": [
@@ -4327,6 +4327,19 @@
         {
          "dates": "16.oct-11.dic",
          "room": "Aula 2.3.C03"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "10:45",
+       "end": "12:15",
+       "room": "Aula INF 7.0.J04 DUAL",
+       "type": null,
+       "slots": [
+        {
+         "dates": "27.nov",
+         "room": "Aula INF 7.0.J04 DUAL"
         }
        ]
       },
@@ -4484,27 +4497,6 @@
        "day": 4,
        "start": "10:45",
        "end": "12:15",
-       "room": "Aula 2.3.A04",
-       "type": null,
-       "slots": [
-        {
-         "dates": "11.sep-25.sep",
-         "room": "Aula 2.3.A04"
-        },
-        {
-         "dates": "16.oct-20.nov",
-         "room": "Aula 2.3.A04"
-        },
-        {
-         "dates": "04.dic-11.dic",
-         "room": "Aula 2.3.A04"
-        }
-       ]
-      },
-      {
-       "day": 4,
-       "start": "10:45",
-       "end": "12:15",
        "room": "Aula INF 7.0.J03 DUAL + TEL",
        "type": null,
        "slots": [
@@ -4523,6 +4515,27 @@
         {
          "dates": "11.dic",
          "room": "Aula INF 7.0.J02 DUAL+ TEL"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "10:45",
+       "end": "12:15",
+       "room": "Aula 2.3.A04",
+       "type": null,
+       "slots": [
+        {
+         "dates": "11.sep-25.sep",
+         "room": "Aula 2.3.A04"
+        },
+        {
+         "dates": "16.oct-20.nov",
+         "room": "Aula 2.3.A04"
+        },
+        {
+         "dates": "04.dic-11.dic",
+         "room": "Aula 2.3.A04"
         }
        ]
       }
@@ -4599,6 +4612,23 @@
        "day": 4,
        "start": "17:15",
        "end": "18:45",
+       "room": "Aula 2.3.B01",
+       "type": null,
+       "slots": [
+        {
+         "dates": "11.sep-02.oct",
+         "room": "Aula 2.3.B01"
+        },
+        {
+         "dates": "16.oct-11.dic",
+         "room": "Aula 2.3.B01"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "17:15",
+       "end": "18:45",
        "room": "Aula INF 7.0.J04 DUAL",
        "type": null,
        "slots": [
@@ -4617,23 +4647,6 @@
         {
          "dates": "11.dic",
          "room": "Aula INF 7.0.J04 DUAL"
-        }
-       ]
-      },
-      {
-       "day": 4,
-       "start": "17:15",
-       "end": "18:45",
-       "room": "Aula 2.3.B01",
-       "type": null,
-       "slots": [
-        {
-         "dates": "11.sep-02.oct",
-         "room": "Aula 2.3.B01"
-        },
-        {
-         "dates": "16.oct-11.dic",
-         "room": "Aula 2.3.B01"
         }
        ]
       }
