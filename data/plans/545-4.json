@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Ingeniería Biomecánica y Dispositivos Médicos",
  "year": "2026",
- "generatedAt": "2026-11-30T16:12:23Z",
+ "generatedAt": "2026-12-07T15:54:34Z",
  "subjects": [
   {
    "code": "20077",
@@ -15,6 +15,19 @@
     {
      "id": "1",
      "sessions": [
+      {
+       "day": 2,
+       "start": "15:30",
+       "end": "17:00",
+       "room": "Aula 7.0.J06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "02.dic",
+         "room": "Aula 7.0.J06"
+        }
+       ]
+      },
       {
        "day": 2,
        "start": "15:30",
@@ -133,19 +146,6 @@
       {
        "day": 0,
        "start": "15:30",
-       "end": "17:00",
-       "room": "Aulas INF 7.0.J04 DUAL y INF 7.0.J05 DUAL",
-       "type": "Máster oficial",
-       "slots": [
-        {
-         "dates": "30.nov",
-         "room": "Aulas INF 7.0.J04 DUAL y INF 7.0.J05 DUAL"
-        }
-       ]
-      },
-      {
-       "day": 0,
-       "start": "15:30",
        "end": "18:45",
        "room": "Aula 7.2.H03",
        "type": "Máster oficial",
@@ -157,6 +157,19 @@
         {
          "dates": "14.dic",
          "room": "Aula 7.2.H03"
+        }
+       ]
+      },
+      {
+       "day": 0,
+       "start": "15:30",
+       "end": "17:00",
+       "room": "Aulas INF 7.0.J04 DUAL y INF 7.0.J05 DUAL",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "30.nov",
+         "room": "Aulas INF 7.0.J04 DUAL y INF 7.0.J05 DUAL"
         }
        ]
       }

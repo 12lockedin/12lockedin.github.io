@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Ciencias Sociales/ Master in Social Sciences",
  "year": "2026",
- "generatedAt": "2026-11-30T15:59:29Z",
+ "generatedAt": "2026-12-07T15:44:48Z",
  "subjects": [
   {
    "code": "19301",
@@ -179,6 +179,19 @@
        "slots": [
         {
          "dates": "09.sep-16.dic",
+         "room": "Aula 18.1.A04"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "10:00",
+       "end": "13:00",
+       "room": "Aula 18.1.A04",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "11.dic",
          "room": "Aula 18.1.A04"
         }
        ]

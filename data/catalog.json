@@ -1,7 +1,7 @@
 {
  "year": "2026",
- "generatedAt": "2026-11-30T15:23:54Z",
- "count": 215,
+ "generatedAt": "2026-12-07T15:16:44Z",
+ "count": 216,
  "programmes": [
   {
    "type": "grado",
@@ -443,6 +443,13 @@
    "centro": 3,
    "name": "Grado en Gestión de la Información y Contenidos Digitales",
    "campus": "Getafe"
+  },
+  {
+   "type": "grado",
+   "plan": 377,
+   "centro": 14,
+   "name": "Grado en Gestión de Seguridad Pública",
+   "campus": "Aranjuez"
   },
   {
    "type": "grado",

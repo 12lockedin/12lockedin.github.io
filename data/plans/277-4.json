@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Iniciativa Emprendedora y Creación de Empresas",
  "year": "2026",
- "generatedAt": "2026-11-30T15:25:50Z",
+ "generatedAt": "2026-12-07T15:18:50Z",
  "subjects": [
   {
    "code": "16186",
@@ -54,6 +54,19 @@
     {
      "id": "1",
      "sessions": [
+      {
+       "day": 0,
+       "start": "13:00",
+       "end": "14:00",
+       "room": "Aula 18.0.A14",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "14.dic",
+         "room": "Aula 18.0.A14"
+        }
+       ]
+      },
       {
        "day": 0,
        "start": "15:00",

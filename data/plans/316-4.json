@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Derecho de La Unión Europea",
  "year": "2026",
- "generatedAt": "2026-11-30T15:27:03Z",
+ "generatedAt": "2026-12-07T15:20:04Z",
  "subjects": [
   {
    "code": "12233",
@@ -48,19 +48,6 @@
       {
        "day": 1,
        "start": "16:00",
-       "end": "17:30",
-       "room": "Aula 2.A.06",
-       "type": "Máster oficial",
-       "slots": [
-        {
-         "dates": "27.oct",
-         "room": "Aula 2.A.06"
-        }
-       ]
-      },
-      {
-       "day": 1,
-       "start": "16:00",
        "end": "18:00",
        "room": "Aula 2.A.06",
        "type": "Máster oficial",
@@ -75,6 +62,19 @@
         },
         {
          "dates": "17.nov",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "16:00",
+       "end": "17:30",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "27.oct",
          "room": "Aula 2.A.06"
         }
        ]
@@ -673,63 +673,1013 @@
    "name": "Derecho Europeo de Daños y de la Responsabilidad",
    "course": 1,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 0,
+       "start": "18:00",
+       "end": "20:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "01.feb",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "16:00",
+       "end": "18:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "02.feb",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "18:00",
+       "end": "20:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "02.feb",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "16:00",
+       "end": "18:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "03.feb",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "18:00",
+       "end": "20:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "03.feb",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "16:00",
+       "end": "18:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "28.ene-04.feb",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "code": "12237",
    "name": "Derecho Europeo de la Libre Competencia",
    "course": 1,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 0,
+       "start": "16:00",
+       "end": "18:00",
+       "room": "Aula 0.A.10",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "12.abr-24.may",
+         "room": "Aula 0.A.10"
+        }
+       ]
+      },
+      {
+       "day": 0,
+       "start": "18:00",
+       "end": "20:00",
+       "room": "Aula 0.A.10",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "12.abr-24.may",
+         "room": "Aula 0.A.10"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "16:00",
+       "end": "18:00",
+       "room": "Aula 0.A.10",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "06.abr-25.may",
+         "room": "Aula 0.A.10"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "18:00",
+       "end": "20:00",
+       "room": "Aula 0.A.10",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "06.abr-25.may",
+         "room": "Aula 0.A.10"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "16:00",
+       "end": "18:00",
+       "room": "Aula 0.A.10",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "07.abr-26.may",
+         "room": "Aula 0.A.10"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "18:00",
+       "end": "20:00",
+       "room": "Aula 0.A.10",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "07.abr-14.abr",
+         "room": "Aula 0.A.10"
+        },
+        {
+         "dates": "21.abr",
+         "room": "Aula 1.A.07 INF"
+        },
+        {
+         "dates": "28.abr-26.may",
+         "room": "Aula 0.A.10"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "16:00",
+       "end": "18:00",
+       "room": "Aula 0.A.10",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "08.abr-27.may",
+         "room": "Aula 0.A.10"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "18:00",
+       "end": "20:00",
+       "room": "Aula 0.A.10",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "08.abr-27.may",
+         "room": "Aula 0.A.10"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "16:00",
+       "end": "18:00",
+       "room": "Aula 0.A.10",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "09.abr",
+         "room": "Aula 0.A.10"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "18:00",
+       "end": "20:00",
+       "room": "Aula 0.A.10",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "09.abr",
+         "room": "Aula 0.A.10"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "code": "20887",
    "name": "Derecho Europeo del deporte",
    "course": 1,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 0,
+       "start": "16:00",
+       "end": "18:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "15.mar",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      },
+      {
+       "day": 0,
+       "start": "18:00",
+       "end": "20:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "15.mar",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "16:00",
+       "end": "18:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "16.mar",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "18:00",
+       "end": "20:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "16.mar",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "16:00",
+       "end": "18:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "17.mar",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "18:00",
+       "end": "20:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "17.mar",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "code": "12243",
    "name": "Derecho Europeo del Medio Ambiente",
    "course": 1,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 0,
+       "start": "16:00",
+       "end": "18:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "22.feb-01.mar",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      },
+      {
+       "day": 0,
+       "start": "18:00",
+       "end": "20:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "01.mar",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "16:00",
+       "end": "18:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "25.feb",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "18:00",
+       "end": "20:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "25.feb",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "code": "12242",
    "name": "Derecho Europeo de los Mercados Financieros",
    "course": 1,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 0,
+       "start": "16:00",
+       "end": "18:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "01.feb-08.feb",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      },
+      {
+       "day": 0,
+       "start": "18:00",
+       "end": "20:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "08.feb",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "16:00",
+       "end": "18:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "09.feb",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "18:00",
+       "end": "20:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "09.feb",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "16:00",
+       "end": "18:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "10.feb",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "18:00",
+       "end": "20:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "10.feb",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "16:00",
+       "end": "18:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "11.feb",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "18:00",
+       "end": "20:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "11.feb",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "16:00",
+       "end": "18:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "12.feb",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "18:00",
+       "end": "20:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "12.feb",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "code": "12236",
    "name": "Derecho Europeo de los Negocios",
    "course": 1,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 0,
+       "start": "16:00",
+       "end": "18:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "08.mar",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      },
+      {
+       "day": 0,
+       "start": "18:00",
+       "end": "20:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "08.mar",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "16:00",
+       "end": "18:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "09.mar",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "18:00",
+       "end": "20:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "09.mar",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "16:00",
+       "end": "18:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "10.mar",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "18:00",
+       "end": "20:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "10.mar",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "16:00",
+       "end": "18:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "11.mar",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "18:00",
+       "end": "20:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "11.mar",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "16:00",
+       "end": "18:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "12.mar",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "18:00",
+       "end": "20:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "12.mar",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "code": "12241",
    "name": "Derecho Laboral de la UE",
    "course": 1,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 1,
+       "start": "16:00",
+       "end": "18:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "02.mar",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "18:00",
+       "end": "20:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "02.mar",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "16:00",
+       "end": "18:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "03.mar",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "18:00",
+       "end": "20:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "03.mar",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "16:00",
+       "end": "18:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "04.mar",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "18:00",
+       "end": "20:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "04.mar",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "code": "12234",
    "name": "Fiscalidad y Presupuesto de la UE",
    "course": 1,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 0,
+       "start": "16:00",
+       "end": "18:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "15.feb",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      },
+      {
+       "day": 0,
+       "start": "18:00",
+       "end": "20:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "15.feb",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "16:00",
+       "end": "18:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "16.feb-23.feb",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "18:00",
+       "end": "20:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "16.feb-23.feb",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "16:00",
+       "end": "18:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "17.feb",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "18:00",
+       "end": "20:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "17.feb",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "16:00",
+       "end": "18:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "18.feb",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "18:00",
+       "end": "20:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "18.feb",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "16:00",
+       "end": "18:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "19.feb",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "18:00",
+       "end": "20:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "19.feb",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "code": "12235",
    "name": "Mercado Interior y Libertades Económicas Fundamentales",
    "course": 1,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 0,
+       "start": "16:00",
+       "end": "18:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "25.ene",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      },
+      {
+       "day": 0,
+       "start": "18:00",
+       "end": "20:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "25.ene",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "16:00",
+       "end": "18:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "26.ene",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "18:00",
+       "end": "20:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "26.ene",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "16:00",
+       "end": "18:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "29.ene",
+         "room": "Aula 2.A.06"
+        },
+        {
+         "dates": "05.mar",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "18:00",
+       "end": "20:00",
+       "room": "Aula 2.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "29.ene-05.feb",
+         "room": "Aula 2.A.06"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

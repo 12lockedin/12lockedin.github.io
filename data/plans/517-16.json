@@ -4,7 +4,7 @@
  "type": "grado",
  "name": "Grado en Neurociencia",
  "year": "2026",
- "generatedAt": "2026-11-30T16:08:51Z",
+ "generatedAt": "2026-12-07T15:50:56Z",
  "subjects": [
   {
    "code": "19760",
@@ -678,19 +678,6 @@
        "day": 0,
        "start": "09:30",
        "end": "13:30",
-       "room": "Aula INF-15.S.04",
-       "type": "Obligatoria",
-       "slots": [
-        {
-         "dates": "23.nov",
-         "room": "Aula INF-15.S.04"
-        }
-       ]
-      },
-      {
-       "day": 0,
-       "start": "09:30",
-       "end": "13:30",
        "room": "LAB-20.1.A01",
        "type": "Obligatoria",
        "slots": [
@@ -701,6 +688,19 @@
         {
          "dates": "09.nov-16.nov",
          "room": "LAB-20.1.A01"
+        }
+       ]
+      },
+      {
+       "day": 0,
+       "start": "09:30",
+       "end": "13:30",
+       "room": "Aula INF-15.S.04",
+       "type": "Obligatoria",
+       "slots": [
+        {
+         "dates": "23.nov",
+         "room": "Aula INF-15.S.04"
         }
        ]
       },

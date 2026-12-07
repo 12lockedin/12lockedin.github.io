@@ -4,7 +4,7 @@
  "type": "grado",
  "name": "Grado en Ingeniería Telemática",
  "year": "2026",
- "generatedAt": "2026-11-30T15:25:20Z",
+ "generatedAt": "2026-12-07T15:18:20Z",
  "subjects": [
   {
    "code": "13426",
@@ -262,23 +262,6 @@
        "day": 3,
        "start": "10:45",
        "end": "12:15",
-       "room": "LAB 1.0.E01 (Electrónica)",
-       "type": null,
-       "slots": [
-        {
-         "dates": "01.oct",
-         "room": "LAB 1.0.E01 (Electrónica)"
-        },
-        {
-         "dates": "15.oct",
-         "room": "LAB 1.0.E01 (Electrónica)"
-        }
-       ]
-      },
-      {
-       "day": 3,
-       "start": "10:45",
-       "end": "12:15",
        "room": "Aula 4.0.E01",
        "type": null,
        "slots": [
@@ -335,6 +318,23 @@
       },
       {
        "day": 3,
+       "start": "10:45",
+       "end": "12:15",
+       "room": "LAB 1.0.E01 (Electrónica)",
+       "type": null,
+       "slots": [
+        {
+         "dates": "01.oct",
+         "room": "LAB 1.0.E01 (Electrónica)"
+        },
+        {
+         "dates": "15.oct",
+         "room": "LAB 1.0.E01 (Electrónica)"
+        }
+       ]
+      },
+      {
+       "day": 3,
        "start": "12:30",
        "end": "14:00",
        "room": "Aula 4.1.D03",
@@ -386,19 +386,6 @@
        "day": 0,
        "start": "12:30",
        "end": "14:00",
-       "room": "LAB 1.0.E01 (Electrónica)",
-       "type": null,
-       "slots": [
-        {
-         "dates": "28.sep",
-         "room": "LAB 1.0.E01 (Electrónica)"
-        }
-       ]
-      },
-      {
-       "day": 0,
-       "start": "12:30",
-       "end": "14:00",
        "room": "Aula 4.0.E01",
        "type": null,
        "slots": [
@@ -437,6 +424,19 @@
         {
          "dates": "30.nov",
          "room": "LAB 1.1.F28"
+        }
+       ]
+      },
+      {
+       "day": 0,
+       "start": "12:30",
+       "end": "14:00",
+       "room": "LAB 1.0.E01 (Electrónica)",
+       "type": null,
+       "slots": [
+        {
+         "dates": "28.sep",
+         "room": "LAB 1.0.E01 (Electrónica)"
         }
        ]
       },
@@ -727,19 +727,6 @@
        "day": 2,
        "start": "10:45",
        "end": "12:15",
-       "room": "Aula 4.0.E03",
-       "type": null,
-       "slots": [
-        {
-         "dates": "04.nov",
-         "room": "Aula 4.0.E03"
-        }
-       ]
-      },
-      {
-       "day": 2,
-       "start": "10:45",
-       "end": "12:15",
        "room": "Aula 4.2.E05",
        "type": null,
        "slots": [
@@ -750,6 +737,19 @@
         {
          "dates": "09.dic",
          "room": "Aula 4.2.E04"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "10:45",
+       "end": "12:15",
+       "room": "Aula 4.0.E03",
+       "type": null,
+       "slots": [
+        {
+         "dates": "04.nov",
+         "room": "Aula 4.0.E03"
         }
        ]
       },

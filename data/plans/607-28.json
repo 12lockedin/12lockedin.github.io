@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Ingeniería Informática",
  "year": "2026",
- "generatedAt": "2026-11-30T16:30:22Z",
+ "generatedAt": "2026-12-07T16:08:32Z",
  "subjects": [
   {
    "code": "18647",
@@ -22,6 +22,32 @@
     {
      "id": "1",
      "sessions": [
+      {
+       "day": 0,
+       "start": "15:30",
+       "end": "17:00",
+       "room": "Aula 4.0.E05",
+       "type": null,
+       "slots": [
+        {
+         "dates": "14.dic",
+         "room": "Aula 4.0.E05"
+        }
+       ]
+      },
+      {
+       "day": 0,
+       "start": "17:15",
+       "end": "18:45",
+       "room": "Aula 4.0.E05",
+       "type": null,
+       "slots": [
+        {
+         "dates": "14.dic",
+         "room": "Aula 4.0.E05"
+        }
+       ]
+      },
       {
        "day": 2,
        "start": "09:00",
@@ -137,7 +163,11 @@
        "type": null,
        "slots": [
         {
-         "dates": "06.nov",
+         "dates": "16.oct",
+         "room": "Aula 1.0.B01"
+        },
+        {
+         "dates": "11.dic",
          "room": "Aula 1.0.B01"
         }
        ]
@@ -150,11 +180,7 @@
        "type": null,
        "slots": [
         {
-         "dates": "16.oct",
-         "room": "Aula 1.0.B01"
-        },
-        {
-         "dates": "11.dic",
+         "dates": "06.nov",
          "room": "Aula 1.0.B01"
         }
        ]
@@ -354,6 +380,19 @@
        "day": 1,
        "start": "15:30",
        "end": "17:00",
+       "room": "Aula INF 7.0.J04 DUAL",
+       "type": null,
+       "slots": [
+        {
+         "dates": "15.dic",
+         "room": "Aula INF 7.0.J04 DUAL"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "15:30",
+       "end": "17:00",
        "room": "Aula INF 7.0.J03 DUAL + TEL",
        "type": null,
        "slots": [
@@ -368,19 +407,6 @@
         {
          "dates": "10.nov-01.dic",
          "room": "Aula INF 7.0.J03 DUAL + TEL"
-        }
-       ]
-      },
-      {
-       "day": 1,
-       "start": "15:30",
-       "end": "17:00",
-       "room": "Aula INF 7.0.J04 DUAL",
-       "type": null,
-       "slots": [
-        {
-         "dates": "15.dic",
-         "room": "Aula INF 7.0.J04 DUAL"
         }
        ]
       },
@@ -530,6 +556,31 @@
     {
      "id": "1",
      "sessions": [
+      {
+       "day": 1,
+       "start": "15:30",
+       "end": "17:00",
+       "room": "Aula 1.0.F01",
+       "type": null,
+       "slots": [
+        {
+         "dates": "16.feb",
+         "room": "Aula 1.0.F01"
+        },
+        {
+         "dates": "02.mar",
+         "room": "Aula 1.0.F01"
+        },
+        {
+         "dates": "16.mar",
+         "room": "Aula 4.2.E03"
+        },
+        {
+         "dates": "20.abr",
+         "room": "Aula 1.0.F01"
+        }
+       ]
+      },
       {
        "day": 2,
        "start": "15:30",

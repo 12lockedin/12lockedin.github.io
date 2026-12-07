@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Documental y Reportaje Transmedia",
  "year": "2026",
- "generatedAt": "2026-11-30T16:28:17Z",
+ "generatedAt": "2026-12-07T16:06:18Z",
  "subjects": [
   {
    "code": "20901",
@@ -277,6 +277,10 @@
         {
          "dates": "12.nov",
          "room": "Aula 1.A.06 INF"
+        },
+        {
+         "dates": "03.dic",
+         "room": "Aula 1.A.06 INF"
         }
        ]
       },
@@ -298,6 +302,10 @@
         {
          "dates": "12.nov",
          "room": "Aula 1.A.06 INF"
+        },
+        {
+         "dates": "03.dic",
+         "room": "Aula 1.A.06 INF"
         }
        ]
       },
@@ -318,6 +326,10 @@
         },
         {
          "dates": "12.nov",
+         "room": "Aula 1.A.06 INF"
+        },
+        {
+         "dates": "03.dic",
          "room": "Aula 1.A.06 INF"
         }
        ]

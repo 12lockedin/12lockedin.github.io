@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Economía de la Empresa y Finanzas/ Master in Business and Finance",
  "year": "2026",
- "generatedAt": "2026-11-30T15:29:55Z",
+ "generatedAt": "2026-12-07T15:23:01Z",
  "subjects": [
   {
    "code": "17190",
@@ -278,6 +278,19 @@
       {
        "day": 2,
        "start": "14:00",
+       "end": "16:00",
+       "room": "Aula 18.0.A02",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "16.dic",
+         "room": "Aula 18.0.A02"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "14:00",
        "end": "17:00",
        "room": "Aula 18.0.A06",
        "type": "Máster oficial",
@@ -289,19 +302,6 @@
         {
          "dates": "09.dic",
          "room": "Aula 18.0.A06"
-        }
-       ]
-      },
-      {
-       "day": 2,
-       "start": "14:00",
-       "end": "16:00",
-       "room": "Aula 18.0.A02",
-       "type": "Máster oficial",
-       "slots": [
-        {
-         "dates": "16.dic",
-         "room": "Aula 18.0.A02"
         }
        ]
       }
@@ -674,6 +674,19 @@
        "day": 1,
        "start": "12:00",
        "end": "14:00",
+       "room": "Aula 18.0.A08",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "22.sep-06.oct",
+         "room": "Aula 18.0.A08"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "12:00",
+       "end": "14:00",
        "room": "Aula 18.0.A01",
        "type": "Máster oficial",
        "slots": [
@@ -684,19 +697,6 @@
         {
          "dates": "13.oct",
          "room": "Aula 18.0.A01"
-        }
-       ]
-      },
-      {
-       "day": 1,
-       "start": "12:00",
-       "end": "14:00",
-       "room": "Aula 18.0.A08",
-       "type": "Máster oficial",
-       "slots": [
-        {
-         "dates": "22.sep-06.oct",
-         "room": "Aula 18.0.A08"
         }
        ]
       },
@@ -917,6 +917,19 @@
      "sessions": [
       {
        "day": 1,
+       "start": "11:00",
+       "end": "13:00",
+       "room": "Aula 18.0.A11",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "15.dic",
+         "room": "Aula 18.0.A11"
+        }
+       ]
+      },
+      {
+       "day": 1,
        "start": "12:00",
        "end": "14:00",
        "room": "Aula 18.0.A11",
@@ -924,10 +937,6 @@
        "slots": [
         {
          "dates": "03.nov-01.dic",
-         "room": "Aula 18.0.A11"
-        },
-        {
-         "dates": "15.dic",
          "room": "Aula 18.0.A11"
         }
        ]

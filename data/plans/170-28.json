@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Ingeniería Industrial",
  "year": "2026",
- "generatedAt": "2026-11-30T15:24:20Z",
+ "generatedAt": "2026-12-07T15:17:20Z",
  "subjects": [
   {
    "code": "14283",
@@ -440,6 +440,19 @@
        "day": 3,
        "start": "09:00",
        "end": "10:30",
+       "room": "Aulas LAB 1.0.E02-A (Quim-Mat) y LAB 1.0.E02-B (Quim-Mat)",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "03.dic",
+         "room": "Aulas LAB 1.0.E02-A (Quim-Mat) y LAB 1.0.E02-B (Quim-Mat)"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "09:00",
+       "end": "10:30",
        "room": "Aula 4.0.D01",
        "type": "Máster oficial",
        "slots": [
@@ -450,19 +463,6 @@
         {
          "dates": "22.oct-10.dic",
          "room": "Aula 4.2.E04"
-        }
-       ]
-      },
-      {
-       "day": 3,
-       "start": "09:00",
-       "end": "10:30",
-       "room": "Aulas LAB 1.0.E02-A (Quim-Mat) y LAB 1.0.E02-B (Quim-Mat)",
-       "type": "Máster oficial",
-       "slots": [
-        {
-         "dates": "03.dic",
-         "room": "Aulas LAB 1.0.E02-A (Quim-Mat) y LAB 1.0.E02-B (Quim-Mat)"
         }
        ]
       },
@@ -618,19 +618,6 @@
        "day": 0,
        "start": "15:30",
        "end": "17:00",
-       "room": "Aulas LAB 1.0.E02-A (Quim-Mat) y LAB 1.0.E02-B (Quim-Mat)",
-       "type": "Máster oficial",
-       "slots": [
-        {
-         "dates": "23.nov",
-         "room": "Aulas LAB 1.0.E02-A (Quim-Mat) y LAB 1.0.E02-B (Quim-Mat)"
-        }
-       ]
-      },
-      {
-       "day": 0,
-       "start": "15:30",
-       "end": "17:00",
        "room": "Aula 2.3.D05",
        "type": "Máster oficial",
        "slots": [
@@ -649,6 +636,19 @@
         {
          "dates": "14.dic",
          "room": "Aula 4.0.D03"
+        }
+       ]
+      },
+      {
+       "day": 0,
+       "start": "15:30",
+       "end": "17:00",
+       "room": "Aulas LAB 1.0.E02-A (Quim-Mat) y LAB 1.0.E02-B (Quim-Mat)",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "23.nov",
+         "room": "Aulas LAB 1.0.E02-A (Quim-Mat) y LAB 1.0.E02-B (Quim-Mat)"
         }
        ]
       },
@@ -682,12 +682,12 @@
        "day": 3,
        "start": "19:00",
        "end": "20:30",
-       "room": "Aulas LAB 1.0.E02-A (Quim-Mat) y LAB 1.0.E02-B (Quim-Mat)",
+       "room": "Aula 4.0.D03",
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "26.nov",
-         "room": "Aulas LAB 1.0.E02-A (Quim-Mat) y LAB 1.0.E02-B (Quim-Mat)"
+         "dates": "08.oct",
+         "room": "Aula 4.0.D03"
         }
        ]
       },
@@ -695,12 +695,12 @@
        "day": 3,
        "start": "19:00",
        "end": "20:30",
-       "room": "Aula 4.0.D03",
+       "room": "Aulas LAB 1.0.E02-A (Quim-Mat) y LAB 1.0.E02-B (Quim-Mat)",
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "08.oct",
-         "room": "Aula 4.0.D03"
+         "dates": "26.nov",
+         "room": "Aulas LAB 1.0.E02-A (Quim-Mat) y LAB 1.0.E02-B (Quim-Mat)"
         }
        ]
       },
@@ -772,6 +772,19 @@
        "day": 0,
        "start": "19:00",
        "end": "20:30",
+       "room": "Aulas LAB 1.0.E02-A (Quim-Mat) y LAB 1.0.E02-B (Quim-Mat)",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "30.nov",
+         "room": "Aulas LAB 1.0.E02-A (Quim-Mat) y LAB 1.0.E02-B (Quim-Mat)"
+        }
+       ]
+      },
+      {
+       "day": 0,
+       "start": "19:00",
+       "end": "20:30",
        "room": "Aula 7.1.J06",
        "type": "Máster oficial",
        "slots": [
@@ -782,19 +795,6 @@
         {
          "dates": "14.dic",
          "room": "Aula 1.1.G02"
-        }
-       ]
-      },
-      {
-       "day": 0,
-       "start": "19:00",
-       "end": "20:30",
-       "room": "Aulas LAB 1.0.E02-A (Quim-Mat) y LAB 1.0.E02-B (Quim-Mat)",
-       "type": "Máster oficial",
-       "slots": [
-        {
-         "dates": "30.nov",
-         "room": "Aulas LAB 1.0.E02-A (Quim-Mat) y LAB 1.0.E02-B (Quim-Mat)"
         }
        ]
       },
@@ -883,12 +883,12 @@
        "day": 1,
        "start": "09:00",
        "end": "10:30",
-       "room": "Aula 4.0.D01",
+       "room": "Aula 4.1.E03",
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "08.sep-01.dic",
-         "room": "Aula 4.0.D01"
+         "dates": "29.sep",
+         "room": "Aula 4.1.E03"
         }
        ]
       },
@@ -896,12 +896,12 @@
        "day": 1,
        "start": "09:00",
        "end": "10:30",
-       "room": "Aula 4.1.E03",
+       "room": "Aula 4.0.D01",
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "29.sep",
-         "room": "Aula 4.1.E03"
+         "dates": "08.sep-01.dic",
+         "room": "Aula 4.0.D01"
         }
        ]
       }
@@ -931,12 +931,12 @@
        "day": 3,
        "start": "10:45",
        "end": "12:15",
-       "room": "Aula 1.0.B01",
+       "room": "Aula 2.3.D02",
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "10.sep-10.dic",
-         "room": "Aula 1.0.B01"
+         "dates": "01.oct",
+         "room": "Aula 2.3.D02"
         }
        ]
       },
@@ -944,12 +944,12 @@
        "day": 3,
        "start": "10:45",
        "end": "12:15",
-       "room": "Aula 2.3.D02",
+       "room": "Aula 1.0.B01",
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "01.oct",
-         "room": "Aula 2.3.D02"
+         "dates": "10.sep-10.dic",
+         "room": "Aula 1.0.B01"
         }
        ]
       }
@@ -979,12 +979,12 @@
        "day": 1,
        "start": "15:30",
        "end": "17:00",
-       "room": "Aula 2.3.D05",
+       "room": "Aula 4.2.E05",
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "08.sep-01.dic",
-         "room": "Aula 2.3.D05"
+         "dates": "29.sep",
+         "room": "Aula 4.2.E05"
         }
        ]
       },
@@ -992,12 +992,12 @@
        "day": 1,
        "start": "15:30",
        "end": "17:00",
-       "room": "Aula 4.2.E05",
+       "room": "Aula 2.3.D05",
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "29.sep",
-         "room": "Aula 4.2.E05"
+         "dates": "08.sep-01.dic",
+         "room": "Aula 2.3.D05"
         }
        ]
       }
@@ -1010,12 +1010,12 @@
        "day": 1,
        "start": "17:15",
        "end": "18:45",
-       "room": "Aula 1.1.G02",
+       "room": "Aula 2.3.D05",
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "29.sep",
-         "room": "Aula 1.1.G02"
+         "dates": "08.sep-01.dic",
+         "room": "Aula 2.3.D05"
         }
        ]
       },
@@ -1023,12 +1023,12 @@
        "day": 1,
        "start": "17:15",
        "end": "18:45",
-       "room": "Aula 2.3.D05",
+       "room": "Aula 1.1.G02",
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "08.sep-01.dic",
-         "room": "Aula 2.3.D05"
+         "dates": "29.sep",
+         "room": "Aula 1.1.G02"
         }
        ]
       },
@@ -1339,6 +1339,19 @@
        "day": 2,
        "start": "19:00",
        "end": "20:30",
+       "room": "Aula 2.3.D05",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "11.nov",
+         "room": "Aula 2.3.D05"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "19:00",
+       "end": "20:30",
        "room": "Aula 2.3.D04",
        "type": "Máster oficial",
        "slots": [
@@ -1353,19 +1366,6 @@
         {
          "dates": "14.oct",
          "room": "Aula 2.3.D04"
-        }
-       ]
-      },
-      {
-       "day": 2,
-       "start": "19:00",
-       "end": "20:30",
-       "room": "Aula 2.3.D05",
-       "type": "Máster oficial",
-       "slots": [
-        {
-         "dates": "11.nov",
-         "room": "Aula 2.3.D05"
         }
        ]
       },
@@ -2064,6 +2064,23 @@
         {
          "dates": "12.nov",
          "room": "Aula 7.2.J06"
+        },
+        {
+         "dates": "03.dic",
+         "room": "Aula 1.0.F01"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "14:00",
+       "end": "15:30",
+       "room": "Aula 1.0.F01",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "03.dic",
+         "room": "Aula 1.0.F01"
         }
        ]
       }
@@ -2095,6 +2112,19 @@
         {
          "dates": "09.sep-09.dic",
          "room": "Aula 4.0.D01"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "12:30",
+       "end": "14:00",
+       "room": "Aula 2.3.D03",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "09.dic",
+         "room": "Aula 2.3.D03"
         }
        ]
       },
@@ -2254,6 +2284,19 @@
        "day": 0,
        "start": "15:30",
        "end": "17:00",
+       "room": "Aula 4.1.E05",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "14.dic",
+         "room": "Aula 4.1.E05"
+        }
+       ]
+      },
+      {
+       "day": 0,
+       "start": "15:30",
+       "end": "17:00",
        "room": "Aula 4.0.E05",
        "type": "Máster oficial",
        "slots": [
@@ -2268,19 +2311,6 @@
         {
          "dates": "09.nov-30.nov",
          "room": "Aula 4.0.E05"
-        }
-       ]
-      },
-      {
-       "day": 0,
-       "start": "15:30",
-       "end": "17:00",
-       "room": "Aula 4.1.E05",
-       "type": "Máster oficial",
-       "slots": [
-        {
-         "dates": "14.dic",
-         "room": "Aula 4.1.E05"
         }
        ]
       },
@@ -2317,7 +2347,7 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "08.sep-01.dic",
+         "dates": "15.dic",
          "room": "Aula 4.1.E05"
         }
        ]
@@ -2330,7 +2360,7 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "15.dic",
+         "dates": "08.sep-01.dic",
          "room": "Aula 4.1.E05"
         }
        ]
@@ -2453,6 +2483,19 @@
        ]
       },
       {
+       "day": 0,
+       "start": "19:00",
+       "end": "20:30",
+       "room": "Aula 1.2.G04",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "14.dic",
+         "room": "Aula 1.2.G04"
+        }
+       ]
+      },
+      {
        "day": 1,
        "start": "15:30",
        "end": "17:00",
@@ -2469,12 +2512,12 @@
        "day": 2,
        "start": "19:00",
        "end": "20:30",
-       "room": "Aula 2.3.C02",
+       "room": "Aula INF 7.0.J04 DUAL",
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "21.oct",
-         "room": "Aula 2.3.C02"
+         "dates": "09.dic",
+         "room": "Aula INF 7.0.J04 DUAL"
         }
        ]
       },
@@ -2482,12 +2525,12 @@
        "day": 2,
        "start": "19:00",
        "end": "20:30",
-       "room": "Aula INF 7.0.J04 DUAL",
+       "room": "Aula 2.3.C02",
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "09.dic",
-         "room": "Aula INF 7.0.J04 DUAL"
+         "dates": "21.oct",
+         "room": "Aula 2.3.C02"
         }
        ]
       },
@@ -2796,11 +2839,11 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "23.oct",
+         "dates": "16.oct",
          "room": "Aula 7.0.J01"
         },
         {
-         "dates": "04.dic",
+         "dates": "11.dic",
          "room": "Aula 7.0.J01"
         }
        ]
@@ -2813,11 +2856,11 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "16.oct",
+         "dates": "23.oct",
          "room": "Aula 7.0.J01"
         },
         {
-         "dates": "11.dic",
+         "dates": "04.dic",
          "room": "Aula 7.0.J01"
         }
        ]
@@ -3161,19 +3204,6 @@
        "day": 1,
        "start": "17:15",
        "end": "18:45",
-       "room": "Aula 1.0.F01",
-       "type": "Máster oficial",
-       "slots": [
-        {
-         "dates": "03.nov",
-         "room": "Aula 1.0.F01"
-        }
-       ]
-      },
-      {
-       "day": 1,
-       "start": "17:15",
-       "end": "18:45",
        "room": "Aula 4.0.D03",
        "type": "Máster oficial",
        "slots": [
@@ -3188,6 +3218,19 @@
         {
          "dates": "03.nov-01.dic",
          "room": "Aula 4.0.D03"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "17:15",
+       "end": "18:45",
+       "room": "Aula 1.0.F01",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "03.nov",
+         "room": "Aula 1.0.F01"
         }
        ]
       },
@@ -4043,6 +4086,32 @@
      "id": "1",
      "sessions": [
       {
+       "day": 0,
+       "start": "12:30",
+       "end": "14:00",
+       "room": "Aula INF 2.2.C.03 DUAL",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "08.feb-15.feb",
+         "room": "Aula INF 2.2.C.03 DUAL"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "12:30",
+       "end": "14:00",
+       "room": "Aula INF 2.2.C.03 DUAL",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "09.feb",
+         "room": "Aula INF 2.2.C.03 DUAL"
+        }
+       ]
+      },
+      {
        "day": 2,
        "start": "10:45",
        "end": "12:15",
@@ -4056,6 +4125,19 @@
         {
          "dates": "31.mar-05.may",
          "room": "Aula 1.0.B01"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "12:30",
+       "end": "14:00",
+       "room": "Aula INF 2.2.C.03 DUAL",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "10.feb",
+         "room": "Aula INF 2.2.C.03 DUAL"
         }
        ]
       }
@@ -4080,6 +4162,57 @@
          "room": "Aula 1.0.B01"
         }
        ]
+      },
+      {
+       "day": 2,
+       "start": "12:30",
+       "end": "14:00",
+       "room": "Aula INF 2.2.C.04 DUAL",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "10.feb",
+         "room": "Aula INF 2.2.C.04 DUAL"
+        },
+        {
+         "dates": "17.feb",
+         "room": "Aula INF 1.2.G.02"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "12:30",
+       "end": "14:00",
+       "room": "Aula INF 2.2.C.04 DUAL",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "11.feb",
+         "room": "Aula INF 2.2.C.04 DUAL"
+        },
+        {
+         "dates": "18.feb",
+         "room": "Aula INF 1.2.G.02"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "12:30",
+       "end": "14:00",
+       "room": "Aula INF 2.2.C.04 DUAL",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "12.feb",
+         "room": "Aula INF 2.2.C.04 DUAL"
+        },
+        {
+         "dates": "19.feb",
+         "room": "Aula INF 1.2.G.02"
+        }
+       ]
       }
      ]
     },
@@ -4102,6 +4235,45 @@
          "room": "Aula 1.0.F01"
         }
        ]
+      },
+      {
+       "day": 2,
+       "start": "19:00",
+       "end": "20:30",
+       "room": "Aula INF 1.2.G.02",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "10.feb",
+         "room": "Aula INF 1.2.G.02"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "19:00",
+       "end": "20:30",
+       "room": "Aula INF 1.2.G.02",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "11.feb",
+         "room": "Aula INF 1.2.G.02"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "19:00",
+       "end": "20:30",
+       "room": "Aula INF 1.2.G.02",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "12.feb",
+         "room": "Aula INF 1.2.G.02"
+        }
+       ]
       }
      ]
     },
@@ -4122,6 +4294,45 @@
         {
          "dates": "05.abr-03.may",
          "room": "Aula 1.0.B01"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "19:00",
+       "end": "20:30",
+       "room": "Aula INF 1.2.G.01",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "10.feb-17.feb",
+         "room": "Aula INF 1.2.G.01"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "19:00",
+       "end": "20:30",
+       "room": "Aula INF 1.2.G.01",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "11.feb",
+         "room": "Aula INF 1.2.G.01"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "19:00",
+       "end": "20:30",
+       "room": "Aula INF 1.2.G.01",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "12.feb",
+         "room": "Aula INF 1.2.G.01"
         }
        ]
       }

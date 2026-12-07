@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Ciencia y Tecnología Aeroespaciales",
  "year": "2026",
- "generatedAt": "2026-11-30T16:28:09Z",
+ "generatedAt": "2026-12-07T16:06:09Z",
  "subjects": [
   {
    "code": "12435",
@@ -1150,6 +1150,19 @@
       {
        "day": 0,
        "start": "09:00",
+       "end": "15:00",
+       "room": "Aula 7.2.H03",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "30.nov",
+         "room": "Aula 7.2.H03"
+        }
+       ]
+      },
+      {
+       "day": 0,
+       "start": "09:00",
        "end": "10:30",
        "room": "Aula 1.2.G04",
        "type": "Máster oficial",
@@ -1165,19 +1178,6 @@
         {
          "dates": "09.nov-16.nov",
          "room": "Aula 1.2.G04"
-        }
-       ]
-      },
-      {
-       "day": 0,
-       "start": "09:00",
-       "end": "15:00",
-       "room": "Aula 7.2.H03",
-       "type": "Máster oficial",
-       "slots": [
-        {
-         "dates": "30.nov",
-         "room": "Aula 7.2.H03"
         }
        ]
       },
@@ -1344,7 +1344,7 @@
        "type": null,
        "slots": [
         {
-         "dates": "18.sep",
+         "dates": "06.nov",
          "room": "Aula 7.1.J05"
         }
        ]
@@ -1357,7 +1357,7 @@
        "type": null,
        "slots": [
         {
-         "dates": "06.nov",
+         "dates": "18.sep",
          "room": "Aula 7.1.J05"
         }
        ]
@@ -1494,12 +1494,12 @@
        "day": 3,
        "start": "15:30",
        "end": "17:00",
-       "room": "LAB 7.0.H01 (Aero)",
+       "room": "Aula 7.1.J05",
        "type": null,
        "slots": [
         {
-         "dates": "19.nov",
-         "room": "LAB 7.0.H01 (Aero)"
+         "dates": "10.sep-03.dic",
+         "room": "Aula 7.1.J05"
         }
        ]
       },
@@ -1507,12 +1507,12 @@
        "day": 3,
        "start": "15:30",
        "end": "17:00",
-       "room": "Aula 7.1.J05",
+       "room": "LAB 7.0.H01 (Aero)",
        "type": null,
        "slots": [
         {
-         "dates": "10.sep-03.dic",
-         "room": "Aula 7.1.J05"
+         "dates": "19.nov",
+         "room": "LAB 7.0.H01 (Aero)"
         }
        ]
       },

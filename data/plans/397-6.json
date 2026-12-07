@@ -4,7 +4,7 @@
  "type": "grado",
  "name": "Grado en Derecho",
  "year": "2026",
- "generatedAt": "2026-11-30T15:35:30Z",
+ "generatedAt": "2026-12-07T15:27:26Z",
  "subjects": [
   {
    "code": "19408",
@@ -620,12 +620,12 @@
        "day": 3,
        "start": "10:45",
        "end": "12:15",
-       "room": "Aula 1.1.A10",
+       "room": "Aula 1.0.B03",
        "type": null,
        "slots": [
         {
-         "dates": "19.nov",
-         "room": "Aula 1.1.A10"
+         "dates": "10.sep-10.dic",
+         "room": "Aula 1.0.B03"
         }
        ]
       },
@@ -633,12 +633,12 @@
        "day": 3,
        "start": "10:45",
        "end": "12:15",
-       "room": "Aula 1.0.B03",
+       "room": "Aula 1.1.A10",
        "type": null,
        "slots": [
         {
-         "dates": "10.sep-10.dic",
-         "room": "Aula 1.0.B03"
+         "dates": "19.nov",
+         "room": "Aula 1.1.A10"
         }
        ]
       },

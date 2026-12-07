@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Desarrollo y Crecimiento Económico/Master in Economic Development and Growth",
  "year": "2026",
- "generatedAt": "2026-11-30T15:24:59Z",
+ "generatedAt": "2026-12-07T15:18:01Z",
  "subjects": [
   {
    "code": "15629",
@@ -191,6 +191,19 @@
        "day": 2,
        "start": "11:00",
        "end": "13:00",
+       "room": "Aula 18.1.A07",
+       "type": null,
+       "slots": [
+        {
+         "dates": "18.nov",
+         "room": "Aula 18.1.A07"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "11:00",
+       "end": "13:00",
        "room": "Aula 18.0.A12",
        "type": null,
        "slots": [
@@ -201,19 +214,6 @@
         {
          "dates": "21.oct-11.nov",
          "room": "Aula 18.0.A12"
-        }
-       ]
-      },
-      {
-       "day": 2,
-       "start": "11:00",
-       "end": "13:00",
-       "room": "Aula 18.1.A07",
-       "type": null,
-       "slots": [
-        {
-         "dates": "18.nov",
-         "room": "Aula 18.1.A07"
         }
        ]
       }
@@ -259,12 +259,12 @@
       {
        "day": 1,
        "start": "09:00",
-       "end": "11:00",
+       "end": "13:00",
        "room": "Aula 18.0.A12",
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "03.nov",
+         "dates": "01.dic",
          "room": "Aula 18.0.A12"
         }
        ]
@@ -272,12 +272,12 @@
       {
        "day": 1,
        "start": "09:00",
-       "end": "13:00",
+       "end": "11:00",
        "room": "Aula 18.0.A12",
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "01.dic",
+         "dates": "03.nov",
          "room": "Aula 18.0.A12"
         }
        ]

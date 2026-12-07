@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Ingeniería de Diseño Microelectrónico",
  "year": "2026",
- "generatedAt": "2026-11-30T16:12:33Z",
+ "generatedAt": "2026-12-07T15:54:46Z",
  "subjects": [
   {
    "code": "20087",
@@ -82,6 +82,19 @@
        "day": 3,
        "start": "17:15",
        "end": "18:45",
+       "room": "Aula 4.1.E04",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "12.nov",
+         "room": "Aula 4.1.E04"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "17:15",
+       "end": "18:45",
        "room": "Aula 2.3.A03B",
        "type": "Máster oficial",
        "slots": [
@@ -92,19 +105,6 @@
         {
          "dates": "05.nov-12.nov",
          "room": "Aula 2.3.A03B"
-        }
-       ]
-      },
-      {
-       "day": 3,
-       "start": "17:15",
-       "end": "18:45",
-       "room": "Aula 4.1.E04",
-       "type": "Máster oficial",
-       "slots": [
-        {
-         "dates": "12.nov",
-         "room": "Aula 4.1.E04"
         }
        ]
       }
@@ -472,6 +472,19 @@
        "day": 2,
        "start": "17:15",
        "end": "18:45",
+       "room": "Aula 2.3.B01",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "21.oct",
+         "room": "Aula 2.3.B01"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "17:15",
+       "end": "18:45",
        "room": "Aula 2.3.A03B",
        "type": "Máster oficial",
        "slots": [
@@ -482,19 +495,6 @@
         {
          "dates": "28.oct-16.dic",
          "room": "Aula 2.3.A03B"
-        }
-       ]
-      },
-      {
-       "day": 2,
-       "start": "17:15",
-       "end": "18:45",
-       "room": "Aula 2.3.B01",
-       "type": "Máster oficial",
-       "slots": [
-        {
-         "dates": "21.oct",
-         "room": "Aula 2.3.B01"
         }
        ]
       }

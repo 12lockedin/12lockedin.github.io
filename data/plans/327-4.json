@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Ingeniería de Sistemas Electrónicos y Aplicaciones",
  "year": "2026",
- "generatedAt": "2026-11-30T15:28:10Z",
+ "generatedAt": "2026-12-07T15:21:06Z",
  "subjects": [
   {
    "code": "12417",
@@ -197,19 +197,6 @@
       {
        "day": 0,
        "start": "17:15",
-       "end": "20:15",
-       "room": "Aula 2.3.D03",
-       "type": "Máster oficial",
-       "slots": [
-        {
-         "dates": "09.nov",
-         "room": "Aula 2.3.D03"
-        }
-       ]
-      },
-      {
-       "day": 0,
-       "start": "17:15",
        "end": "18:45",
        "room": "Aula 2.3.C02B",
        "type": "Máster oficial",
@@ -241,6 +228,19 @@
         {
          "dates": "14.dic",
          "room": "Aula 2.3.C02B"
+        }
+       ]
+      },
+      {
+       "day": 0,
+       "start": "17:15",
+       "end": "20:15",
+       "room": "Aula 2.3.D03",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "09.nov",
+         "room": "Aula 2.3.D03"
         }
        ]
       },
@@ -535,11 +535,7 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "05.nov-12.nov",
-         "room": "Aula 2.3.C02B"
-        },
-        {
-         "dates": "10.dic-17.dic",
+         "dates": "19.nov",
          "room": "Aula 2.3.C02B"
         }
        ]
@@ -552,7 +548,11 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "19.nov",
+         "dates": "05.nov-12.nov",
+         "room": "Aula 2.3.C02B"
+        },
+        {
+         "dates": "10.dic-17.dic",
          "room": "Aula 2.3.C02B"
         }
        ]

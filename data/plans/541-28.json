@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Doble Máster en Ingeniería Informática y Métodos Analíticos para Datos Masivos: Big Data",
  "year": "2026",
- "generatedAt": "2026-11-30T16:11:50Z",
+ "generatedAt": "2026-12-07T15:54:10Z",
  "subjects": [
   {
    "code": "17234",
@@ -726,6 +726,13 @@
    "code": "18653",
    "name": "Planificación Estratégica de Sistemas de Información",
    "course": 1,
+   "term": 2,
+   "groups": []
+  },
+  {
+   "code": "17240",
+   "name": "Seguridad de la información y gestión de riesgos tecnológicos empresariales",
+   "course": 2,
    "term": 2,
    "groups": []
   },

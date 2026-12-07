@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Matemática Aplicada y Computacional",
  "year": "2026",
- "generatedAt": "2026-11-30T15:56:32Z",
+ "generatedAt": "2026-12-07T15:41:48Z",
  "subjects": [
   {
    "code": "18768",
@@ -211,6 +211,19 @@
       {
        "day": 1,
        "start": "12:30",
+       "end": "14:30",
+       "room": "Aula 2.0.C04",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "27.oct",
+         "room": "Aula 2.0.C04"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "12:30",
        "end": "14:00",
        "room": "Aula 2.0.C04",
        "type": "Máster oficial",
@@ -221,19 +234,6 @@
         },
         {
          "dates": "03.nov-01.dic",
-         "room": "Aula 2.0.C04"
-        }
-       ]
-      },
-      {
-       "day": 1,
-       "start": "12:30",
-       "end": "14:30",
-       "room": "Aula 2.0.C04",
-       "type": "Máster oficial",
-       "slots": [
-        {
-         "dates": "27.oct",
          "room": "Aula 2.0.C04"
         }
        ]
@@ -477,6 +477,19 @@
        "day": 2,
        "start": "10:45",
        "end": "12:15",
+       "room": "Aula 2.0.C04",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "09.sep-16.dic",
+         "room": "Aula 2.0.C04"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "10:45",
+       "end": "12:15",
        "room": "Aula INF 2.2.C.03 DUAL",
        "type": "Máster oficial",
        "slots": [
@@ -491,19 +504,6 @@
         {
          "dates": "16.dic",
          "room": "Aula INF 2.2.C.04 DUAL"
-        }
-       ]
-      },
-      {
-       "day": 2,
-       "start": "10:45",
-       "end": "12:15",
-       "room": "Aula 2.0.C04",
-       "type": "Máster oficial",
-       "slots": [
-        {
-         "dates": "09.sep-16.dic",
-         "room": "Aula 2.0.C04"
         }
        ]
       }

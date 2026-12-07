@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Comunicación Publicitaria",
  "year": "2026",
- "generatedAt": "2026-11-30T15:29:24Z",
+ "generatedAt": "2026-12-07T15:22:30Z",
  "subjects": [
   {
    "code": "17118",
@@ -765,6 +765,57 @@
      "id": "1",
      "sessions": [
       {
+       "day": 1,
+       "start": "09:00",
+       "end": "10:30",
+       "room": "Aula 1.A.11",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "26.ene",
+         "room": "Aula 1.A.11"
+        },
+        {
+         "dates": "16.feb",
+         "room": "Aula 1.A.06 INF"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "10:45",
+       "end": "12:15",
+       "room": "Aula 1.A.11",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "26.ene",
+         "room": "Aula 1.A.11"
+        },
+        {
+         "dates": "16.feb",
+         "room": "Aula 1.A.06 INF"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "12:30",
+       "end": "14:00",
+       "room": "Aula 1.A.11",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "26.ene",
+         "room": "Aula 1.A.11"
+        },
+        {
+         "dates": "16.feb",
+         "room": "Aula 1.A.06 INF"
+        }
+       ]
+      },
+      {
        "day": 3,
        "start": "09:00",
        "end": "10:30",
@@ -772,7 +823,7 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "28.ene-25.feb",
+         "dates": "04.feb-25.feb",
          "room": "Aula 1.A.11"
         }
        ]
@@ -785,7 +836,7 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "28.ene-25.feb",
+         "dates": "04.feb-25.feb",
          "room": "Aula 1.A.11"
         }
        ]
@@ -798,7 +849,7 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "28.ene-18.feb",
+         "dates": "04.feb-18.feb",
          "room": "Aula 1.A.11"
         }
        ]
@@ -876,7 +927,7 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "26.ene-23.feb",
+         "dates": "02.feb-23.feb",
          "room": "Aula 1.A.11"
         }
        ]
@@ -889,7 +940,7 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "26.ene-23.feb",
+         "dates": "02.feb-23.feb",
          "room": "Aula 1.A.11"
         }
        ]
@@ -902,7 +953,46 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "26.ene-16.feb",
+         "dates": "02.feb-16.feb",
+         "room": "Aula 1.A.11"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "09:00",
+       "end": "10:30",
+       "room": "Aula 1.A.11",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "29.ene",
+         "room": "Aula 1.A.11"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "10:45",
+       "end": "12:15",
+       "room": "Aula 1.A.11",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "29.ene",
+         "room": "Aula 1.A.11"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "12:30",
+       "end": "14:00",
+       "room": "Aula 1.A.11",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "29.ene",
          "room": "Aula 1.A.11"
         }
        ]
@@ -928,6 +1018,45 @@
      "id": "1",
      "sessions": [
       {
+       "day": 3,
+       "start": "09:00",
+       "end": "10:30",
+       "room": "Aula 1.A.11",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "28.ene",
+         "room": "Aula 1.A.11"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "10:45",
+       "end": "12:15",
+       "room": "Aula 1.A.11",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "28.ene",
+         "room": "Aula 1.A.11"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "12:30",
+       "end": "14:00",
+       "room": "Aula 1.A.11",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "28.ene",
+         "room": "Aula 1.A.11"
+        }
+       ]
+      },
+      {
        "day": 4,
        "start": "09:00",
        "end": "10:30",
@@ -935,7 +1064,7 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "29.ene-26.feb",
+         "dates": "05.feb-26.feb",
          "room": "Aula 1.A.11"
         }
        ]
@@ -948,7 +1077,7 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "29.ene-26.feb",
+         "dates": "05.feb-26.feb",
          "room": "Aula 1.A.11"
         }
        ]
@@ -961,7 +1090,7 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "29.ene-26.feb",
+         "dates": "05.feb-26.feb",
          "room": "Aula 1.A.11"
         }
        ]

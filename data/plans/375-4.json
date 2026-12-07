@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Responsabilidad Civil",
  "year": "2026",
- "generatedAt": "2026-11-30T15:30:22Z",
+ "generatedAt": "2026-12-07T15:23:28Z",
  "subjects": [
   {
    "code": "17379",
@@ -31,7 +31,7 @@
          "room": "Aula 1.A.05"
         },
         {
-         "dates": "16.nov-30.nov",
+         "dates": "16.nov-23.nov",
          "room": "Aula 1.A.05"
         }
        ]
@@ -75,10 +75,6 @@
         {
          "dates": "16.nov",
          "room": "Aula 1.A.05"
-        },
-        {
-         "dates": "30.nov",
-         "room": "Aula 1.A.05"
         }
        ]
       },
@@ -92,6 +88,45 @@
         {
          "dates": "21.sep",
          "room": "Aula 2.A.02"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "16:00",
+       "end": "17:30",
+       "room": "Aula 1.A.05",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "09.dic",
+         "room": "Aula 1.A.05"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "17:30",
+       "end": "19:00",
+       "room": "Aula 1.A.05",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "09.dic",
+         "room": "Aula 1.A.05"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "19:00",
+       "end": "20:30",
+       "room": "Aula 1.A.05",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "09.dic",
+         "room": "Aula 1.A.05"
         }
        ]
       }

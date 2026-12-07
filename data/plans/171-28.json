@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Ingeniería de Telecomunicación",
  "year": "2026",
- "generatedAt": "2026-11-30T15:24:34Z",
+ "generatedAt": "2026-12-07T15:17:35Z",
  "subjects": [
   {
    "code": "17053",
@@ -75,12 +75,12 @@
        "day": 1,
        "start": "17:15",
        "end": "18:45",
-       "room": "Aula 4.1.E04",
+       "room": "Aula 4.0.E05",
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "15.dic",
-         "room": "Aula 4.1.E04"
+         "dates": "08.sep-01.dic",
+         "room": "Aula 4.0.E05"
         }
        ]
       },
@@ -88,12 +88,12 @@
        "day": 1,
        "start": "17:15",
        "end": "18:45",
-       "room": "Aula 4.0.E05",
+       "room": "Aula 4.1.E04",
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "08.sep-01.dic",
-         "room": "Aula 4.0.E05"
+         "dates": "15.dic",
+         "room": "Aula 4.1.E04"
         }
        ]
       },
@@ -379,7 +379,7 @@
         },
         {
          "dates": "02.dic",
-         "room": "Aula INF 7.0.J05 DUAL"
+         "room": "Aula 4.0.E03"
         }
        ]
       }
@@ -427,6 +427,19 @@
         {
          "dates": "16.nov",
          "room": "LAB 1.1.I09 (Electrónica)"
+        }
+       ]
+      },
+      {
+       "day": 0,
+       "start": "18:00",
+       "end": "20:00",
+       "room": "Aula 0.A.05",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "14.dic",
+         "room": "Aula 0.A.05"
         }
        ]
       },
@@ -776,7 +789,11 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "10.sep-17.dic",
+         "dates": "10.sep-19.nov",
+         "room": "Aula 0.A.06"
+        },
+        {
+         "dates": "03.dic-17.dic",
          "room": "Aula 0.A.06"
         }
        ]
@@ -790,6 +807,10 @@
        "slots": [
         {
          "dates": "22.oct",
+         "room": "Aula 0.A.06"
+        },
+        {
+         "dates": "03.dic",
          "room": "Aula 0.A.06"
         }
        ]
@@ -940,19 +961,6 @@
        "day": 1,
        "start": "19:00",
        "end": "20:30",
-       "room": "Aula 4.0.E05",
-       "type": "Máster oficial",
-       "slots": [
-        {
-         "dates": "17.nov",
-         "room": "Aula 4.0.E05"
-        }
-       ]
-      },
-      {
-       "day": 1,
-       "start": "19:00",
-       "end": "20:30",
        "room": "Aula 4.1.E04",
        "type": "Máster oficial",
        "slots": [
@@ -963,6 +971,45 @@
         {
          "dates": "10.nov",
          "room": "Aula 4.1.E04"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "19:00",
+       "end": "20:30",
+       "room": "Aula 4.0.E05",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "17.nov",
+         "room": "Aula 4.0.E05"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "12:30",
+       "end": "14:00",
+       "room": "Aula 4.1.E01",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "10.dic",
+         "room": "Aula 4.1.E01"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "14:00",
+       "end": "15:30",
+       "room": "Aula 4.1.E01",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "10.dic",
+         "room": "Aula 4.1.E01"
         }
        ]
       },
@@ -1048,6 +1095,19 @@
         },
         {
          "dates": "27.oct",
+         "room": "Aula 0.A.06"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "12:45",
+       "end": "14:45",
+       "room": "Aula 0.A.06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "10.dic",
          "room": "Aula 0.A.06"
         }
        ]

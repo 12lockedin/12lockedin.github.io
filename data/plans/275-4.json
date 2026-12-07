@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Ingeniería de Máquinas y Transportes",
  "year": "2026",
- "generatedAt": "2026-11-30T15:25:35Z",
+ "generatedAt": "2026-12-07T15:18:35Z",
  "subjects": [
   {
    "code": "16091",
@@ -250,6 +250,19 @@
       {
        "day": 3,
        "start": "17:15",
+       "end": "20:30",
+       "room": "Aula 2.0.C15",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "17.dic",
+         "room": "Aula 2.0.C15"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "17:15",
        "end": "18:45",
        "room": "Aula INF 2.2.C.03 DUAL",
        "type": "Máster oficial",
@@ -261,19 +274,6 @@
         {
          "dates": "22.oct-10.dic",
          "room": "Aula INF 2.2.C.03 DUAL"
-        }
-       ]
-      },
-      {
-       "day": 3,
-       "start": "17:15",
-       "end": "20:30",
-       "room": "Aula 2.0.C15",
-       "type": "Máster oficial",
-       "slots": [
-        {
-         "dates": "17.dic",
-         "room": "Aula 2.0.C15"
         }
        ]
       },

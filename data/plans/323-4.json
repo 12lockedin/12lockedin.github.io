@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Gestión Turística de Recursos Culturales y Naturales",
  "year": "2026",
- "generatedAt": "2026-11-30T15:27:40Z",
+ "generatedAt": "2026-12-07T15:20:36Z",
  "subjects": [
   {
    "code": "12350",
@@ -124,6 +124,10 @@
         {
          "dates": "03.nov-01.dic",
          "room": "Aula 18.0.A10"
+        },
+        {
+         "dates": "15.dic",
+         "room": "Aula 18.0.A10"
         }
        ]
       },
@@ -140,6 +144,10 @@
         },
         {
          "dates": "05.nov-03.dic",
+         "room": "Aula 18.0.A10"
+        },
+        {
+         "dates": "17.dic",
          "room": "Aula 18.0.A10"
         }
        ]

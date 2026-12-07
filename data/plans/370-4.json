@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Abogacía Internacional - Presencial",
  "year": "2026",
- "generatedAt": "2026-11-30T15:30:09Z",
+ "generatedAt": "2026-12-07T15:23:15Z",
  "subjects": [
   {
    "code": "17262",
@@ -888,84 +888,755 @@
    "name": "Adquisiciones, fusiones y alianzas internacionales",
    "course": 1,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 1,
+       "start": "16:00",
+       "end": "17:30",
+       "room": "Aula 1.A.10",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "26.ene-02.mar",
+         "room": "Aula 1.A.10"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "17:45",
+       "end": "19:15",
+       "room": "Aula 1.A.10",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "26.ene-02.mar",
+         "room": "Aula 1.A.10"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "code": "17263",
    "name": "Arbitraje de Inversión",
    "course": 1,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 0,
+       "start": "16:00",
+       "end": "17:30",
+       "room": "Aula 1.A.13",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "08.mar",
+         "room": "Aula 1.A.13"
+        }
+       ]
+      },
+      {
+       "day": 0,
+       "start": "17:45",
+       "end": "19:15",
+       "room": "Aula 1.A.13",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "08.mar",
+         "room": "Aula 1.A.13"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "16:00",
+       "end": "17:30",
+       "room": "Aula 1.A.13",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "26.ene-02.mar",
+         "room": "Aula 1.A.13"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "17:45",
+       "end": "19:15",
+       "room": "Aula 1.A.13",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "26.ene-02.mar",
+         "room": "Aula 1.A.13"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "code": "17270",
    "name": "Contratos y transacciones financieras transfronterizas",
    "course": 1,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 2,
+       "start": "16:00",
+       "end": "17:30",
+       "room": "Aula 1.A.13",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "27.ene-03.mar",
+         "room": "Aula 1.A.13"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "17:45",
+       "end": "19:15",
+       "room": "Aula 1.A.13",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "27.ene-03.mar",
+         "room": "Aula 1.A.13"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "code": "19735",
    "name": "Cumplimiento normativo y sostenibilidad en entornos transnacionales",
    "course": 1,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 1,
+       "start": "16:00",
+       "end": "17:30",
+       "room": "Aula 1.A.10",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "09.mar",
+         "room": "Aula 1.A.10"
+        },
+        {
+         "dates": "30.mar-11.may",
+         "room": "Aula 1.A.10"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "17:45",
+       "end": "19:15",
+       "room": "Aula 1.A.10",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "09.mar",
+         "room": "Aula 1.A.10"
+        },
+        {
+         "dates": "30.mar-11.may",
+         "room": "Aula 1.A.10"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "19:30",
+       "end": "21:00",
+       "room": "Aula 1.A.10",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "09.mar",
+         "room": "Aula 1.A.10"
+        },
+        {
+         "dates": "13.abr-20.abr",
+         "room": "Aula 1.A.10"
+        },
+        {
+         "dates": "04.may-11.may",
+         "room": "Aula 1.A.10"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "code": "17267",
    "name": "Derecho anglosajón en perspectiva (II)",
    "course": 1,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 0,
+       "start": "16:00",
+       "end": "17:30",
+       "room": "Aula 1.A.10",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "25.ene-01.mar",
+         "room": "Aula 1.A.10"
+        }
+       ]
+      },
+      {
+       "day": 0,
+       "start": "17:45",
+       "end": "19:15",
+       "room": "Aula 1.A.10",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "25.ene-01.mar",
+         "room": "Aula 1.A.10"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "code": "17274",
    "name": "Litigación ante tribunales europeos",
    "course": 1,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 2,
+       "start": "16:00",
+       "end": "17:30",
+       "room": "Aula 1.A.13",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "28.abr-12.may",
+         "room": "Aula 1.A.13"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "17:45",
+       "end": "19:15",
+       "room": "Aula 1.A.13",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "28.abr-12.may",
+         "room": "Aula 1.A.13"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "19:30",
+       "end": "21:00",
+       "room": "Aula 1.A.13",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "28.abr",
+         "room": "Aula 1.A.13"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "16:00",
+       "end": "17:30",
+       "room": "Aula 1.A.13",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "29.abr",
+         "room": "Aula 1.A.13"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "17:45",
+       "end": "19:15",
+       "room": "Aula 1.A.13",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "29.abr",
+         "room": "Aula 1.A.13"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "19:30",
+       "end": "21:00",
+       "room": "Aula 1.A.13",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "29.abr",
+         "room": "Aula 1.A.13"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "16:00",
+       "end": "17:30",
+       "room": "Aula 1.A.13",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "23.abr",
+         "room": "Aula 1.A.13"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "17:45",
+       "end": "19:15",
+       "room": "Aula 1.A.13",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "23.abr",
+         "room": "Aula 1.A.13"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "code": "17273",
    "name": "Litigación Internacional",
    "course": 1,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 2,
+       "start": "16:00",
+       "end": "17:30",
+       "room": "Aula 1.A.10",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "27.ene-24.feb",
+         "room": "Aula 1.A.10"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "17:45",
+       "end": "19:15",
+       "room": "Aula 1.A.10",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "27.ene-24.feb",
+         "room": "Aula 1.A.10"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "19:30",
+       "end": "21:00",
+       "room": "Aula 1.A.10",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "10.feb-17.feb",
+         "room": "Aula 1.A.10"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "code": "17271",
    "name": "Operaciones en los mercados de capitales internacionales",
    "course": 1,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 0,
+       "start": "16:00",
+       "end": "17:30",
+       "room": "Aula 1.A.10",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "03.may",
+         "room": "Aula 1.A.10"
+        }
+       ]
+      },
+      {
+       "day": 0,
+       "start": "17:45",
+       "end": "19:15",
+       "room": "Aula 1.A.10",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "03.may",
+         "room": "Aula 1.A.10"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "16:00",
+       "end": "17:30",
+       "room": "Aula 1.A.10",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "10.mar",
+         "room": "Aula 1.A.10"
+        },
+        {
+         "dates": "31.mar-05.may",
+         "room": "Aula 1.A.10"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "17:45",
+       "end": "19:15",
+       "room": "Aula 1.A.10",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "10.mar",
+         "room": "Aula 1.A.10"
+        },
+        {
+         "dates": "31.mar-28.abr",
+         "room": "Aula 1.A.10"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "code": "17276",
    "name": "Procedimientos concursales internacionales",
    "course": 1,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 2,
+       "start": "16:00",
+       "end": "17:30",
+       "room": "Aula 1.A.13",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "31.mar-21.abr",
+         "room": "Aula 1.A.13"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "17:45",
+       "end": "19:15",
+       "room": "Aula 1.A.13",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "31.mar-21.abr",
+         "room": "Aula 1.A.13"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "code": "17275",
    "name": "Procedimientos transfronterizos en materia de Competencia y Propiedad Industrial e Intelectual",
    "course": 1,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 0,
+       "start": "16:00",
+       "end": "17:30",
+       "room": "Aula 1.A.10",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "05.abr",
+         "room": "Aula 1.A.10"
+        },
+        {
+         "dates": "19.abr-26.abr",
+         "room": "Aula 1.A.10"
+        }
+       ]
+      },
+      {
+       "day": 0,
+       "start": "17:45",
+       "end": "19:15",
+       "room": "Aula 1.A.10",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "05.abr",
+         "room": "Aula 1.A.10"
+        },
+        {
+         "dates": "19.abr-26.abr",
+         "room": "Aula 1.A.10"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "16:00",
+       "end": "17:30",
+       "room": "Aula 1.A.10",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "09.abr",
+         "room": "Aula 1.A.10"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "17:45",
+       "end": "19:15",
+       "room": "Aula 1.A.10",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "09.abr",
+         "room": "Aula 1.A.10"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "code": "19734",
    "name": "Responsabilidad Transnacional",
    "course": 1,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 3,
+       "start": "16:00",
+       "end": "17:30",
+       "room": "Aula 1.A.10",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "28.ene-11.feb",
+         "room": "Aula 1.A.10"
+        },
+        {
+         "dates": "25.feb",
+         "room": "Aula 1.A.10"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "17:45",
+       "end": "19:15",
+       "room": "Aula 1.A.10",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "28.ene-11.feb",
+         "room": "Aula 1.A.10"
+        },
+        {
+         "dates": "25.feb",
+         "room": "Aula 1.A.10"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "16:00",
+       "end": "17:30",
+       "room": "Aula 1.A.10",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "05.mar",
+         "room": "Aula 1.A.10"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "17:45",
+       "end": "19:15",
+       "room": "Aula 1.A.10",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "05.mar",
+         "room": "Aula 1.A.10"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "code": "17272",
    "name": "Transacciones sobre empresas y activos en sectores específicos",
    "course": 1,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 3,
+       "start": "16:00",
+       "end": "17:30",
+       "room": "Aula 1.A.10",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "01.abr-06.may",
+         "room": "Aula 1.A.10"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "17:45",
+       "end": "19:15",
+       "room": "Aula 1.A.10",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "01.abr-06.may",
+         "room": "Aula 1.A.10"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "19:30",
+       "end": "21:00",
+       "room": "Aula 1.A.10",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "01.abr",
+         "room": "Aula 1.A.10"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "16:00",
+       "end": "17:30",
+       "room": "Aula 1.A.10",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "16.abr",
+         "room": "Aula 1.A.10"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "17:45",
+       "end": "19:15",
+       "room": "Aula 1.A.10",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "16.abr",
+         "room": "Aula 1.A.10"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

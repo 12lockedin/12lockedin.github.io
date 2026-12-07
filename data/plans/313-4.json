@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Propiedad Intelectual",
  "year": "2026",
- "generatedAt": "2026-11-30T15:26:42Z",
+ "generatedAt": "2026-12-07T15:19:44Z",
  "subjects": [
   {
    "code": "12196",
@@ -220,6 +220,19 @@
       },
       {
        "day": 2,
+       "start": "15:30",
+       "end": "17:00",
+       "room": "Aula 2.A.05",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "09.dic",
+         "room": "Aula 2.A.05"
+        }
+       ]
+      },
+      {
+       "day": 2,
        "start": "16:00",
        "end": "17:30",
        "room": "Aula 2.A.05",
@@ -230,7 +243,20 @@
          "room": "Aula 2.A.05"
         },
         {
-         "dates": "02.dic-09.dic",
+         "dates": "02.dic",
+         "room": "Aula 2.A.05"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "17:30",
+       "end": "19:00",
+       "room": "Aula 2.A.05",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "09.dic",
          "room": "Aula 2.A.05"
         }
        ]
@@ -247,7 +273,7 @@
          "room": "Aula 2.A.05"
         },
         {
-         "dates": "02.dic-09.dic",
+         "dates": "02.dic",
          "room": "Aula 2.A.05"
         }
        ]

@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Experiencia de Usuario y Análisis de Información Digital",
  "year": "2026",
- "generatedAt": "2026-11-30T16:12:01Z",
+ "generatedAt": "2026-12-07T15:54:19Z",
  "subjects": [
   {
    "code": "19943",
@@ -351,7 +351,15 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "26.ene-16.mar",
+         "dates": "26.ene-09.feb",
+         "room": "Aula 1.A.06 INF"
+        },
+        {
+         "dates": "16.feb",
+         "room": "Aula 1.A.07 INF"
+        },
+        {
+         "dates": "23.feb-16.mar",
          "room": "Aula 1.A.06 INF"
         },
         {
@@ -368,7 +376,15 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "26.ene-16.mar",
+         "dates": "26.ene-09.feb",
+         "room": "Aula 1.A.06 INF"
+        },
+        {
+         "dates": "16.feb",
+         "room": "Aula 1.A.07 INF"
+        },
+        {
+         "dates": "23.feb-16.mar",
          "room": "Aula 1.A.06 INF"
         },
         {
