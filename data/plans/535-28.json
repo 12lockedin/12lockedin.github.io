@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Doble Máster en Ingeniería de Telecomunicación y Ciberseguridad",
  "year": "2026",
- "generatedAt": "2026-12-07T15:52:34Z",
+ "generatedAt": "2026-12-14T21:25:21Z",
  "subjects": [
   {
    "code": "18222",
@@ -506,12 +506,12 @@
        "day": 4,
        "start": "17:45",
        "end": "19:15",
-       "room": "Aula -1.A.08 INF",
+       "room": "Aula 1.A.07 INF",
        "type": null,
        "slots": [
         {
          "dates": "11.dic",
-         "room": "Aula -1.A.08 INF"
+         "room": "Aula 1.A.07 INF"
         }
        ]
       },
@@ -519,12 +519,12 @@
        "day": 4,
        "start": "19:30",
        "end": "21:00",
-       "room": "Aula -1.A.08 INF",
+       "room": "Aula 1.A.07 INF",
        "type": null,
        "slots": [
         {
          "dates": "11.dic",
-         "room": "Aula -1.A.08 INF"
+         "room": "Aula 1.A.07 INF"
         }
        ]
       }

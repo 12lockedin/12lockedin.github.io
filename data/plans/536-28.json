@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Doble Máster en Ingeniería de Telecomunicación y Métodos Analíticos para Datos Masivos: Big Data",
  "year": "2026",
- "generatedAt": "2026-12-07T15:52:52Z",
+ "generatedAt": "2026-12-14T21:25:39Z",
  "subjects": [
   {
    "code": "17234",
@@ -469,6 +469,32 @@
        "slots": [
         {
          "dates": "26.nov-17.dic",
+         "room": "Aula 0.A.09"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "09:30",
+       "end": "11:00",
+       "room": "Aula 0.A.09",
+       "type": null,
+       "slots": [
+        {
+         "dates": "15.ene",
+         "room": "Aula 0.A.09"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "11:15",
+       "end": "12:45",
+       "room": "Aula 0.A.09",
+       "type": null,
+       "slots": [
+        {
+         "dates": "15.ene",
          "room": "Aula 0.A.09"
         }
        ]

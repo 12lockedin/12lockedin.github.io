@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Ciberseguridad",
  "year": "2026",
- "generatedAt": "2026-12-07T15:20:47Z",
+ "generatedAt": "2026-12-14T20:53:25Z",
  "subjects": [
   {
    "code": "18222",
@@ -609,12 +609,12 @@
        "day": 4,
        "start": "17:45",
        "end": "19:15",
-       "room": "Aula -1.A.08 INF",
+       "room": "Aula 1.A.07 INF",
        "type": null,
        "slots": [
         {
          "dates": "11.dic",
-         "room": "Aula -1.A.08 INF"
+         "room": "Aula 1.A.07 INF"
         }
        ]
       },
@@ -622,12 +622,12 @@
        "day": 4,
        "start": "19:30",
        "end": "21:00",
-       "room": "Aula -1.A.08 INF",
+       "room": "Aula 1.A.07 INF",
        "type": null,
        "slots": [
         {
          "dates": "11.dic",
-         "room": "Aula -1.A.08 INF"
+         "room": "Aula 1.A.07 INF"
         }
        ]
       }

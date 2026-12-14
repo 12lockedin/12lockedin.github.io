@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Desarrollo Sostenible y Gobernanza Global/ Global Sustainable Development and Global Governance",
  "year": "2026",
- "generatedAt": "2026-12-07T15:43:24Z",
+ "generatedAt": "2026-12-14T21:15:54Z",
  "subjects": [
   {
    "code": "19157",
@@ -1332,7 +1332,7 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "25.ene-01.mar",
+         "dates": "01.feb-08.mar",
          "room": "Aula 2.-1.A.01"
         }
        ]
@@ -1345,7 +1345,7 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "25.ene-01.mar",
+         "dates": "01.feb-08.mar",
          "room": "Aula 2.-1.A.01"
         }
        ]
@@ -1403,14 +1403,40 @@
      "id": "1",
      "sessions": [
       {
-       "day": 1,
-       "start": "17:00",
-       "end": "18:30",
+       "day": 0,
+       "start": "16:00",
+       "end": "17:30",
        "room": "Aula 2.-1.A.01",
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "11.may",
+         "dates": "15.mar",
+         "room": "Aula 2.-1.A.01"
+        }
+       ]
+      },
+      {
+       "day": 0,
+       "start": "17:45",
+       "end": "19:15",
+       "room": "Aula 2.-1.A.01",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "15.mar",
+         "room": "Aula 2.-1.A.01"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "16:00",
+       "end": "17:30",
+       "room": "Aula 2.-1.A.01",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "30.mar-27.abr",
          "room": "Aula 2.-1.A.01"
         }
        ]
@@ -1423,33 +1449,7 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "06.abr-04.may",
-         "room": "Aula 2.-1.A.01"
-        }
-       ]
-      },
-      {
-       "day": 1,
-       "start": "18:30",
-       "end": "20:00",
-       "room": "Aula 2.-1.A.01",
-       "type": "Máster oficial",
-       "slots": [
-        {
-         "dates": "11.may",
-         "room": "Aula 2.-1.A.01"
-        }
-       ]
-      },
-      {
-       "day": 1,
-       "start": "19:30",
-       "end": "20:00",
-       "room": "Aula 2.-1.A.01",
-       "type": "Máster oficial",
-       "slots": [
-        {
-         "dates": "06.abr-04.may",
+         "dates": "30.mar-27.abr",
          "room": "Aula 2.-1.A.01"
         }
        ]
@@ -1468,27 +1468,14 @@
      "id": "1",
      "sessions": [
       {
-       "day": 3,
+       "day": 1,
        "start": "16:00",
        "end": "17:30",
        "room": "Aula 2.-1.A.01",
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "15.abr-29.abr",
-         "room": "Aula 2.-1.A.01"
-        }
-       ]
-      },
-      {
-       "day": 3,
-       "start": "17:45",
-       "end": "19:15",
-       "room": "Aula 2.-1.A.01",
-       "type": "Máster oficial",
-       "slots": [
-        {
-         "dates": "15.abr-29.abr",
+         "dates": "11.may",
          "room": "Aula 2.-1.A.01"
         }
        ]
@@ -1501,11 +1488,19 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "09.abr",
+         "dates": "02.abr",
          "room": "Aula 2.-1.A.01"
         },
         {
-         "dates": "07.may",
+         "dates": "09.abr",
+         "room": "Aula 0.A.05"
+        },
+        {
+         "dates": "16.abr",
+         "room": "Aula 2.-1.A.01"
+        },
+        {
+         "dates": "30.abr-07.may",
          "room": "Aula 2.-1.A.01"
         }
        ]
@@ -1518,11 +1513,19 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "09.abr",
+         "dates": "02.abr",
          "room": "Aula 2.-1.A.01"
         },
         {
-         "dates": "07.may",
+         "dates": "09.abr",
+         "room": "Aula 0.A.05"
+        },
+        {
+         "dates": "16.abr",
+         "room": "Aula 2.-1.A.01"
+        },
+        {
+         "dates": "30.abr-07.may",
          "room": "Aula 2.-1.A.01"
         }
        ]
@@ -1548,6 +1551,14 @@
        "type": "Máster oficial",
        "slots": [
         {
+         "dates": "05.abr",
+         "room": "Aula 2.-1.A.01"
+        },
+        {
+         "dates": "12.abr",
+         "room": "Aula 0.A.05"
+        },
+        {
          "dates": "19.abr-10.may",
          "room": "Aula 2.-1.A.01"
         }
@@ -1560,6 +1571,14 @@
        "room": "Aula 2.-1.A.01",
        "type": "Máster oficial",
        "slots": [
+        {
+         "dates": "05.abr",
+         "room": "Aula 2.-1.A.01"
+        },
+        {
+         "dates": "12.abr",
+         "room": "Aula 0.A.05"
+        },
         {
          "dates": "19.abr-10.may",
          "room": "Aula 2.-1.A.01"
@@ -1580,27 +1599,27 @@
      "id": "1",
      "sessions": [
       {
-       "day": 2,
+       "day": 3,
        "start": "16:00",
        "end": "17:30",
        "room": "Aula 2.-1.A.01",
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "27.ene-03.mar",
+         "dates": "28.ene-04.mar",
          "room": "Aula 2.-1.A.01"
         }
        ]
       },
       {
-       "day": 2,
+       "day": 3,
        "start": "17:45",
        "end": "19:15",
        "room": "Aula 2.-1.A.01",
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "27.ene-03.mar",
+         "dates": "28.ene-04.mar",
          "room": "Aula 2.-1.A.01"
         }
        ]
@@ -1619,27 +1638,27 @@
      "id": "1",
      "sessions": [
       {
-       "day": 1,
-       "start": "14:30",
-       "end": "16:00",
-       "room": "Aula 2.-1.A.01",
-       "type": "Máster oficial",
-       "slots": [
-        {
-         "dates": "06.abr-04.may",
-         "room": "Aula 2.-1.A.01"
-        }
-       ]
-      },
-      {
-       "day": 1,
+       "day": 3,
        "start": "16:00",
        "end": "17:30",
        "room": "Aula 2.-1.A.01",
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "06.abr-04.may",
+         "dates": "01.abr-06.may",
+         "room": "Aula 2.-1.A.01"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "17:45",
+       "end": "19:15",
+       "room": "Aula 2.-1.A.01",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "01.abr-06.may",
          "room": "Aula 2.-1.A.01"
         }
        ]
@@ -1665,7 +1684,7 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "07.abr-05.may",
+         "dates": "27.ene-03.mar",
          "room": "Aula 2.-1.A.01"
         }
        ]
@@ -1678,33 +1697,7 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "07.abr-05.may",
-         "room": "Aula 2.-1.A.01"
-        }
-       ]
-      },
-      {
-       "day": 4,
-       "start": "16:00",
-       "end": "17:30",
-       "room": "Aula 2.-1.A.01",
-       "type": "Máster oficial",
-       "slots": [
-        {
-         "dates": "29.ene-05.mar",
-         "room": "Aula 2.-1.A.01"
-        }
-       ]
-      },
-      {
-       "day": 4,
-       "start": "17:45",
-       "end": "19:15",
-       "room": "Aula 2.-1.A.01",
-       "type": "Máster oficial",
-       "slots": [
-        {
-         "dates": "29.ene-05.mar",
+         "dates": "27.ene-03.mar",
          "room": "Aula 2.-1.A.01"
         }
        ]

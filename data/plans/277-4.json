@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Iniciativa Emprendedora y Creación de Empresas",
  "year": "2026",
- "generatedAt": "2026-12-07T15:18:50Z",
+ "generatedAt": "2026-12-14T20:51:20Z",
  "subjects": [
   {
    "code": "16186",
@@ -223,6 +223,19 @@
       {
        "day": 3,
        "start": "16:45",
+       "end": "19:30",
+       "room": "Aula 18.0.A14",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "17.dic",
+         "room": "Aula 18.0.A14"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "16:45",
        "end": "18:15",
        "room": "Aula 18.0.A14",
        "type": "Máster oficial",
@@ -236,7 +249,7 @@
          "room": "Aula 18.0.A14"
         },
         {
-         "dates": "03.dic-17.dic",
+         "dates": "03.dic-10.dic",
          "room": "Aula 18.0.A14"
         }
        ]
@@ -408,14 +421,52 @@
    "name": "Análisis de datos para la toma de decisiones",
    "course": 1,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 0,
+       "start": "16:00",
+       "end": "19:30",
+       "room": "Aula 18.0.A14",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "25.ene-08.mar",
+         "room": "Aula 18.0.A14"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "code": "16191",
    "name": "Creación y desarrollo de Empresas de Base Tecnológica",
    "course": 1,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 3,
+       "start": "16:00",
+       "end": "19:15",
+       "room": "Aula 18.0.A14",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "28.ene-18.mar",
+         "room": "Aula 18.0.A14"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "code": "16197",
@@ -429,28 +480,108 @@
    "name": "Gestión de la Innovación",
    "course": 1,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 2,
+       "start": "16:00",
+       "end": "19:15",
+       "room": "Aula 18.0.A14",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "27.ene-17.mar",
+         "room": "Aula 18.0.A14"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "code": "16188",
    "name": "Gestión de personas",
    "course": 1,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 1,
+       "start": "16:00",
+       "end": "19:15",
+       "room": "Aula 18.0.A14",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "26.ene-16.mar",
+         "room": "Aula 18.0.A14"
+        },
+        {
+         "dates": "30.mar-11.may",
+         "room": "Aula 18.0.A14"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "code": "16196",
    "name": "Habilidades de gestión para emprendedores",
    "course": 1,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 2,
+       "start": "16:00",
+       "end": "19:15",
+       "room": "Aula 18.0.A14",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "31.mar-12.may",
+         "room": "Aula 18.0.A14"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "code": "16194",
    "name": "Instrumentos de financiación para empresas de nueva creación",
    "course": 1,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 4,
+       "start": "16:00",
+       "end": "19:15",
+       "room": "Aula 18.0.A14",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "29.ene-12.mar",
+         "room": "Aula 18.0.A14"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "code": "16193",
@@ -464,14 +595,56 @@
    "name": "Seminarios profesionales: la experiencia del emprendedor",
    "course": 1,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 0,
+       "start": "16:00",
+       "end": "19:15",
+       "room": "Aula 18.0.A14",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "05.abr-10.may",
+         "room": "Aula 18.0.A14"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "code": "18997",
    "name": "Tecnologías de la información y negocios digitales",
    "course": 1,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 3,
+       "start": "16:00",
+       "end": "19:15",
+       "room": "Aula 18.0.A14",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "01.abr-29.abr",
+         "room": "Aula 18.0.A14"
+        },
+        {
+         "dates": "13.may",
+         "room": "Aula 18.0.A14"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

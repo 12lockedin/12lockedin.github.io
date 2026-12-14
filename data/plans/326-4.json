@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Gestión y Desarrollo de Tecnologías Biomédicas",
  "year": "2026",
- "generatedAt": "2026-12-07T15:20:54Z",
+ "generatedAt": "2026-12-14T20:53:32Z",
  "subjects": [
   {
    "code": "12408",
@@ -136,6 +136,19 @@
         {
          "dates": "14.dic",
          "room": "Aula 7.2.J08"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "15:00",
+       "end": "18:00",
+       "room": "Aula 7.2.J04",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "18.dic",
+         "room": "Aula 7.2.J04"
         }
        ]
       }

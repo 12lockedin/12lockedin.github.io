@@ -4,7 +4,7 @@
  "type": "grado",
  "name": "Doble Grado en Derecho y Administración de Empresas",
  "year": "2026",
- "generatedAt": "2026-12-07T16:02:23Z",
+ "generatedAt": "2026-12-14T21:35:06Z",
  "subjects": [
   {
    "code": "13564",
@@ -338,7 +338,7 @@
        "type": null,
        "slots": [
         {
-         "dates": "13.nov",
+         "dates": "11.sep-11.dic",
          "room": "Aula 1.0.B07"
         }
        ]

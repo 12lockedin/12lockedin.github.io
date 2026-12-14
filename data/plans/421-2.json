@@ -4,7 +4,7 @@
  "type": "grado",
  "name": "Grado en Ingeniería Aeroespacial",
  "year": "2026",
- "generatedAt": "2026-12-07T15:32:59Z",
+ "generatedAt": "2026-12-14T21:05:27Z",
  "subjects": [
   {
    "code": "15321",
@@ -326,6 +326,19 @@
        "day": 0,
        "start": "09:00",
        "end": "10:30",
+       "room": "Aula 7.2.J02",
+       "type": "Básica",
+       "slots": [
+        {
+         "dates": "26.oct",
+         "room": "Aula 7.2.J02"
+        }
+       ]
+      },
+      {
+       "day": 0,
+       "start": "09:00",
+       "end": "10:30",
        "room": "Aula 7.1.J02",
        "type": "Básica",
        "slots": [
@@ -340,19 +353,6 @@
         {
          "dates": "09.nov-30.nov",
          "room": "Aula 7.1.J02"
-        }
-       ]
-      },
-      {
-       "day": 0,
-       "start": "09:00",
-       "end": "10:30",
-       "room": "Aula 7.2.J02",
-       "type": "Básica",
-       "slots": [
-        {
-         "dates": "26.oct",
-         "room": "Aula 7.2.J02"
         }
        ]
       },
@@ -412,19 +412,6 @@
        "day": 0,
        "start": "10:45",
        "end": "12:15",
-       "room": "Aula 7.2.J02",
-       "type": "Básica",
-       "slots": [
-        {
-         "dates": "26.oct",
-         "room": "Aula 7.2.J02"
-        }
-       ]
-      },
-      {
-       "day": 0,
-       "start": "10:45",
-       "end": "12:15",
        "room": "Aula 7.2.J01",
        "type": "Básica",
        "slots": [
@@ -439,6 +426,19 @@
         {
          "dates": "09.nov-30.nov",
          "room": "Aula 7.2.J01"
+        }
+       ]
+      },
+      {
+       "day": 0,
+       "start": "10:45",
+       "end": "12:15",
+       "room": "Aula 7.2.J02",
+       "type": "Básica",
+       "slots": [
+        {
+         "dates": "26.oct",
+         "room": "Aula 7.2.J02"
         }
        ]
       },
@@ -1173,19 +1173,6 @@
        "day": 4,
        "start": "19:00",
        "end": "20:30",
-       "room": "Aula 7.2.J01",
-       "type": "Básica",
-       "slots": [
-        {
-         "dates": "23.oct-06.nov",
-         "room": "Aula 7.2.J01"
-        }
-       ]
-      },
-      {
-       "day": 4,
-       "start": "19:00",
-       "end": "20:30",
        "room": "Aula 7.0.J06",
        "type": "Básica",
        "slots": [
@@ -1204,6 +1191,19 @@
         {
          "dates": "16.oct",
          "room": "Aula 7.0.J06"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "19:00",
+       "end": "20:30",
+       "room": "Aula 7.2.J01",
+       "type": "Básica",
+       "slots": [
+        {
+         "dates": "23.oct-06.nov",
+         "room": "Aula 7.2.J01"
         }
        ]
       }
@@ -1764,19 +1764,6 @@
        "day": 4,
        "start": "19:00",
        "end": "20:30",
-       "room": "Aula 7.1.J08",
-       "type": "Obligatoria",
-       "slots": [
-        {
-         "dates": "11.dic",
-         "room": "Aula 7.1.J08"
-        }
-       ]
-      },
-      {
-       "day": 4,
-       "start": "19:00",
-       "end": "20:30",
        "room": "Aula INF 7.0.J04 DUAL",
        "type": "Obligatoria",
        "slots": [
@@ -1791,6 +1778,19 @@
         {
          "dates": "20.nov",
          "room": "Aula INF 7.0.J04 DUAL"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "19:00",
+       "end": "20:30",
+       "room": "Aula 7.1.J08",
+       "type": "Obligatoria",
+       "slots": [
+        {
+         "dates": "11.dic",
+         "room": "Aula 7.1.J08"
         }
        ]
       }
@@ -2014,12 +2014,12 @@
        "day": 1,
        "start": "12:30",
        "end": "14:00",
-       "room": "Aula 4.2.E04",
+       "room": "Aula 7.1.J03",
        "type": "Obligatoria",
        "slots": [
         {
-         "dates": "01.dic",
-         "room": "Aula 4.2.E04"
+         "dates": "29.sep",
+         "room": "Aula 7.1.J03"
         }
        ]
       },
@@ -2027,12 +2027,12 @@
        "day": 1,
        "start": "12:30",
        "end": "14:00",
-       "room": "Aula 7.1.J03",
+       "room": "Aula 4.2.E04",
        "type": "Obligatoria",
        "slots": [
         {
-         "dates": "29.sep",
-         "room": "Aula 7.1.J03"
+         "dates": "01.dic",
+         "room": "Aula 4.2.E04"
         }
        ]
       },
@@ -2092,6 +2092,19 @@
        "day": 4,
        "start": "10:45",
        "end": "12:15",
+       "room": "Aula INF 7.0.J02 DUAL+ TEL",
+       "type": "Obligatoria",
+       "slots": [
+        {
+         "dates": "02.oct",
+         "room": "Aula INF 7.0.J02 DUAL+ TEL"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "10:45",
+       "end": "12:15",
        "room": "Aula 7.1.J04",
        "type": "Obligatoria",
        "slots": [
@@ -2118,19 +2131,6 @@
         {
          "dates": "27.nov-11.dic",
          "room": "Aula 7.1.J04"
-        }
-       ]
-      },
-      {
-       "day": 4,
-       "start": "10:45",
-       "end": "12:15",
-       "room": "Aula INF 7.0.J02 DUAL+ TEL",
-       "type": "Obligatoria",
-       "slots": [
-        {
-         "dates": "02.oct",
-         "room": "Aula INF 7.0.J02 DUAL+ TEL"
         }
        ]
       }
@@ -2190,12 +2190,12 @@
        "day": 1,
        "start": "12:30",
        "end": "14:00",
-       "room": "Aula 4.2.E03",
+       "room": "Aula 7.1.J08",
        "type": "Obligatoria",
        "slots": [
         {
-         "dates": "01.dic",
-         "room": "Aula 4.2.E03"
+         "dates": "29.sep",
+         "room": "Aula 7.1.J08"
         }
        ]
       },
@@ -2203,12 +2203,12 @@
        "day": 1,
        "start": "12:30",
        "end": "14:00",
-       "room": "Aula 7.1.J08",
+       "room": "Aula 4.2.E03",
        "type": "Obligatoria",
        "slots": [
         {
-         "dates": "29.sep",
-         "room": "Aula 7.1.J08"
+         "dates": "01.dic",
+         "room": "Aula 4.2.E03"
         }
        ]
       },
@@ -2229,12 +2229,12 @@
        "day": 3,
        "start": "12:30",
        "end": "14:00",
-       "room": "Aula 7.1.H01",
+       "room": "Aula 2.3.D05",
        "type": "Obligatoria",
        "slots": [
         {
-         "dates": "10.dic",
-         "room": "Aula 7.1.H01"
+         "dates": "22.oct",
+         "room": "Aula 2.3.D05"
         }
        ]
       },
@@ -2242,12 +2242,12 @@
        "day": 3,
        "start": "12:30",
        "end": "14:00",
-       "room": "Aula 2.3.D05",
+       "room": "Aula 7.1.H01",
        "type": "Obligatoria",
        "slots": [
         {
-         "dates": "22.oct",
-         "room": "Aula 2.3.D05"
+         "dates": "10.dic",
+         "room": "Aula 7.1.H01"
         }
        ]
       },
@@ -2881,16 +2881,12 @@
        "day": 4,
        "start": "15:30",
        "end": "17:00",
-       "room": "Aula INF 7.0.J02 DUAL+ TEL",
+       "room": "Aula 7.1.J07",
        "type": "Obligatoria",
        "slots": [
         {
-         "dates": "25.sep",
-         "room": "Aula INF 7.0.J02 DUAL+ TEL"
-        },
-        {
-         "dates": "23.oct",
-         "room": "Aula INF 7.0.J02 DUAL+ TEL"
+         "dates": "13.nov",
+         "room": "Aula 7.1.J07"
         }
        ]
       },
@@ -2915,12 +2911,16 @@
        "day": 4,
        "start": "15:30",
        "end": "17:00",
-       "room": "Aula 7.1.J07",
+       "room": "Aula INF 7.0.J02 DUAL+ TEL",
        "type": "Obligatoria",
        "slots": [
         {
-         "dates": "13.nov",
-         "room": "Aula 7.1.J07"
+         "dates": "25.sep",
+         "room": "Aula INF 7.0.J02 DUAL+ TEL"
+        },
+        {
+         "dates": "23.oct",
+         "room": "Aula INF 7.0.J02 DUAL+ TEL"
         }
        ]
       }
@@ -2930,23 +2930,6 @@
      "id": "46",
      "kind": "magistral",
      "sessions": [
-      {
-       "day": 0,
-       "start": "15:30",
-       "end": "17:00",
-       "room": "Aula INF 7.0.J02 DUAL+ TEL",
-       "type": "Obligatoria",
-       "slots": [
-        {
-         "dates": "21.sep",
-         "room": "Aula INF 7.0.J02 DUAL+ TEL"
-        },
-        {
-         "dates": "19.oct",
-         "room": "Aula INF 7.0.J02 DUAL+ TEL"
-        }
-       ]
-      },
       {
        "day": 0,
        "start": "15:30",
@@ -2961,6 +2944,23 @@
         {
          "dates": "23.nov",
          "room": "Aula 7.0.J06"
+        }
+       ]
+      },
+      {
+       "day": 0,
+       "start": "15:30",
+       "end": "17:00",
+       "room": "Aula INF 7.0.J02 DUAL+ TEL",
+       "type": "Obligatoria",
+       "slots": [
+        {
+         "dates": "21.sep",
+         "room": "Aula INF 7.0.J02 DUAL+ TEL"
+        },
+        {
+         "dates": "19.oct",
+         "room": "Aula INF 7.0.J02 DUAL+ TEL"
         }
        ]
       },

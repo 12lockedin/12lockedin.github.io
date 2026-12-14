@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Tributación",
  "year": "2026",
- "generatedAt": "2026-12-07T15:25:30Z",
+ "generatedAt": "2026-12-14T20:58:02Z",
  "subjects": [
   {
    "code": "14571",
@@ -387,19 +387,6 @@
        "day": 0,
        "start": "19:30",
        "end": "21:00",
-       "room": "Aula -1.A.01",
-       "type": "Máster oficial",
-       "slots": [
-        {
-         "dates": "19.oct",
-         "room": "Aula -1.A.01"
-        }
-       ]
-      },
-      {
-       "day": 0,
-       "start": "19:30",
-       "end": "21:00",
        "room": "Aula 2.A.03",
        "type": "Máster oficial",
        "slots": [
@@ -414,6 +401,19 @@
         {
          "dates": "16.nov-30.nov",
          "room": "Aula 2.A.03"
+        }
+       ]
+      },
+      {
+       "day": 0,
+       "start": "19:30",
+       "end": "21:00",
+       "room": "Aula -1.A.01",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "19.oct",
+         "room": "Aula -1.A.01"
         }
        ]
       },
@@ -434,19 +434,6 @@
        "day": 1,
        "start": "19:30",
        "end": "21:00",
-       "room": "Aula -1.A.01",
-       "type": "Máster oficial",
-       "slots": [
-        {
-         "dates": "10.nov",
-         "room": "Aula -1.A.01"
-        }
-       ]
-      },
-      {
-       "day": 1,
-       "start": "19:30",
-       "end": "21:00",
        "room": "Aula 2.A.03",
        "type": "Máster oficial",
        "slots": [
@@ -457,6 +444,19 @@
         {
          "dates": "03.nov-01.dic",
          "room": "Aula 2.A.03"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "19:30",
+       "end": "21:00",
+       "room": "Aula -1.A.01",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "10.nov",
+         "room": "Aula -1.A.01"
         }
        ]
       },
@@ -1274,7 +1274,20 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "26.ene-09.feb",
+         "dates": "02.feb-09.feb",
+         "room": "Aula 2.A.03"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "16:00",
+       "end": "17:30",
+       "room": "Aula 2.A.03",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "27.ene",
          "room": "Aula 2.A.03"
         }
        ]
@@ -1405,6 +1418,19 @@
        ]
       },
       {
+       "day": 1,
+       "start": "17:45",
+       "end": "19:15",
+       "room": "Aula 2.A.03",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "26.ene",
+         "room": "Aula 2.A.03"
+        }
+       ]
+      },
+      {
        "day": 2,
        "start": "16:00",
        "end": "17:30",
@@ -1412,7 +1438,7 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "27.ene-03.mar",
+         "dates": "03.feb-03.mar",
          "room": "Aula 2.A.03"
         }
        ]

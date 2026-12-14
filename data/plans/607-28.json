@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Ingeniería Informática",
  "year": "2026",
- "generatedAt": "2026-12-07T16:08:32Z",
+ "generatedAt": "2026-12-14T21:41:15Z",
  "subjects": [
   {
    "code": "18647",
@@ -380,19 +380,6 @@
        "day": 1,
        "start": "15:30",
        "end": "17:00",
-       "room": "Aula INF 7.0.J04 DUAL",
-       "type": null,
-       "slots": [
-        {
-         "dates": "15.dic",
-         "room": "Aula INF 7.0.J04 DUAL"
-        }
-       ]
-      },
-      {
-       "day": 1,
-       "start": "15:30",
-       "end": "17:00",
        "room": "Aula INF 7.0.J03 DUAL + TEL",
        "type": null,
        "slots": [
@@ -407,6 +394,19 @@
         {
          "dates": "10.nov-01.dic",
          "room": "Aula INF 7.0.J03 DUAL + TEL"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "15:30",
+       "end": "17:00",
+       "room": "Aula INF 7.0.J04 DUAL",
+       "type": null,
+       "slots": [
+        {
+         "dates": "15.dic",
+         "room": "Aula INF 7.0.J04 DUAL"
         }
        ]
       },
@@ -606,7 +606,15 @@
        "type": null,
        "slots": [
         {
-         "dates": "29.ene-12.mar",
+         "dates": "29.ene-12.feb",
+         "room": "Aula 4.1.D03"
+        },
+        {
+         "dates": "19.feb",
+         "room": "Aula 4.1.E01"
+        },
+        {
+         "dates": "26.feb-12.mar",
          "room": "Aula 4.1.D03"
         },
         {
@@ -714,7 +722,15 @@
        "type": null,
        "slots": [
         {
-         "dates": "29.ene-12.mar",
+         "dates": "29.ene-12.feb",
+         "room": "Aula 4.1.D03"
+        },
+        {
+         "dates": "19.feb",
+         "room": "Aula 4.1.E01"
+        },
+        {
+         "dates": "26.feb-12.mar",
          "room": "Aula 4.1.D03"
         },
         {

@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Gobernanza Económica Europea: Derecho, Política y Economía/ European Economic Governance",
  "year": "2026",
- "generatedAt": "2026-12-07T15:43:33Z",
+ "generatedAt": "2026-12-14T21:16:03Z",
  "subjects": [
   {
    "code": "19186",
@@ -358,7 +358,15 @@
          "room": "Aula 2.1.A.02"
         },
         {
-         "dates": "06.nov-18.dic",
+         "dates": "06.nov-04.dic",
+         "room": "Aula 2.1.A.02"
+        },
+        {
+         "dates": "11.dic",
+         "room": "Aula Puerta de la Cultura -1.E.01"
+        },
+        {
+         "dates": "18.dic",
          "room": "Aula 2.1.A.02"
         }
        ]
@@ -375,7 +383,15 @@
          "room": "Aula 2.1.A.02"
         },
         {
-         "dates": "06.nov-18.dic",
+         "dates": "06.nov-04.dic",
+         "room": "Aula 2.1.A.02"
+        },
+        {
+         "dates": "11.dic",
+         "room": "Aula Puerta de la Cultura -1.E.01"
+        },
+        {
+         "dates": "18.dic",
          "room": "Aula 2.1.A.02"
         }
        ]

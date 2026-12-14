@@ -4,7 +4,7 @@
  "type": "grado",
  "name": "Grado en Ingeniería de Comunicaciones Móviles y Espaciales",
  "year": "2026",
- "generatedAt": "2026-12-07T15:58:02Z",
+ "generatedAt": "2026-12-14T21:30:53Z",
  "subjects": [
   {
    "code": "15364",
@@ -477,19 +477,6 @@
        "day": 2,
        "start": "10:45",
        "end": "12:15",
-       "room": "Aula 4.0.E05",
-       "type": null,
-       "slots": [
-        {
-         "dates": "09.sep-09.dic",
-         "room": "Aula 4.0.E05"
-        }
-       ]
-      },
-      {
-       "day": 2,
-       "start": "10:45",
-       "end": "12:15",
        "room": "Aulas LAB 1.0.E01 (Electrónica) y LAB 1.1.F28",
        "type": null,
        "slots": [
@@ -504,6 +491,19 @@
         {
          "dates": "11.nov-18.nov",
          "room": "LAB 1.0.E01 (Electrónica)"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "10:45",
+       "end": "12:15",
+       "room": "Aula 4.0.E05",
+       "type": null,
+       "slots": [
+        {
+         "dates": "09.sep-09.dic",
+         "room": "Aula 4.0.E05"
         }
        ]
       },
@@ -549,6 +549,23 @@
        "day": 4,
        "start": "09:00",
        "end": "10:30",
+       "room": "LAB 1.1.F28",
+       "type": null,
+       "slots": [
+        {
+         "dates": "23.oct",
+         "room": "LAB 1.1.F28"
+        },
+        {
+         "dates": "13.nov-20.nov",
+         "room": "LAB 1.1.F28"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "09:00",
+       "end": "10:30",
        "room": "Aula 4.0.D01",
        "type": null,
        "slots": [
@@ -567,23 +584,6 @@
         {
          "dates": "11.dic",
          "room": "Aula 4.0.D01"
-        }
-       ]
-      },
-      {
-       "day": 4,
-       "start": "09:00",
-       "end": "10:30",
-       "room": "LAB 1.1.F28",
-       "type": null,
-       "slots": [
-        {
-         "dates": "23.oct",
-         "room": "LAB 1.1.F28"
-        },
-        {
-         "dates": "13.nov-20.nov",
-         "room": "LAB 1.1.F28"
         }
        ]
       }
@@ -622,19 +622,6 @@
        "day": 3,
        "start": "10:45",
        "end": "12:15",
-       "room": "Aula 4.0.E04",
-       "type": null,
-       "slots": [
-        {
-         "dates": "10.sep-10.dic",
-         "room": "Aula 4.0.E04"
-        }
-       ]
-      },
-      {
-       "day": 3,
-       "start": "10:45",
-       "end": "12:15",
        "room": "LAB 1.0.E01 (Electrónica)",
        "type": null,
        "slots": [
@@ -653,19 +640,15 @@
        ]
       },
       {
-       "day": 4,
+       "day": 3,
        "start": "10:45",
        "end": "12:15",
-       "room": "LAB 1.1.F28",
+       "room": "Aula 4.0.E04",
        "type": null,
        "slots": [
         {
-         "dates": "23.oct",
-         "room": "LAB 1.1.F28"
-        },
-        {
-         "dates": "13.nov-20.nov",
-         "room": "LAB 1.1.F28"
+         "dates": "10.sep-10.dic",
+         "room": "Aula 4.0.E04"
         }
        ]
       },
@@ -691,6 +674,23 @@
         {
          "dates": "11.dic",
          "room": "Aula 4.0.E04"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "10:45",
+       "end": "12:15",
+       "room": "LAB 1.1.F28",
+       "type": null,
+       "slots": [
+        {
+         "dates": "23.oct",
+         "room": "LAB 1.1.F28"
+        },
+        {
+         "dates": "13.nov-20.nov",
+         "room": "LAB 1.1.F28"
         }
        ]
       }
@@ -738,27 +738,6 @@
        "day": 3,
        "start": "09:00",
        "end": "10:30",
-       "room": "LAB 1.1.F34",
-       "type": null,
-       "slots": [
-        {
-         "dates": "08.oct",
-         "room": "LAB 1.1.F34"
-        },
-        {
-         "dates": "22.oct",
-         "room": "LAB 1.1.F34"
-        },
-        {
-         "dates": "12.nov-19.nov",
-         "room": "LAB 1.1.F34"
-        }
-       ]
-      },
-      {
-       "day": 3,
-       "start": "09:00",
-       "end": "10:30",
        "room": "Aula 4.1.D03",
        "type": null,
        "slots": [
@@ -773,6 +752,27 @@
         {
          "dates": "10.dic",
          "room": "Aula 4.1.D03"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "09:00",
+       "end": "10:30",
+       "room": "LAB 1.1.F34",
+       "type": null,
+       "slots": [
+        {
+         "dates": "08.oct",
+         "room": "LAB 1.1.F34"
+        },
+        {
+         "dates": "22.oct",
+         "room": "LAB 1.1.F34"
+        },
+        {
+         "dates": "12.nov-19.nov",
+         "room": "LAB 1.1.F34"
         }
        ]
       },
@@ -944,19 +944,6 @@
        "day": 0,
        "start": "09:00",
        "end": "10:30",
-       "room": "LAB 1.1.F34",
-       "type": null,
-       "slots": [
-        {
-         "dates": "05.oct",
-         "room": "LAB 1.1.F34"
-        }
-       ]
-      },
-      {
-       "day": 0,
-       "start": "09:00",
-       "end": "10:30",
        "room": "Aula 4.2.E03",
        "type": null,
        "slots": [
@@ -971,6 +958,32 @@
         {
          "dates": "09.nov-30.nov",
          "room": "Aula 4.2.E03"
+        }
+       ]
+      },
+      {
+       "day": 0,
+       "start": "09:00",
+       "end": "10:30",
+       "room": "Aula 4.0.E03",
+       "type": null,
+       "slots": [
+        {
+         "dates": "14.dic",
+         "room": "Aula 4.0.E03"
+        }
+       ]
+      },
+      {
+       "day": 0,
+       "start": "09:00",
+       "end": "10:30",
+       "room": "LAB 1.1.F34",
+       "type": null,
+       "slots": [
+        {
+         "dates": "05.oct",
+         "room": "LAB 1.1.F34"
         }
        ]
       },
@@ -1024,6 +1037,23 @@
        "day": 4,
        "start": "12:30",
        "end": "14:00",
+       "room": "LAB 1.1.F34",
+       "type": null,
+       "slots": [
+        {
+         "dates": "23.oct",
+         "room": "LAB 1.1.F34"
+        },
+        {
+         "dates": "13.nov-20.nov",
+         "room": "LAB 1.1.F34"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "12:30",
+       "end": "14:00",
        "room": "Aula 4.0.E03",
        "type": null,
        "slots": [
@@ -1050,23 +1080,6 @@
         {
          "dates": "11.dic",
          "room": "Aula 4.0.E03"
-        }
-       ]
-      },
-      {
-       "day": 4,
-       "start": "12:30",
-       "end": "14:00",
-       "room": "LAB 1.1.F34",
-       "type": null,
-       "slots": [
-        {
-         "dates": "23.oct",
-         "room": "LAB 1.1.F34"
-        },
-        {
-         "dates": "13.nov-20.nov",
-         "room": "LAB 1.1.F34"
         }
        ]
       }
@@ -1546,23 +1559,6 @@
        "day": 3,
        "start": "10:45",
        "end": "12:15",
-       "room": "Aula INF 4.S.D.02",
-       "type": null,
-       "slots": [
-        {
-         "dates": "08.oct",
-         "room": "Aula INF 4.S.D.02"
-        },
-        {
-         "dates": "12.nov",
-         "room": "Aula INF 4.S.D.02"
-        }
-       ]
-      },
-      {
-       "day": 3,
-       "start": "10:45",
-       "end": "12:15",
        "room": "Aula INF 7.0.J02 DUAL+ TEL",
        "type": null,
        "slots": [
@@ -1585,6 +1581,23 @@
         {
          "dates": "26.nov",
          "room": "Aula INF 7.0.J03 DUAL + TEL"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "10:45",
+       "end": "12:15",
+       "room": "Aula INF 4.S.D.02",
+       "type": null,
+       "slots": [
+        {
+         "dates": "08.oct",
+         "room": "Aula INF 4.S.D.02"
+        },
+        {
+         "dates": "12.nov",
+         "room": "Aula INF 4.S.D.02"
         }
        ]
       },
@@ -1661,12 +1674,16 @@
        "type": null,
        "slots": [
         {
-         "dates": "15.oct",
+         "dates": "17.sep",
          "room": "Aula 4.1.E05"
         },
         {
-         "dates": "05.nov-12.nov",
+         "dates": "24.sep-08.oct",
          "room": "Aula 4.0.E03"
+        },
+        {
+         "dates": "22.oct",
+         "room": "Aula 4.1.E05"
         }
        ]
       }
@@ -1710,12 +1727,12 @@
        "day": 3,
        "start": "09:00",
        "end": "10:30",
-       "room": "Aula 4.1.E03",
+       "room": "Aula 4.0.E05",
        "type": null,
        "slots": [
         {
-         "dates": "22.oct",
-         "room": "Aula 4.1.E03"
+         "dates": "10.sep-10.dic",
+         "room": "Aula 4.0.E05"
         }
        ]
       },
@@ -1723,12 +1740,12 @@
        "day": 3,
        "start": "09:00",
        "end": "10:30",
-       "room": "Aula 4.0.E05",
+       "room": "Aula 4.1.E03",
        "type": null,
        "slots": [
         {
-         "dates": "10.sep-10.dic",
-         "room": "Aula 4.0.E05"
+         "dates": "22.oct",
+         "room": "Aula 4.1.E03"
         }
        ]
       }
@@ -2718,19 +2735,6 @@
        "day": 1,
        "start": "17:15",
        "end": "18:45",
-       "room": "Aula 2.3.A05",
-       "type": null,
-       "slots": [
-        {
-         "dates": "22.sep",
-         "room": "Aula 2.3.A05"
-        }
-       ]
-      },
-      {
-       "day": 1,
-       "start": "17:15",
-       "end": "18:45",
        "room": "Aula 4.1.E05",
        "type": null,
        "slots": [
@@ -2749,6 +2753,19 @@
         {
          "dates": "01.dic",
          "room": "Aula 4.2.E08"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "17:15",
+       "end": "18:45",
+       "room": "Aula 2.3.A05",
+       "type": null,
+       "slots": [
+        {
+         "dates": "22.sep",
+         "room": "Aula 2.3.A05"
         }
        ]
       },
@@ -2860,12 +2877,12 @@
        "day": 1,
        "start": "17:15",
        "end": "18:45",
-       "room": "Aula 2.3.A05",
+       "room": "Aula 2.3.B01",
        "type": null,
        "slots": [
         {
-         "dates": "24.nov",
-         "room": "Aula 2.3.A05"
+         "dates": "03.nov",
+         "room": "Aula 2.3.B01"
         }
        ]
       },
@@ -2873,12 +2890,12 @@
        "day": 1,
        "start": "17:15",
        "end": "18:45",
-       "room": "Aula 2.3.B01",
+       "room": "Aula 2.3.A05",
        "type": null,
        "slots": [
         {
-         "dates": "03.nov",
-         "room": "Aula 2.3.B01"
+         "dates": "24.nov",
+         "room": "Aula 2.3.A05"
         }
        ]
       },
@@ -3146,6 +3163,19 @@
        "day": 2,
        "start": "17:15",
        "end": "18:45",
+       "room": "Aula 4.1.E03",
+       "type": null,
+       "slots": [
+        {
+         "dates": "09.sep-09.dic",
+         "room": "Aula 4.1.E03"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "17:15",
+       "end": "18:45",
        "room": "LAB 1.1.F32",
        "type": null,
        "slots": [
@@ -3164,19 +3194,6 @@
         {
          "dates": "11.nov-18.nov",
          "room": "LAB 1.1.F32"
-        }
-       ]
-      },
-      {
-       "day": 2,
-       "start": "17:15",
-       "end": "18:45",
-       "room": "Aula 4.1.E03",
-       "type": null,
-       "slots": [
-        {
-         "dates": "09.sep-09.dic",
-         "room": "Aula 4.1.E03"
         }
        ]
       },
@@ -3207,27 +3224,6 @@
        "day": 0,
        "start": "19:00",
        "end": "20:30",
-       "room": "LAB 1.1.F32",
-       "type": null,
-       "slots": [
-        {
-         "dates": "28.sep",
-         "room": "LAB 1.1.F32"
-        },
-        {
-         "dates": "19.oct-26.oct",
-         "room": "LAB 1.1.F32"
-        },
-        {
-         "dates": "09.nov-16.nov",
-         "room": "LAB 1.1.F32"
-        }
-       ]
-      },
-      {
-       "day": 0,
-       "start": "19:00",
-       "end": "20:30",
        "room": "Aula 4.0.E05",
        "type": null,
        "slots": [
@@ -3242,6 +3238,27 @@
         {
          "dates": "09.nov-30.nov",
          "room": "Aula 4.0.E05"
+        }
+       ]
+      },
+      {
+       "day": 0,
+       "start": "19:00",
+       "end": "20:30",
+       "room": "LAB 1.1.F32",
+       "type": null,
+       "slots": [
+        {
+         "dates": "28.sep",
+         "room": "LAB 1.1.F32"
+        },
+        {
+         "dates": "19.oct-26.oct",
+         "room": "LAB 1.1.F32"
+        },
+        {
+         "dates": "09.nov-16.nov",
+         "room": "LAB 1.1.F32"
         }
        ]
       },

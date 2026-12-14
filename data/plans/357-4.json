@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Herencia Cultural Hispánica",
  "year": "2026",
- "generatedAt": "2026-12-07T15:22:18Z",
+ "generatedAt": "2026-12-14T20:54:49Z",
  "subjects": [
   {
    "code": "17495",
@@ -157,11 +157,7 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "10.sep-03.dic",
-         "room": "Aula 18.0.A05"
-        },
-        {
-         "dates": "17.dic",
+         "dates": "10.sep-17.dic",
          "room": "Aula 18.0.A05"
         }
        ]
@@ -282,6 +278,19 @@
        ]
       },
       {
+       "day": 0,
+       "start": "15:45",
+       "end": "16:45",
+       "room": "Aula 18.0.A05",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "14.dic",
+         "room": "Aula 18.0.A05"
+        }
+       ]
+      },
+      {
        "day": 4,
        "start": "09:00",
        "end": "10:00",
@@ -307,19 +316,6 @@
         },
         {
          "dates": "06.nov",
-         "room": "Aula 18.0.A07"
-        }
-       ]
-      },
-      {
-       "day": 4,
-       "start": "10:00",
-       "end": "11:00",
-       "room": "Aula 18.0.A07",
-       "type": "Máster oficial",
-       "slots": [
-        {
-         "dates": "11.dic",
          "room": "Aula 18.0.A07"
         }
        ]

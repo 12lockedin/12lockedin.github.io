@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Aprendizaje Automático para la Salud",
  "year": "2026",
- "generatedAt": "2026-12-07T15:44:34Z",
+ "generatedAt": "2026-12-14T21:17:15Z",
  "subjects": [
   {
    "code": "19276",
@@ -32,19 +32,6 @@
        "day": 1,
        "start": "10:45",
        "end": "12:15",
-       "room": "Aula 4.1.E03",
-       "type": "Máster oficial",
-       "slots": [
-        {
-         "dates": "17.nov",
-         "room": "Aula 4.1.E03"
-        }
-       ]
-      },
-      {
-       "day": 1,
-       "start": "10:45",
-       "end": "12:15",
        "room": "Aula 2.0.C03",
        "type": "Máster oficial",
        "slots": [
@@ -55,6 +42,32 @@
         {
          "dates": "15.dic",
          "room": "Aula 2.0.C03"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "10:45",
+       "end": "12:15",
+       "room": "Aula 4.1.E03",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "17.nov",
+         "room": "Aula 4.1.E03"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "10:45",
+       "end": "12:15",
+       "room": "Aula 4.1.E03",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "22.oct",
+         "room": "Aula 4.1.E03"
         }
        ]
       },
@@ -72,19 +85,6 @@
         {
          "dates": "29.oct-17.dic",
          "room": "Aula 2.0.C03"
-        }
-       ]
-      },
-      {
-       "day": 3,
-       "start": "10:45",
-       "end": "12:15",
-       "room": "Aula 4.1.E03",
-       "type": "Máster oficial",
-       "slots": [
-        {
-         "dates": "22.oct",
-         "room": "Aula 4.1.E03"
         }
        ]
       }
@@ -105,6 +105,19 @@
        "day": 0,
        "start": "12:30",
        "end": "14:00",
+       "room": "LAB 4.0.B01A (Tª Señal)",
+       "type": null,
+       "slots": [
+        {
+         "dates": "14.dic",
+         "room": "LAB 4.0.B01A (Tª Señal)"
+        }
+       ]
+      },
+      {
+       "day": 0,
+       "start": "12:30",
+       "end": "14:00",
        "room": "Aula 2.0.C03",
        "type": null,
        "slots": [
@@ -119,10 +132,19 @@
         {
          "dates": "09.nov-30.nov",
          "room": "Aula 2.0.C03"
-        },
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "09:00",
+       "end": "10:30",
+       "room": "LAB 4.0.B01A (Tª Señal)",
+       "type": null,
+       "slots": [
         {
-         "dates": "14.dic",
-         "room": "Aula 2.0.C03"
+         "dates": "15.dic",
+         "room": "LAB 4.0.B01A (Tª Señal)"
         }
        ]
       },
@@ -135,10 +157,6 @@
        "slots": [
         {
          "dates": "08.sep-01.dic",
-         "room": "Aula 2.0.C03"
-        },
-        {
-         "dates": "15.dic",
          "room": "Aula 2.0.C03"
         }
        ]
@@ -197,6 +215,19 @@
       {
        "day": 2,
        "start": "10:45",
+       "end": "12:30",
+       "room": "Aula INF 7.0.J03 DUAL + TEL",
+       "type": null,
+       "slots": [
+        {
+         "dates": "23.sep",
+         "room": "Aula INF 7.0.J03 DUAL + TEL"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "10:45",
        "end": "12:15",
        "room": "Aula 2.0.C03",
        "type": null,
@@ -208,19 +239,6 @@
         {
          "dates": "30.sep-09.dic",
          "room": "Aula 2.0.C03"
-        }
-       ]
-      },
-      {
-       "day": 2,
-       "start": "10:45",
-       "end": "12:30",
-       "room": "Aula INF 7.0.J03 DUAL + TEL",
-       "type": null,
-       "slots": [
-        {
-         "dates": "23.sep",
-         "room": "Aula INF 7.0.J03 DUAL + TEL"
         }
        ]
       },

@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Derecho Penal y Procesal Penal - Presencial",
  "year": "2026",
- "generatedAt": "2026-12-07T15:40:09Z",
+ "generatedAt": "2026-12-14T21:12:40Z",
  "subjects": [
   {
    "code": "11999",
@@ -163,7 +163,7 @@
      "sessions": [
       {
        "day": 1,
-       "start": "16:00",
+       "start": "15:30",
        "end": "17:30",
        "room": "Aula 0.A.09",
        "type": "Máster oficial",
@@ -202,13 +202,26 @@
       },
       {
        "day": 2,
+       "start": "15:30",
+       "end": "17:30",
+       "room": "Aula 0.A.09",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "16.dic",
+         "room": "Aula 0.A.09"
+        }
+       ]
+      },
+      {
+       "day": 2,
        "start": "16:00",
        "end": "17:30",
        "room": "Aula 0.A.09",
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "09.dic-16.dic",
+         "dates": "09.dic",
          "room": "Aula 0.A.09"
         }
        ]
@@ -241,13 +254,26 @@
       },
       {
        "day": 3,
+       "start": "15:30",
+       "end": "17:30",
+       "room": "Aula 0.A.09",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "17.dic",
+         "room": "Aula 0.A.09"
+        }
+       ]
+      },
+      {
+       "day": 3,
        "start": "16:00",
        "end": "17:30",
        "room": "Aula 0.A.09",
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "10.dic-17.dic",
+         "dates": "10.dic",
          "room": "Aula 0.A.09"
         }
        ]
@@ -272,10 +298,6 @@
        "room": "Aula 0.A.09",
        "type": "Máster oficial",
        "slots": [
-        {
-         "dates": "03.dic",
-         "room": "Aula 0.A.09"
-        },
         {
          "dates": "17.dic",
          "room": "Aula 0.A.09"

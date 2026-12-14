@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Experiencia de Usuario y Análisis de Información Digital",
  "year": "2026",
- "generatedAt": "2026-12-07T15:54:19Z",
+ "generatedAt": "2026-12-14T21:27:17Z",
  "subjects": [
   {
    "code": "19943",
@@ -347,24 +347,16 @@
        "day": 1,
        "start": "09:00",
        "end": "10:30",
-       "room": "Aula 1.A.06 INF",
+       "room": "Aula 1.A.07 INF",
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "26.ene-09.feb",
-         "room": "Aula 1.A.06 INF"
-        },
-        {
-         "dates": "16.feb",
+         "dates": "26.ene-16.mar",
          "room": "Aula 1.A.07 INF"
         },
         {
-         "dates": "23.feb-16.mar",
-         "room": "Aula 1.A.06 INF"
-        },
-        {
          "dates": "06.abr-11.may",
-         "room": "Aula 1.A.06 INF"
+         "room": "Aula 1.A.07 INF"
         }
        ]
       },
@@ -372,24 +364,16 @@
        "day": 1,
        "start": "10:45",
        "end": "12:15",
-       "room": "Aula 1.A.06 INF",
+       "room": "Aula 1.A.07 INF",
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "26.ene-09.feb",
-         "room": "Aula 1.A.06 INF"
-        },
-        {
-         "dates": "16.feb",
+         "dates": "26.ene-16.mar",
          "room": "Aula 1.A.07 INF"
         },
         {
-         "dates": "23.feb-16.mar",
-         "room": "Aula 1.A.06 INF"
-        },
-        {
          "dates": "06.abr-11.may",
-         "room": "Aula 1.A.06 INF"
+         "room": "Aula 1.A.07 INF"
         }
        ]
       }

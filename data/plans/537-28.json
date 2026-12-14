@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Doble Máster en Ingeniería Informática / e Inteligencia Artificial Aplicada",
  "year": "2026",
- "generatedAt": "2026-12-07T15:53:16Z",
+ "generatedAt": "2026-12-14T21:26:04Z",
  "subjects": [
   {
    "code": "19205",
@@ -428,6 +428,10 @@
         {
          "dates": "27.nov",
          "room": "Aula 0.A.08"
+        },
+        {
+         "dates": "11.dic",
+         "room": "Aula 0.A.08"
         }
        ]
       }
@@ -532,6 +536,19 @@
      "sessions": [
       {
        "day": 3,
+       "start": "16:00",
+       "end": "18:00",
+       "room": "Aula 0.A.10",
+       "type": null,
+       "slots": [
+        {
+         "dates": "14.ene",
+         "room": "Aula 0.A.10"
+        }
+       ]
+      },
+      {
+       "day": 3,
        "start": "17:45",
        "end": "19:15",
        "room": "Aula 0.A.08",
@@ -539,6 +556,19 @@
        "slots": [
         {
          "dates": "05.nov-17.dic",
+         "room": "Aula 0.A.08"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "16:00",
+       "end": "18:00",
+       "room": "Aula 0.A.08",
+       "type": null,
+       "slots": [
+        {
+         "dates": "15.ene",
          "room": "Aula 0.A.08"
         }
        ]

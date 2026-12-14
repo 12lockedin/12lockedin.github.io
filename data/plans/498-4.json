@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Ingeniería del Diseño Industrial",
  "year": "2026",
- "generatedAt": "2026-12-07T15:46:21Z",
+ "generatedAt": "2026-12-14T21:19:14Z",
  "subjects": [
   {
    "code": "19541",
@@ -15,19 +15,6 @@
     {
      "id": "1",
      "sessions": [
-      {
-       "day": 3,
-       "start": "15:30",
-       "end": "17:00",
-       "room": "Aula 4.2.E03",
-       "type": "Máster oficial",
-       "slots": [
-        {
-         "dates": "05.nov-26.nov",
-         "room": "Aula 4.2.E03"
-        }
-       ]
-      },
       {
        "day": 3,
        "start": "15:30",
@@ -46,6 +33,19 @@
         {
          "dates": "17.dic",
          "room": "Aula INF 4.S.D.02"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "15:30",
+       "end": "17:00",
+       "room": "Aula 4.2.E03",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "05.nov-26.nov",
+         "room": "Aula 4.2.E03"
         }
        ]
       },

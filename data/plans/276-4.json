@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Energías Renovables en Sistemas Eléctricos",
  "year": "2026",
- "generatedAt": "2026-12-07T15:18:41Z",
+ "generatedAt": "2026-12-14T20:51:10Z",
  "subjects": [
   {
    "code": "19374",
@@ -345,7 +345,7 @@
         },
         {
          "dates": "14.dic",
-         "room": "Aula -1.A.08 INF"
+         "room": "Aula 0.A.09"
         }
        ]
       },
@@ -382,7 +382,7 @@
         },
         {
          "dates": "14.dic",
-         "room": "Aula -1.A.08 INF"
+         "room": "Aula 0.A.09"
         }
        ]
       },

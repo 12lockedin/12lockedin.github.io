@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Marketing - Presencial",
  "year": "2026",
- "generatedAt": "2026-12-07T15:19:07Z",
+ "generatedAt": "2026-12-14T20:51:37Z",
  "subjects": [
   {
    "code": "16226",
@@ -402,7 +402,7 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "10.dic",
+         "dates": "10.dic-17.dic",
          "room": "Aula 2.A.03"
         }
        ]
@@ -425,10 +425,6 @@
         {
          "dates": "26.nov-03.dic",
          "room": "Aula 2.A.03"
-        },
-        {
-         "dates": "17.dic",
-         "room": "Aula 2.A.03"
         }
        ]
       },
@@ -440,7 +436,7 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "10.dic",
+         "dates": "10.dic-17.dic",
          "room": "Aula 2.A.03"
         }
        ]
@@ -463,30 +459,13 @@
         {
          "dates": "26.nov-03.dic",
          "room": "Aula 2.A.03"
-        },
-        {
-         "dates": "17.dic",
-         "room": "Aula 2.A.03"
         }
        ]
       },
       {
        "day": 3,
-       "start": "13:30",
-       "end": "15:00",
-       "room": "Aula 2.A.03",
-       "type": "Máster oficial",
-       "slots": [
-        {
-         "dates": "17.dic",
-         "room": "Aula 2.A.03"
-        }
-       ]
-      },
-      {
-       "day": 3,
-       "start": "15:00",
-       "end": "16:30",
+       "start": "12:00",
+       "end": "13:00",
        "room": "Aula 2.A.03",
        "type": "Máster oficial",
        "slots": [

@@ -4,7 +4,7 @@
  "type": "grado",
  "name": "Grado en Ingeniería Biomédica",
  "year": "2026",
- "generatedAt": "2026-12-07T15:51:39Z",
+ "generatedAt": "2026-12-14T21:24:31Z",
  "subjects": [
   {
    "code": "15526",
@@ -106,6 +106,19 @@
        "day": 0,
        "start": "09:00",
        "end": "10:30",
+       "room": "Aula 2.3.C04",
+       "type": "Básica",
+       "slots": [
+        {
+         "dates": "30.nov",
+         "room": "Aula 2.3.C04"
+        }
+       ]
+      },
+      {
+       "day": 0,
+       "start": "09:00",
+       "end": "10:30",
        "room": "Aula 7.2.J01",
        "type": "Básica",
        "slots": [
@@ -120,19 +133,6 @@
         {
          "dates": "09.nov-30.nov",
          "room": "Aula 7.2.J01"
-        }
-       ]
-      },
-      {
-       "day": 0,
-       "start": "09:00",
-       "end": "10:30",
-       "room": "Aula 2.3.C04",
-       "type": "Básica",
-       "slots": [
-        {
-         "dates": "30.nov",
-         "room": "Aula 2.3.C04"
         }
        ]
       },
@@ -425,6 +425,19 @@
        "day": 0,
        "start": "10:45",
        "end": "12:15",
+       "room": "Aula 4.2.E04",
+       "type": null,
+       "slots": [
+        {
+         "dates": "23.nov",
+         "room": "Aula 4.2.E04"
+        }
+       ]
+      },
+      {
+       "day": 0,
+       "start": "10:45",
+       "end": "12:15",
        "room": "Aula 2.3.B04",
        "type": null,
        "slots": [
@@ -439,19 +452,6 @@
         {
          "dates": "16.nov",
          "room": "Aula 2.3.B04"
-        }
-       ]
-      },
-      {
-       "day": 0,
-       "start": "10:45",
-       "end": "12:15",
-       "room": "Aula 4.2.E04",
-       "type": null,
-       "slots": [
-        {
-         "dates": "23.nov",
-         "room": "Aula 4.2.E04"
         }
        ]
       },
@@ -671,12 +671,12 @@
        "day": 4,
        "start": "09:00",
        "end": "10:30",
-       "room": "Aula 4.1.E01",
+       "room": "Aula 2.3.C04",
        "type": "Básica",
        "slots": [
         {
-         "dates": "06.nov",
-         "room": "Aula 4.1.E01"
+         "dates": "20.nov",
+         "room": "Aula 2.3.C04"
         }
        ]
       },
@@ -684,12 +684,12 @@
        "day": 4,
        "start": "09:00",
        "end": "10:30",
-       "room": "Aula 2.3.C04",
+       "room": "Aula 4.1.E01",
        "type": "Básica",
        "slots": [
         {
-         "dates": "20.nov",
-         "room": "Aula 2.3.C04"
+         "dates": "06.nov",
+         "room": "Aula 4.1.E01"
         }
        ]
       },
@@ -705,8 +705,12 @@
          "room": "Aula 7.2.J01"
         },
         {
-         "dates": "16.oct-11.dic",
+         "dates": "16.oct-04.dic",
          "room": "Aula 7.2.J01"
+        },
+        {
+         "dates": "11.dic",
+         "room": "Aula 4.2.E04"
         }
        ]
       }
@@ -1430,19 +1434,6 @@
        "day": 2,
        "start": "17:15",
        "end": "18:45",
-       "room": "Aula 7.2.J03",
-       "type": "Básica",
-       "slots": [
-        {
-         "dates": "09.sep-09.dic",
-         "room": "Aula 7.2.J03"
-        }
-       ]
-      },
-      {
-       "day": 2,
-       "start": "17:15",
-       "end": "18:45",
        "room": "Aula 2.3.C03",
        "type": "Básica",
        "slots": [
@@ -1453,6 +1444,19 @@
         {
          "dates": "09.dic",
          "room": "Aula 2.3.C03"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "17:15",
+       "end": "18:45",
+       "room": "Aula 7.2.J03",
+       "type": "Básica",
+       "slots": [
+        {
+         "dates": "09.sep-09.dic",
+         "room": "Aula 7.2.J03"
         }
        ]
       },
@@ -1595,6 +1599,19 @@
        "day": 0,
        "start": "19:00",
        "end": "20:30",
+       "room": "Aula 7.0.J06",
+       "type": null,
+       "slots": [
+        {
+         "dates": "14.dic",
+         "room": "Aula 7.0.J06"
+        }
+       ]
+      },
+      {
+       "day": 0,
+       "start": "19:00",
+       "end": "20:30",
        "room": "Aula 7.0.J01",
        "type": null,
        "slots": [
@@ -1609,19 +1626,6 @@
         {
          "dates": "09.nov-30.nov",
          "room": "Aula 7.0.J01"
-        }
-       ]
-      },
-      {
-       "day": 0,
-       "start": "19:00",
-       "end": "20:30",
-       "room": "Aula 7.0.J06",
-       "type": null,
-       "slots": [
-        {
-         "dates": "14.dic",
-         "room": "Aula 7.0.J06"
         }
        ]
       },
@@ -1814,19 +1818,6 @@
        "day": 1,
        "start": "17:15",
        "end": "18:45",
-       "room": "Aula 7.0.J06",
-       "type": "Obligatoria",
-       "slots": [
-        {
-         "dates": "13.oct",
-         "room": "Aula 7.0.J06"
-        }
-       ]
-      },
-      {
-       "day": 1,
-       "start": "17:15",
-       "end": "18:45",
        "room": "Aula INF 7.0.J04 DUAL",
        "type": "Obligatoria",
        "slots": [
@@ -1841,6 +1832,19 @@
         {
          "dates": "10.nov-17.nov",
          "room": "Aula INF 7.0.J04 DUAL"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "17:15",
+       "end": "18:45",
+       "room": "Aula 7.0.J06",
+       "type": "Obligatoria",
+       "slots": [
+        {
+         "dates": "13.oct",
+         "room": "Aula 7.0.J06"
         }
        ]
       },
@@ -2850,6 +2854,19 @@
        "day": 4,
        "start": "12:30",
        "end": "14:00",
+       "room": "Aula 1.1.G02",
+       "type": null,
+       "slots": [
+        {
+         "dates": "27.nov",
+         "room": "Aula 1.1.G02"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "12:30",
+       "end": "14:00",
        "room": "Aula 7.0.J01",
        "type": null,
        "slots": [
@@ -2860,19 +2877,6 @@
         {
          "dates": "20.nov",
          "room": "Aula 7.0.J01"
-        }
-       ]
-      },
-      {
-       "day": 4,
-       "start": "12:30",
-       "end": "14:00",
-       "room": "Aula 1.1.G02",
-       "type": null,
-       "slots": [
-        {
-         "dates": "27.nov",
-         "room": "Aula 1.1.G02"
         }
        ]
       }

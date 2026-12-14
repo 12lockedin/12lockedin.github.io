@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Economía de la Empresa y Finanzas/ Master in Business and Finance",
  "year": "2026",
- "generatedAt": "2026-12-07T15:23:01Z",
+ "generatedAt": "2026-12-14T20:55:32Z",
  "subjects": [
   {
    "code": "17190",
@@ -167,19 +167,6 @@
       {
        "day": 4,
        "start": "09:30",
-       "end": "12:30",
-       "room": "Aula 18.0.A11",
-       "type": "Máster oficial",
-       "slots": [
-        {
-         "dates": "02.oct-09.oct",
-         "room": "Aula 18.0.A11"
-        }
-       ]
-      },
-      {
-       "day": 4,
-       "start": "09:30",
        "end": "11:30",
        "room": "Aula 18.0.A11",
        "type": "Máster oficial",
@@ -190,6 +177,19 @@
         },
         {
          "dates": "16.oct-23.oct",
+         "room": "Aula 18.0.A11"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "09:30",
+       "end": "12:30",
+       "room": "Aula 18.0.A11",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "02.oct-09.oct",
          "room": "Aula 18.0.A11"
         }
        ]
@@ -551,6 +551,10 @@
         {
          "dates": "17.nov",
          "room": "Aula 18.0.A01"
+        },
+        {
+         "dates": "15.dic",
+         "room": "Aula 18.0.A01"
         }
        ]
       },
@@ -570,7 +574,7 @@
          "room": "Aula 18.0.A01"
         },
         {
-         "dates": "09.dic-16.dic",
+         "dates": "09.dic",
          "room": "Aula 18.0.A01"
         }
        ]
@@ -674,19 +678,6 @@
        "day": 1,
        "start": "12:00",
        "end": "14:00",
-       "room": "Aula 18.0.A08",
-       "type": "Máster oficial",
-       "slots": [
-        {
-         "dates": "22.sep-06.oct",
-         "room": "Aula 18.0.A08"
-        }
-       ]
-      },
-      {
-       "day": 1,
-       "start": "12:00",
-       "end": "14:00",
        "room": "Aula 18.0.A01",
        "type": "Máster oficial",
        "slots": [
@@ -697,6 +688,19 @@
         {
          "dates": "13.oct",
          "room": "Aula 18.0.A01"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "12:00",
+       "end": "14:00",
+       "room": "Aula 18.0.A08",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "22.sep-06.oct",
+         "room": "Aula 18.0.A08"
         }
        ]
       },
@@ -988,21 +992,130 @@
    "name": "Banca",
    "course": 2,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 3,
+       "start": "12:00",
+       "end": "14:00",
+       "room": "Aula 18.0.A01",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "28.ene-18.feb",
+         "room": "Aula 18.0.A01"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "15:00",
+       "end": "19:00",
+       "room": "Aula 18.0.A01",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "18.feb-11.mar",
+         "room": "Aula 18.0.A01"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "15:00",
+       "end": "17:00",
+       "room": "Aula 18.0.A01",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "28.ene-11.feb",
+         "room": "Aula 18.0.A01"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "code": "17164",
    "name": "Comportamiento Organizativo",
    "course": 2,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 2,
+       "start": "14:30",
+       "end": "16:30",
+       "room": "Aula 18.0.A07",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "27.ene-10.mar",
+         "room": "Aula 18.0.A07"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "12:30",
+       "end": "14:30",
+       "room": "Aula 18.0.A07",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "28.ene-11.mar",
+         "room": "Aula 18.0.A07"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "code": "17172",
    "name": "Contabilidad",
    "course": 1,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 1,
+       "start": "10:00",
+       "end": "12:00",
+       "room": "Aula 18.0.A06",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "26.ene-09.mar",
+         "room": "Aula 18.0.A06"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "10:00",
+       "end": "12:00",
+       "room": "Aula 18.0.A01",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "28.ene-11.mar",
+         "room": "Aula 18.0.A01"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "code": "17195",
@@ -1016,49 +1129,332 @@
    "name": "Finanzas Corporativas I",
    "course": 1,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 0,
+       "start": "15:00",
+       "end": "17:00",
+       "room": "Aula 18.0.A09",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "25.ene-08.mar",
+         "room": "Aula 18.0.A09"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "12:00",
+       "end": "14:00",
+       "room": "Aula 18.0.A01",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "27.ene-10.mar",
+         "room": "Aula 18.0.A01"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "code": "17174",
    "name": "Finanzas Corporativas II",
    "course": 1,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 1,
+       "start": "09:30",
+       "end": "11:30",
+       "room": "Aula 18.0.A10",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "30.mar-11.may",
+         "room": "Aula 18.0.A10"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "09:30",
+       "end": "11:30",
+       "room": "Aula 18.0.A10",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "01.abr-29.abr",
+         "room": "Aula 18.0.A10"
+        },
+        {
+         "dates": "13.may",
+         "room": "Aula 18.0.A10"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "code": "17171",
    "name": "Gestión de la Innovación",
    "course": 1,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 1,
+       "start": "12:00",
+       "end": "14:00",
+       "room": "Aula 18.0.A01",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "30.mar-11.may",
+         "room": "Aula 18.0.A01"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "11:30",
+       "end": "13:30",
+       "room": "Aula 18.0.A01",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "31.mar-12.may",
+         "room": "Aula 18.0.A01"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "code": "17170",
    "name": "Gestión de Recursos Humanos",
    "course": 1,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 3,
+       "start": "14:00",
+       "end": "20:00",
+       "room": "Aula 18.0.A01",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "01.abr-29.abr",
+         "room": "Aula 18.0.A01"
+        },
+        {
+         "dates": "13.may",
+         "room": "Aula 18.0.A01"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "14:00",
+       "end": "20:00",
+       "room": "Aula 18.0.A01",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "02.abr-14.may",
+         "room": "Aula 18.0.A01"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "code": "17168",
    "name": "Marketing",
    "course": 1,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 0,
+       "start": "09:30",
+       "end": "11:30",
+       "room": "Aula 18.0.A01",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "25.ene-08.feb",
+         "room": "Aula 18.0.A01"
+        },
+        {
+         "dates": "08.mar",
+         "room": "Aula 18.0.A01"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "09:30",
+       "end": "11:30",
+       "room": "Aula 18.0.A01",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "16.feb-02.mar",
+         "room": "Aula 18.0.A01"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "09:30",
+       "end": "11:30",
+       "room": "Aula 18.0.A11",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "11.feb-04.mar",
+         "room": "Aula 18.0.A11"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "09:30",
+       "end": "11:30",
+       "room": "Aula 18.0.A11",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "29.ene",
+         "room": "Aula 18.0.A11"
+        },
+        {
+         "dates": "05.feb",
+         "room": "Aula 18.0.A01"
+        },
+        {
+         "dates": "12.mar",
+         "room": "Aula 18.0.A11"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "code": "17166",
    "name": "Métodos Cuantitativos II",
    "course": 1,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 2,
+       "start": "09:30",
+       "end": "11:30",
+       "room": "Aula 18.1.A07",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "27.ene-10.mar",
+         "room": "Aula 18.1.A07"
+        }
+       ]
+      },
+      {
+       "day": 3,
+       "start": "15:00",
+       "end": "17:00",
+       "room": "Aula 18.1.A07",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "28.ene-11.mar",
+         "room": "Aula 18.1.A07"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "code": "17169",
    "name": "Métodos de Investigación",
    "course": 1,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 0,
+       "start": "09:00",
+       "end": "11:00",
+       "room": "Aula 18.0.A01",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "05.abr-10.may",
+         "room": "Aula 18.0.A01"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "09:00",
+       "end": "11:00",
+       "room": "Aula 18.0.A01",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "31.mar-12.may",
+         "room": "Aula 18.0.A01"
+        }
+       ]
+      },
+      {
+       "day": 4,
+       "start": "09:00",
+       "end": "11:00",
+       "room": "Aula 18.0.A01",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "02.abr",
+         "room": "Aula 18.0.A01"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "code": "17188",
@@ -1072,7 +1468,130 @@
    "name": "Seminarios de Investigación en Contabilidad y Finanzas",
    "course": 2,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 0,
+       "start": "09:30",
+       "end": "11:30",
+       "room": "Aula 18.0.A11",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "03.may",
+         "room": "Aula 18.0.A11"
+        }
+       ]
+      },
+      {
+       "day": 0,
+       "start": "10:00",
+       "end": "14:00",
+       "room": "Aula 18.0.A11",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "12.abr",
+         "room": "Aula 18.0.A11"
+        }
+       ]
+      },
+      {
+       "day": 0,
+       "start": "12:30",
+       "end": "13:30",
+       "room": "Aula 18.0.A11",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "03.may",
+         "room": "Aula 18.0.A11"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "09:30",
+       "end": "11:30",
+       "room": "Aula 18.0.A11",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "04.may",
+         "room": "Aula 18.0.A11"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "10:00",
+       "end": "14:00",
+       "room": "Aula 18.0.A11",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "13.abr",
+         "room": "Aula 18.0.A11"
+        }
+       ]
+      },
+      {
+       "day": 1,
+       "start": "12:30",
+       "end": "13:30",
+       "room": "Aula 18.0.A11",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "04.may",
+         "room": "Aula 18.0.A11"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "09:30",
+       "end": "11:30",
+       "room": "Aula 18.0.A11",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "05.may",
+         "room": "Aula 18.0.A11"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "10:00",
+       "end": "14:00",
+       "room": "Aula 18.0.A11",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "14.abr",
+         "room": "Aula 18.0.A11"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "12:30",
+       "end": "13:30",
+       "room": "Aula 18.0.A11",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "05.may",
+         "room": "Aula 18.0.A11"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "code": "17193",
@@ -1128,7 +1647,55 @@
    "name": "Teoría de la Organización",
    "course": 1,
    "term": 2,
-   "groups": []
+   "groups": [
+    {
+     "id": "1",
+     "sessions": [
+      {
+       "day": 0,
+       "start": "15:00",
+       "end": "17:00",
+       "room": "Aula 18.0.A01",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "25.ene-22.feb",
+         "room": "Aula 18.0.A01"
+        },
+        {
+         "dates": "01.mar",
+         "room": "Aula 18.1.A07"
+        },
+        {
+         "dates": "08.mar",
+         "room": "Aula 18.0.A01"
+        }
+       ]
+      },
+      {
+       "day": 2,
+       "start": "15:00",
+       "end": "17:00",
+       "room": "Aula 18.0.A01",
+       "type": "Máster oficial",
+       "slots": [
+        {
+         "dates": "27.ene-24.feb",
+         "room": "Aula 18.0.A01"
+        },
+        {
+         "dates": "03.mar",
+         "room": "Aula 18.1.A07"
+        },
+        {
+         "dates": "10.mar",
+         "room": "Aula 18.0.A01"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

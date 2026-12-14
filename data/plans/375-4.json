@@ -4,7 +4,7 @@
  "type": "master",
  "name": "Máster Universitario en Responsabilidad Civil",
  "year": "2026",
- "generatedAt": "2026-12-07T15:23:28Z",
+ "generatedAt": "2026-12-14T20:56:00Z",
  "subjects": [
   {
    "code": "17379",
@@ -946,11 +946,11 @@
        "type": "Máster oficial",
        "slots": [
         {
-         "dates": "01.feb",
+         "dates": "15.feb",
          "room": "Aula 2.A.02"
         },
         {
-         "dates": "22.feb",
+         "dates": "15.mar",
          "room": "Aula 2.A.02"
         },
         {

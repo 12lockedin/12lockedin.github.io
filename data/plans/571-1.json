@@ -4,7 +4,7 @@
  "type": "grado",
  "name": "Grado en Economía",
  "year": "2026",
- "generatedAt": "2026-12-07T16:01:15Z",
+ "generatedAt": "2026-12-14T21:34:01Z",
  "subjects": [
   {
    "code": "19408",
@@ -253,8 +253,12 @@
        "type": "Básica",
        "slots": [
         {
-         "dates": "11.sep-11.dic",
+         "dates": "11.sep-04.dic",
          "room": "Aula 6.1.05 BIS"
+        },
+        {
+         "dates": "11.dic",
+         "room": "Aulas 6.1.05 BIS y 6.1.06"
         }
        ]
       }
@@ -864,8 +868,12 @@
        "type": "Básica",
        "slots": [
         {
-         "dates": "11.sep-11.dic",
+         "dates": "11.sep-04.dic",
          "room": "Aula 6.1.05 BIS"
+        },
+        {
+         "dates": "11.dic",
+         "room": "Aulas 6.1.05 BIS y 7.1.08"
         }
        ]
       }
